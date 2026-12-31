@@ -1,10 +1,22 @@
 # Sky Force Reloaded 关卡拆解
 
-**[主线 15 关研究](https://justin-sky.github.io/SkyForce-Analysis/Campaign/)　·　[打开交互网页](https://justin-sky.github.io/SkyForce-Analysis/)　·　[全关对照](https://justin-sky.github.io/SkyForce-Analysis/?overview=1)　·　[下载 22 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/stage-summary.csv)**
+**[主线 Boss 拆解](https://justin-sky.github.io/SkyForce-Analysis/Boss/)　·　[主线 15 关研究](https://justin-sky.github.io/SkyForce-Analysis/Campaign/)　·　[打开交互网页](https://justin-sky.github.io/SkyForce-Analysis/)　·　[全关对照](https://justin-sky.github.io/SkyForce-Analysis/?overview=1)　·　[下载 22 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/stage-summary.csv)**
 
 收录本次 PC 工程中启用的 22 个可玩场景，含序章、主线第 1–15 关、锦标赛 T1–T5 和圣诞锦标赛 T99。合计 772 组启用编队、3,663 个编队单位。每张循环地图只统计一套配置。
 
 先看[第 10 关的双列车](https://justin-sky.github.io/SkyForce-Analysis/?stage=10&wave=16&t=98)，再切到[第 13 关的方阵](https://justin-sky.github.io/SkyForce-Analysis/?stage=13&wave=33&t=98)。同样是第 98 秒，前者要从车载炮与地面炮之间选目标，后者要在 49 枚飞碟中找出两个击毁后反击的位置。
+
+## 主线 Boss 拆解
+
+[打开逐阶段演示](https://justin-sky.github.io/SkyForce-Analysis/Boss/) · [阅读全部分析](Boss/findings.md) · [比较难度曲线](https://justin-sky.github.io/SkyForce-Analysis/Boss/#curve) · [试排环弹](https://justin-sky.github.io/SkyForce-Analysis/Boss/#lab) · [下载策划试排表](Boss/design-sheet.csv)
+
+15 关中有 10 场关底战、46 次途中小首领遭遇，另列 9 架带 Boss 组件的 LUK 直冲机。按 31 种配置划为 87 个查看片段。第 04、05、07、12、15 关没有独立关底战。
+
+- [第 04 关两架激光机](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=4&wave=37&view=route&others=1&t=7.5#studio)可按开卷时间叠看入场路线。选择局部运动片段可分开看位移和换位。
+- [第 08 关左右发动机](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=8&wave=42&phase=2#studio)每轮同为 14 向，换边后从 3 轮变 7 轮。[第 11 关心脏](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=11&wave=23&phase=3&hp=49#studio)可拖动血量，检查增援如何叠加。
+- [第 13 关三引擎](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=13&wave=82&phase=5&t=1.56#studio)可拖过 1.6 秒分裂点，改变瞄准位置。[第 14 关锯臂](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=14&wave=52&phase=1#studio)可观察旋转与关节摆动。[第 15 关 X 翼](https://justin-sky.github.io/SkyForce-Analysis/Boss/?stage=15&wave=30&phase=3#studio)可单看击毁反击。
+
+[关卡对照](Boss/campaign.csv) · [全部遭遇](Boss/encounters.csv) · [阶段条件](Boss/phases.csv) · [武器槽参数](Boss/weapons.csv)。普通档耐久按需要击毁的不重复部件计算。路线和弹幕来自静态配置，示意图采用简化位置和时间样本。设计意图为分析推断，未测量真实通关率。可离线打开 `Boss/index.html`。
 
 ## 主线 15 关怎样逐步加压
 

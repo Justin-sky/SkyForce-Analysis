@@ -445,6 +445,12 @@ footer a:last-child{margin-left:auto}
 .columns button[aria-pressed=true]{background-color:#dbf1e9}
 
 
+#studyLinks{display:flex;align-items:center;gap:10px;white-space:nowrap}
+#bossStudy{color:#ffddae;font-weight:600;font-size:14px;white-space:nowrap}
+@media(max-width:1200px){#mast .brand i{display:none}#mast .wrap{gap:12px}#mast nav{gap:13px}}
+@media(min-width:761px) and (max-width:910px){#mast .brand span{display:none}#mast .wrap{gap:9px}#mast nav{gap:10px}}
+@media(max-width:760px){#mast .wrap{gap:0}#mast nav{gap:0}#studyLinks{grid-column:2;grid-row:1}#bossStudy{font-size:13px}}
+@media(max-width:390px){#mast .brand span{display:none}#studyLinks{gap:14px}#mast nav a{font-size:13px;padding-inline:1px}}
 </style>
 </head>
 <body>
@@ -452,7 +458,8 @@ footer a:last-child{margin-left:auto}
 <header id="mast"><div class="wrap">
 <a class="brand" href="../index.html?overview=1" aria-label="返回 Sky Force Reloaded 全关对照"><svg viewBox="0 0 36 32" width="30" height="28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 23 12 13l6 5L33 3M22 5l11-2-2 11M3 29l9-9 6 5 6-6"/></svg><span>Sky Force Reloaded</span><i>全关对照 ↗</i></a>
 <nav aria-label="主线研究目录"><a href="#curve">难度</a><a href="#pace">节奏</a><a href="#compare">对照</a><a href="#evolve">玩法</a><a href="#gates">解锁</a><a href="#lab">试排</a><a href="#method">方法</a></nav>
-<button id="share" title="复制当前关卡、时间和图表设置的链接">复制链接</button>
+<!-- Boss explorer -->
+<div id="studyLinks"><a id="bossStudy" href="../Boss/index.html">Boss 拆解 ↗</a><button id="share" title="复制当前关卡、时间和图表设置的链接">复制链接</button></div>
 </div></header>
 <main class="wrap">
 <div class="intro">
@@ -695,6 +702,7 @@ function drawCurve(){
 }
 function diff(v,b,unit=''){return v==null||b==null?'—':(Math.abs(v-b)<.000001?'持平':(v>b?'+':'−')+number(Math.abs(v-b),2)+unit)}
 function drawFocus(){
+ el('bossStudy').href='../Boss/index.html?stage='+current;
  const s=stage(current),b=story(current),ph=phases.findIndex(p=>current<=p[1]);
  const up=active('upper',upper),lo=active('lower',lower);
  const duo=[up,lo].map(([id,name,calc,unit])=>{

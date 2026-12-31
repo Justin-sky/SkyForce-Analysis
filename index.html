@@ -89,6 +89,13 @@
     @media(max-width:460px){.brand{display:none}nav{padding-inline:7px;gap:5px}#campaign,#overview{font-size:13px;padding:0 7px}#picker{font-size:14px;padding:0 3px}#standalone{width:23px;padding:0 2px}.topline{padding-inline:10px;gap:5px}.topline h1{font-size:18px}.sheetActions{gap:5px}}
     @media(max-width:350px){#indexSheet .research{font-size:12px;padding:6px}#standalone{width:20px}#overview,#campaign{padding:0 5px}}
     @media print { header { display: none } }
+    #bossStudy{display:flex;align-items:center;justify-content:center;color:#ffe5bc;background:#443e33;border:1px solid #a48a64;font-size:14px;white-space:nowrap;border-radius:7px;padding:0 10px;min-height:36px;font-weight:650}
+    #bossStudy:hover{background:#66533f}
+    @media(max-width:1400px){#tabs{display:none}#picker{display:block;margin-left:auto;width:min(38vw,365px);font-size:16px}}
+    @media(max-width:850px){#picker{min-width:0;width:0;flex:1}#bossStudy{padding:0 7px}}
+    @media(max-width:620px){#bossStudy span,#overview svg{display:none}#bossStudy{font-size:13px}#overview{padding-inline:7px}}
+    @media(max-width:470px){.topline{flex-wrap:wrap;row-gap:7px}.sheetActions{width:100%;gap:5px}#dismiss{margin-left:auto}#indexSheet .research{font-size:12px;padding:5px 6px}#overview{gap:0}}
+    @media(max-width:365px){#bossStudy{padding-inline:4px}#campaign,#overview{font-size:12px}#picker{font-size:13px}}
   </style>
 </head>
 <body>
@@ -130,6 +137,8 @@
         </optgroup>
       </select>
       <a id="campaign" href="Campaign/index.html" title="15 关难度曲线、玩法演进与排关试验">主线研究</a>
+      <!-- Boss explorer -->
+      <a id="bossStudy" href="Boss/index.html" title="查看主线首领、武器和弹幕阶段">Boss<span> 拆解</span></a>
       <button id="overview" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M3 14V9 M8 14V2 M13 14V6"/></svg>全关对照</button>
       <a id="standalone" href="Stage01/stage-01.html" target="_blank" rel="noopener" aria-label="在新标签页单独打开当前关卡" title="在新标签页单独打开当前关卡">
         <span>单独打开</span>
@@ -144,6 +153,7 @@
       <div><h1 id="sheetTitle">全关对照</h1><small id="amount"></small></div>
       <div class="sheetActions">
         <a class="research" href="Campaign/index.html">主线 15 关研究 ↗</a>
+        <a class="research" href="Boss/index.html">Boss 拆解 ↗</a>
         <button id="dismiss" autofocus>关闭 ×</button>
       </div>
     </div>
@@ -193,6 +203,8 @@
       active=n
       const item=stages.get(n)
       picker.value=n
+      const bossWave=new URLSearchParams(query).get('wave')
+      byId('bossStudy').href='Boss/index.html'+(+n>=1&&+n<=15?'?stage='+Number(n)+(bossWave?'&wave='+encodeURIComponent(bossWave):''):'')
       viewer.title=item.title
       document.title=item.title+' · Sky Force Reloaded'
       standalone.href=item.path+query
