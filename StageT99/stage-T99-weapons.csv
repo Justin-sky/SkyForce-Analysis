@@ -1,0 +1,31 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 3,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 4,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 5,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 6,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 7,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 9,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 11,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 12,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 14,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 15,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 16,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 19,Enemy Helicopter Sernik,WeaponHostile_MissileBetlejemska,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 21,Enemy Helicopter Sernik,WeaponHostile_MissileBetlejemska,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 25,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 26,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 27,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 28,Enemy Tank Kremowka,WeaponHostile_SingleShot_L1_Xmas,周期推算,1,10.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,0.9,1.0,3.0,0.2,0.0,0.0,0.0,10.0,0.0,0.9,0.0,0.0
+编队 29,Enemy Helicopter Sernik,WeaponHostile_MissileBetlejemska,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 30,Enemy Helicopter Sernik,WeaponHostile_MissileBetlejemska,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+场景 1,Enemy SnowmanOverlord (2),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,1.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 4,Enemy SnowmanOverlord (3),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,1.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 9,Enemy SnowmanOverlord (1),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 10,Enemy SnowmanOverlord (4),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 14,Tower_DuzySernik,WeaponHostile_Prysznic_x4_Wisienka,周期推算,1,20.0,3.0,1.0,0,1.0,Prysznic,BulletSimple,1.0,4.0,6.0,0.15,8.0,0.0,0.0,8.0,0.0,1.0,0.0,0.0
+场景 15,Enemy SnowmanOverlord,WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 16,Enemy SnowmanMinion,WeaponHostile_Prysznic_Coal,周期推算,1,30.0,3.0,1.0,0,1.0,Prysznic,BulletSimple,1.0,12.0,3.0,0.25,0.0,0.0,0.0,8.0,0.0,1.0,0.0,0.0
+场景 19,Enemy SnowmanOverlord (5),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 20,Enemy SnowmanOverlord (6),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 21,Enemy SnowmanOverlord (7),WeaponHostile_HighVelocityDummy,场景激光序列，起点估算,1,12.0,3.0,5.0,0,1.0,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 27,Tower_DuzySernik (2),WeaponHostile_Prysznic_x4_Wisienka,周期推算,1,20.0,3.0,1.0,0,1.0,Prysznic,BulletSimple,1.0,4.0,6.0,0.15,8.0,0.0,0.0,8.0,0.0,1.0,0.0,0.0

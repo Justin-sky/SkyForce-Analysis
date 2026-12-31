@@ -1,0 +1,53 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+场景 2,TowerSingleShot (6),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 3,TowerSingleShot (5),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 4,TowerSingleShot (4),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 5,TowerSingleShot,WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 6,TowerSingleShot (1),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 7,TowerSingleShot (2),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 8,TowerSingleShot (3),WeaponHostile_CannonSingle,周期推算,1,25.0,0.0,0.0,0,1.0,SingleShot,BulletMissile,2.5,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,2.0,3.0,30.0
+场景 13,TowerDoubleShot (7),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 14,TowerDoubleShot (6),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 15,TowerDoubleShot (5),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 16,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 17,TowerDoubleShot (1),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 18,TowerDoubleShot (2),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 19,TowerDoubleShot (3),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 24,TowerSingleShot_3x (7),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 25,TowerSingleShot_3x (6),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 26,TowerSingleShot_3x (2),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 27,TowerSingleShot_3x (3),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 28,TowerSingleShot_3x (5),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 29,TowerSingleShot_3x,WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 30,TowerSingleShot_3x (1),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 31,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 32,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 33,TowerSikacz (3),WeaponHostile_Sikacz14_L2,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 34,TowerSikacz,WeaponHostile_Sikacz14_L2,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 35,TowerSikacz (4),WeaponHostile_Sikacz14_L2,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 36,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 37,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 38,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 42,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 43,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 44,TowerSingleShot_3x (8),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 45,TowerSingleShot_3x (13),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 46,TowerDoubleShot (9),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 47,TowerDoubleShot (8),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 48,TowerDoubleShot (10),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 49,TowerSingleShot_3x (9),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 50,TowerSingleShot_3x (12),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 51,TowerDoubleShot (12),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 52,TowerDoubleShot (13),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 53,TowerDoubleShot (11),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 54,TowerSingleShot_3x (10),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 55,TowerSingleShot_3x (11),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 56,TowerDoubleShot (15),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 57,TowerDoubleShot (14),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 58,TowerDoubleShot (16),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 59,TowerSingleShot_3x (18),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 60,TowerSingleShot_3x (15),WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 61,TowerSikacz (2),WeaponHostile_Sikacz14_L2,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 62,Tower1_45 (1),WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 63,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 64,TowerLaserWyginajacy,WeaponHostile_Laser_L1_wyginajacy,周期推算,1,60.0,5.0,2.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,0.7,-1.0,0.0,0.0,0.0,0.0

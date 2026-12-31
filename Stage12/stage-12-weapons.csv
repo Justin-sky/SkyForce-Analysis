@@ -1,0 +1,40 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 17,MiniBoss_kulka_NEWstop,WeaponHostile_MinibossKulka_NEW_stop,周期推算,1,40.0,3.0,2.0,0.0,1.3,Missile,BulletAccelerated,20.0,1.0,1,0.0,0.0,0.0,0.0,4.0,2.5,1.0,1.0,1.5
+编队 18,MiniBoss_kulka_NEWstop,WeaponHostile_MinibossKulka_NEW_stop,周期推算,1,40.0,3.0,2.0,0.0,1.3,Missile,BulletAccelerated,20.0,1.0,1,0.0,0.0,0.0,0.0,4.0,2.5,1.0,1.0,1.5
+编队 19,MiniBoss_kulka_NEWstop,WeaponHostile_MinibossKulka_NEW_stop,周期推算,1,40.0,3.0,2.0,0.0,1.3,Missile,BulletAccelerated,20.0,1.0,1,0.0,0.0,0.0,0.0,4.0,2.5,1.0,1.0,1.5
+编队 28,MiniBoss_SuperExtra_Stage12,WeaponHostile_Prysznic_x6_snake L1,周期推算,1,7.0,3.0,1.0,0.0,1.3,Prysznic2,BulletSimple,0.8,5.0,20.0,0.25,0.0,0.0,0.0,11.0,0.0,0.8,0.0,0.0
+编队 28,MiniBoss_SuperExtra_Stage12,WeaponHostile_Sikacz14_L2_SPEED SLOW,周期推算,1,30.0,4.0,2.0,0.0,1.3,Sikacz,BulletAccelerated,12.0,1.0,30.0,0.02,0.0,3.0,0.0,6.0,1.0,1.5,0.0,0.0
+编队 28,MiniBoss_SuperExtra_Stage12,WeaponHostile_Prysznic_x16_boss02_modTV,周期推算,1,120.0,0.0,0.0,0.0,1.3,Prysznic,BulletSimple,3.0,14.0,3.0,0.035,-3.5,0.0,0.0,12.0,0.0,3.0,0.0,0.0
+场景 2,TowerSikacz_2,WeaponHostile_Sikacz28_L2,周期推算,1,12.0,0.0,0.0,0,1.3,Sikacz,BulletSimple,1.2,1.0,28.0,0.06667,0.0,5.0,0.0,15.0,0.0,1.2,0.0,0.0
+场景 3,Tower_MissileLauncher2 (1),WeaponHostile_Missile_L3,周期推算,1,20.0,0.0,0.0,0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+场景 5,Tower_MissileLauncher2,WeaponHostile_Missile_L3,周期推算,1,20.0,0.0,0.0,0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+场景 6,TowerLaserVertical (1),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 7,TowerLaserVertical,WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 9,TowerSikacz_2,WeaponHostile_Sikacz28_L2,周期推算,1,12.0,0.0,0.0,0,1.3,Sikacz,BulletSimple,1.2,1.0,28.0,0.06667,0.0,5.0,0.0,15.0,0.0,1.2,0.0,0.0
+场景 10,TowerLaserVertical (3),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 12,TowerLaserVertical (2),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 14,TowerSikacz_2,WeaponHostile_Sikacz28_L2,周期推算,1,12.0,0.0,0.0,0,1.3,Sikacz,BulletSimple,1.2,1.0,28.0,0.06667,0.0,5.0,0.0,15.0,0.0,1.2,0.0,0.0
+场景 15,TowerLaserVertical (4),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 16,TowerLaserVertical (5),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 21,Tower6_spiral,WeaponHostile_Prysznic_x6_spiral,周期推算,1,20.0,3.0,1.0,0,1.3,Prysznic,BulletSimple,1.0,5.0,10.0,0.2,8.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 22,TowerSikacz_SPEED (1),WeaponHostile_Sikacz14_L2_SPEED,周期推算,1,25.0,2.0,1.0,0,1.3,Sikacz,BulletSimple,6.0,1.0,30.0,0.02,0.0,5.0,0.0,1.5,0.0,6.0,0.0,0.0
+场景 23,TowerSikacz_SPEED (2),WeaponHostile_Sikacz14_L2_SPEED,周期推算,1,25.0,2.0,1.0,0,1.3,Sikacz,BulletSimple,6.0,1.0,30.0,0.02,0.0,5.0,0.0,1.5,0.0,6.0,0.0,0.0
+场景 26,Tower6_spiral,WeaponHostile_Prysznic_x6_spiral,周期推算,1,20.0,3.0,1.0,0,1.3,Prysznic,BulletSimple,1.0,5.0,10.0,0.2,8.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 36,Tower6_prysznicx16_Slow,WeaponHostile_Prysznic_x16_slow_modTV,周期推算,1,50.0,3.0,2.0,0,1.3,Prysznic,BulletAccelerated,9.0,10.0,4.0,0.035,3.0,0.0,0.0,5.0,1.0,1.5,0.0,0.0
+场景 49,Tower6_x3_static,WeaponHostile_SingleShot_L4_seria x3,周期推算,1,30.0,4.0,1.6,0,1.3,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 50,Tower6_x3_static,WeaponHostile_SingleShot_L4_seria x3,周期推算,1,30.0,4.0,1.6,0,1.3,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 51,Tower6_x3_static,WeaponHostile_SingleShot_L4_seria x3,周期推算,1,30.0,4.0,1.6,0,1.3,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 53,TowerSikacz_SPEED (4),WeaponHostile_Sikacz14_L2_SPEED,周期推算,1,25.0,2.0,1.0,0,1.3,Sikacz,BulletSimple,6.0,1.0,30.0,0.02,0.0,5.0,0.0,1.5,0.0,6.0,0.0,0.0
+场景 55,Tower6_x3_track,WeaponHostile_SingleShot_L4_seria x3,周期推算,1,30.0,4.0,1.6,0,1.3,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 58,TowerLaserVertical (7),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 59,TowerLaserVertical (6),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 63,TowerLaserVertical (8),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 64,TowerLaserVertical (9),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 65,TowerLaserVertical (10),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 66,TowerLaserVertical (11),WeaponHostile_Laser_L2,周期推算,1,45.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 69,TowerDoubleShot3_ShieldBrake,WeaponHostile_CannonDouble_L3_ShieldBrake SLOW,周期推算,1,80.0,3.0,2.0,0,1.3,Missile2,BulletMissile,5.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+场景 70,TowerDoubleShot3_ShieldBrake (1),WeaponHostile_CannonDouble_L3_ShieldBrake SLOW,周期推算,1,80.0,3.0,2.0,0,1.3,Missile2,BulletMissile,5.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+场景 71,TowerLaserVertical (13),WeaponHostile_Laser_L2,周期推算,1,41.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 72,TowerLaserVertical (12),WeaponHostile_Laser_L2,周期推算,1,41.0,3.0,1.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+场景 73,Tower_MissileLauncher2 (2),WeaponHostile_Missile_L3,周期推算,1,20.0,0.0,0.0,0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+场景 74,Tower_MissileLauncher2 (3),WeaponHostile_Missile_L3,周期推算,1,20.0,0.0,0.0,0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0

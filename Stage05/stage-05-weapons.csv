@@ -1,0 +1,42 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+场景 2,TowerBasen,WeaponHostile_EMP,关卡专用模拟,1,0.0,0.0,0.0,0,1.1,MissileEMP,BulletMissileEMP,0.1,1.0,1,0.0,0.0,0.0,0.0,-1.0,-1.0,2.7,3.0,4.0
+场景 6,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 9,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 12,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 18,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 20,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 22,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 24,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 26,TowerDoubleShot,WeaponHostile_CannonDouble,关卡专用模拟,1,5.0,0.0,0.0,0,1.1,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 29,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 30,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 31,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 35,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,关卡专用模拟,1,18.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 38,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 39,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 40,Tower4,WeaponHostile_Prysznic_x4,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,4.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 41,Tower4,WeaponHostile_Prysznic_x4,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,4.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 43,TowerDoubleShot,WeaponHostile_CannonDouble,关卡专用模拟,1,5.0,0.0,0.0,0,1.1,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 47,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 49,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 51,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 56,Tower6_snake_L1,WeaponHostile_Prysznic_x6_snake L1,关卡专用模拟,1,7.0,0.0,0.0,0,1.1,Prysznic2,BulletSimple,0.8,5.0,20.0,0.25,0.0,0.0,0.0,11.0,0.0,0.8,0.0,0.0
+场景 62,TowerSikacz,WeaponHostile_Sikacz14_L2,关卡专用模拟,1,25.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 63,TowerSikacz,WeaponHostile_Sikacz14_L2,关卡专用模拟,1,25.0,0.0,0.0,0,1.1,Sikacz,BulletSimple,1.2,1.0,14.0,0.06667,0.0,5.0,0.0,12.0,0.0,1.2,0.0,0.0
+场景 65,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 69,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 70,Tower2,WeaponHostile_Prysznic_x2,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 73,Tower6,WeaponHostile_Prysznic_x6,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0
+场景 74,Tower6,WeaponHostile_Prysznic_x6,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0
+场景 76,Tower2,WeaponHostile_Prysznic_x2,无固定射速，不自动发射,1,0.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 78,Tower4,WeaponHostile_Prysznic_x4,无固定射速，不自动发射,1,0.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,4.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 79,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 83,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 85,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 88,Tower2,WeaponHostile_Prysznic_x2,无固定射速，不自动发射,1,0.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 89,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 91,Tower6,WeaponHostile_Prysznic_x6,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0
+场景 94,Tower2,WeaponHostile_Prysznic_x2,无固定射速，不自动发射,1,0.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,2.0,1,0.1,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+场景 95,TowerDoubleShot,WeaponHostile_CannonDouble,关卡专用模拟,1,5.0,0.0,0.0,0,1.1,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 97,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,关卡专用模拟,1,40.0,0.0,0.0,0,1.1,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 99,Tower6,WeaponHostile_Prysznic_x6,关卡专用模拟,1,20.0,0.0,0.0,0,1.1,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0

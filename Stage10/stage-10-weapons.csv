@@ -1,0 +1,43 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 9,Enemy Tank Red_RocketLauncher,WeaponHostile_Missile_L5_TankLauncher,周期推算,1,120.0,0.0,0.0,0.0,1.25,Missile,BulletMissile,6.5,1.0,1,0.0,0.0,0.0,0.0,7.0,1.1,8.0,1.0,6.0
+编队 12,Enemy Tank Red_RocketLauncher,WeaponHostile_Missile_L5_TankLauncher,周期推算,1,120.0,0.0,0.0,0.0,1.25,Missile,BulletMissile,6.5,1.0,1,0.0,0.0,0.0,0.0,7.0,1.1,8.0,1.0,6.0
+编队 13,Enemy Tank Red_RocketLauncher,WeaponHostile_Missile_L5_TankLauncher,周期推算,1,120.0,0.0,0.0,0.0,1.25,Missile,BulletMissile,6.5,1.0,1,0.0,0.0,0.0,0.0,7.0,1.1,8.0,1.0,6.0
+编队 16,Enemy Tank Red_BIGGER,WeaponHostile_Sikacz_L2_TankBIGGER,周期推算,1,70.0,3.0,1.0,0.0,1.25,Sikacz,BulletSimple,1.7,1.0,5.0,0.1,0.0,2.0,0.0,-1.0,0.0,1.7,0.0,0.0
+编队 17,Enemy Tank Red_BIGGER,WeaponHostile_Sikacz_L2_TankBIGGER,周期推算,1,70.0,3.0,1.0,0.0,1.25,Sikacz,BulletSimple,1.7,1.0,5.0,0.1,0.0,2.0,0.0,-1.0,0.0,1.7,0.0,0.0
+编队 18,Enemy Helicopter Red,WeaponHostile_Missile_L2,周期推算,2,60.0,1.0,2.0,0.0,1.25,Missile,BulletMissile,1.7,1.0,1,0.0,0.0,0.0,0.0,5.0,2.0,3.0,1.0,2.0
+编队 19,Enemy Helicopter Red,WeaponHostile_Missile_L2,周期推算,2,60.0,1.0,2.0,0.0,1.25,Missile,BulletMissile,1.7,1.0,1,0.0,0.0,0.0,0.0,5.0,2.0,3.0,1.0,2.0
+编队 22,Enemy Tank Red_BIGGER_animated,WeaponHostile_Sikacz_L2_TankBIGGER,周期推算,1,90.0,4.0,1.0,0.0,1.25,Sikacz,BulletSimple,1.7,1.0,5.0,0.1,0.0,2.0,0.0,-1.0,0.0,1.7,0.0,0.0
+编队 27,Boss_stage10_GarnekOfToxik,WeaponHostile_KillerMulti,无固定射速，不自动发射,1,0.0,0.0,0.0,0.0,1.25,MissileMulti,BulletMissile,14.0,1.0,1,0.0,0.0,0.0,0.0,4.0,0.0,12.0,4.0,4.0
+编队 27,Boss_stage10_GarnekOfToxik,WeaponHostile_Prysznic_x12,周期推算,1,20.0,5.0,5.0,0.0,1.25,Prysznic,BulletSimple,1.0,12.0,3.0,0.3,0.0,0.0,0.0,12.0,0.0,1.0,0.0,0.0
+编队 27,Boss_stage10_GarnekOfToxik,WeaponHostile_Prysznic_x12_boss06,后续阶段或条件武器，不自动发射,1,60.0,5.0,5.0,0.0,1.25,Prysznic,BulletSimple,2.0,12.0,3.0,0.05,3.0,0.0,0.0,12.0,0.0,2.0,0.0,0.0
+编队 27,Boss_stage10_GarnekOfToxik,WeaponHostile_Sikacz_L1_MiniBossHeli,周期推算,4,10.0,0.0,0.0,0.0,1.25,Sikacz,BulletSimple,2.0,1.0,12.0,0.064,0.0,2.5,0.0,-1.0,0.0,2.0,0.0,0.0
+场景 5,TowerSingleShot_New (2),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 6,TowerSingleShot_New,WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 7,TowerSingleShot_New (1),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 8,TowerSingleShot_New (2),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 9,TowerSingleShot_New,WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 10,TowerSingleShot_New (1),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 15,TowerSingleShot_New (1),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 16,TowerSingleShot_New,WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 17,TowerSingleShot_New (2),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 18,Tower6,WeaponHostile_Prysznic_x6,周期推算,1,30.0,4.0,2.0,0,1.25,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0
+场景 19,Tower6,WeaponHostile_Prysznic_x6,周期推算,1,30.0,4.0,2.0,0,1.25,Prysznic,BulletSimple,1.0,6.0,3.0,0.25,0.0,0.0,0.0,10.0,0.0,1.0,0.0,0.0
+场景 24,TowerSingleShot_New (2),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 26,TowerSingleShot_New (2),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 27,TowerSingleShot_New,WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 28,TowerSingleShot_New,WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 29,Enemy Tank Blue (train) (3),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 30,TowerSingleShot_New (1),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 31,TowerSingleShot_New (1),WeaponHostile_SingleShot_L2_longslow,周期推算,1,60.0,3.0,2.0,0,1.25,SingleShot,BulletSimple,1.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 33,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 35,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 39,Enemy Tank Blue (train) (2),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 41,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 43,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 49,Enemy Tank Blue (train) (4),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 56,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 58,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 71,Enemy Tank Blue (train),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 73,Enemy Tank Blue (train) (1),WeaponHostile_SingleShot_L1,周期推算,1,35.0,0.0,0.0,0,1.25,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+场景 76,Tower6_snake_L1,WeaponHostile_Prysznic_x6_snake L1,周期推算,1,7.0,3.0,1.0,0,1.25,Prysznic2,BulletSimple,0.8,5.0,20.0,0.25,0.0,0.0,0.0,11.0,0.0,0.8,0.0,0.0
+场景 77,Tower6_snake_L1,WeaponHostile_Prysznic_x6_snake L1,周期推算,1,7.0,3.0,1.0,0,1.25,Prysznic2,BulletSimple,0.8,5.0,20.0,0.25,0.0,0.0,0.0,11.0,0.0,0.8,0.0,0.0

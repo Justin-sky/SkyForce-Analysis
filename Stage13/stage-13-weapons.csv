@@ -1,0 +1,50 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 2,MiniBoss_Spider_Stage 13,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,60.0,2.0,4.0,0.0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+编队 2,MiniBoss_Spider_Stage 13,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 33,Enemy Dish LUK stage 13_DeadHand,WeaponHostile_Prysznic_x16_Fast2Slow NoROT,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,8.0,16.0,1,0.04,0.0,0.0,0.0,1.2,1.0,1.0,0.0,0.0
+编队 48,Enemy Dish LUK stage 13_DeadHand,WeaponHostile_Prysznic_x16_Fast2Slow NoROT,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,8.0,16.0,1,0.04,0.0,0.0,0.0,1.2,1.0,1.0,0.0,0.0
+编队 65,MiniBoss_Spider_Stage 13a,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,60.0,2.0,4.0,0.0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+编队 65,MiniBoss_Spider_Stage 13a,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 66,MiniBoss_Spider_Stage 13b,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,60.0,2.0,4.0,0.0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+编队 66,MiniBoss_Spider_Stage 13b,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 67,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 67,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 68,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 68,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 69,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 69,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 70,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 70,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 71,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 71,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 72,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_Fastx5,周期推算,1,500.0,6.0,2.0,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 72,Enemy_LUK_stage13_v3_tom_kamikaze,WeaponHostile_SingleShot_L2_MinibossHeli Slower,周期推算,1,160.0,4.0,2.0,0.0,1.3,SingleShot,BulletSimple,0.8,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,0.8,0.0,0.0
+编队 73,Enemy Dish LUK stage 13_DeadHand Bigger,WeaponHostile_Prysznic_x16_Fast2Slow NoROT STOP,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,8.0,6.0,1,0.04,0.0,0.0,0.0,-1.0,1.0,0.2,0.0,0.0
+编队 74,Enemy Dish LUK stage 13_DeadHand Bigger,WeaponHostile_Prysznic_x16_Fast2Slow NoROT STOP,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,8.0,6.0,1,0.04,0.0,0.0,0.0,-1.0,1.0,0.2,0.0,0.0
+编队 75,Enemy Dish LUK stage 13_DeadHand Bigger,WeaponHostile_Prysznic_x16_Fast2Slow NoROT STOP,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,8.0,6.0,1,0.04,0.0,0.0,0.0,-1.0,1.0,0.2,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_HighVelocityDummy,动画占位，不按普通弹发射,1,0.0,0.0,0.0,0.0,1.3,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_Laser_L5_Omega,周期推算,4,25.0,0.0,2.0,0.0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,0.2,-1.0,0.0,0.0,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_Missile_L9_Omega,后续阶段或条件武器，不自动发射,2,10.0,0.0,0.0,0.0,1.3,Sikacz,BulletMissile,1.0,1.0,12.0,0.13,0.0,0.0,0.0,2.0,0.5,10.0,7.0,7.0
+编队 82,Boss_stage13_Omega,WeaponHostile_PrysznicOmega_Frag,后续阶段或条件武器，不自动发射,1,15.0,5.0,3.0,0.0,1.3,Prysznic,BulletFrag,6.0,24.0,1,0.25,3.0,0.0,0.0,1.6,1.0,0.0,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_PrysznicOmega_FragSide,后续阶段或条件武器，不自动发射,2,15.0,7.0,3.0,0.0,1.3,Prysznic,BulletFrag,6.0,10.0,3.0,0.25,10.0,0.0,0.0,1.6,1.0,0.0,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_PrysznicOmega_x20,后续阶段或条件武器，不自动发射,1,9.0,0.0,0.0,0.0,1.3,Prysznic,BulletSimple,0.7,16.0,4.0,1.0,11.25,0.0,0.0,12.0,0.0,0.7,0.0,0.0
+编队 82,Boss_stage13_Omega,WeaponHostile_SikaczKillerOmega,周期推算,2,5.0,0.0,0.0,1.0,1.3,Sikacz,BulletMissile,8.0,1.0,90.0,0.033,0.0,10.0,0.0,0.6,0.0,24.0,4.0,4.0
+编队 82,Boss_stage13_Omega,WeaponHostile_NoBulletDummy,动画占位，不按普通弹发射,4,10.0,5.0,8.0,0.0,1.3,SingleShot,BulletSimple,2.5,1.0,1,0.0,0.0,0.0,0.0,0.01,0.0,2.5,0.0,0.0
+场景 3,TowerSikacz_Dead_Hand,WeaponHostile_Sikacz14_L2_SPEED SLOW,可选击毁示例,1,25.0,2.0,1.0,0,1.3,Sikacz,BulletAccelerated,12.0,1.0,30.0,0.02,0.0,3.0,0.0,6.0,1.0,1.5,0.0,0.0
+场景 4,TowerSikacz_Dead_Hand,WeaponHostile_Sikacz14_L2_SPEED SLOW,可选击毁示例,1,25.0,2.0,1.0,0,1.3,Sikacz,BulletAccelerated,12.0,1.0,30.0,0.02,0.0,3.0,0.0,6.0,1.0,1.5,0.0,0.0
+场景 5,Dead_Hand,WeaponHostile_Prysznic_x16_slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0,1.3,Prysznic,BulletAccelerated,9.0,10.0,4.0,0.035,3.0,0.0,0.0,5.0,1.0,1.5,0.0,0.0
+场景 6,Dead_Hand,WeaponHostile_Prysznic_x16_slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0,1.3,Prysznic,BulletAccelerated,9.0,10.0,4.0,0.035,3.0,0.0,0.0,5.0,1.0,1.5,0.0,0.0
+场景 11,Enemy_Drone_stage13,激光无人机,场景激光对 48.5911 / 50.5911 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 13,Enemy_Drone_stage13,激光无人机,场景激光对 49.5911 / 51.5911 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 15,Enemy_Drone_stage13,激光无人机,场景激光对 52.5911 / 54.5911 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 16,Enemy_Drone_stage13,激光无人机,场景激光对 57.0911 / 59.0911 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 17,Enemy_Drone,激光无人机,场景激光对 74.0978 / 75.0978 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 18,Enemy_Drone,激光无人机,场景激光对 73.0978 / 74.0978 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 19,TowerLaserWyginajacy LONG S13,WeaponHostile_Laser_L1_wyginajacy_Long_S13,周期推算,1,80.0,6.0,2.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.5,-1.0,0.0,0.0,0.0,0.0
+场景 20,TowerLaserWyginajacy LONG S13,WeaponHostile_Laser_L1_wyginajacy_Long_S13,周期推算,1,80.0,6.0,2.0,0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.5,-1.0,0.0,0.0,0.0,0.0
+场景 23,Tower6_spread_stage13,WeaponHostile_Prysznic_x1x30spread_stage13,周期推算,1,30.0,3.0,2.0,0,1.3,Prysznic,BulletSimple,0.65,1.0,10.0,0.022,0.0,0.0,0.0,-1.0,0.0,0.65,0.0,0.0
+场景 24,Tower6_spread_stage13 (1),WeaponHostile_Prysznic_x1x30spread_stage13,周期推算,1,30.0,3.0,2.0,0,1.3,Prysznic,BulletSimple,0.65,1.0,10.0,0.022,0.0,0.0,0.0,-1.0,0.0,0.65,0.0,0.0
+场景 26,Tower6_x3_static Stage13,WeaponHostile_SingleShot_L4_seria x5 stage 13,周期推算,1,15.0,4.0,2.0,0,1.3,Sikacz,BulletSimple,0.5,1.0,5.0,0.4,0.0,0.0,0.0,15.0,0.0,0.5,0.0,0.0
+场景 28,Tower6_x3_static Stage13 (3),WeaponHostile_SingleShot_L4_seria x5 stage 13,周期推算,1,15.0,4.0,2.0,0,1.3,Sikacz,BulletSimple,0.5,1.0,5.0,0.4,0.0,0.0,0.0,15.0,0.0,0.5,0.0,0.0
+场景 31,Tower6_x3_static Stage13 (2),WeaponHostile_SingleShot_L4_seria x5 stage 13,周期推算,1,15.0,4.0,2.0,0,1.3,Sikacz,BulletSimple,0.5,1.0,5.0,0.4,0.0,0.0,0.0,15.0,0.0,0.5,0.0,0.0
+场景 37,Tower6_x3_static Stage13 (1),WeaponHostile_SingleShot_L4_seria x5 stage 13,周期推算,1,15.0,4.0,2.0,0,1.3,Sikacz,BulletSimple,0.5,1.0,5.0,0.4,0.0,0.0,0.0,15.0,0.0,0.5,0.0,0.0

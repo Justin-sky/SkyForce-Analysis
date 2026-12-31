@@ -1,0 +1,28 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 11,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 16,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 19,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 31,MiniBoss_laser,WeaponHostile_Laser_L2_MiniBoss,周期推算,1,20.0,0.0,0.0,1.0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+编队 32,MiniBoss_multix3,WeaponHostile_SingleShot_L2_MinibossHeli,周期推算,3,30.0,3.0,1.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 35,MiniBoss_multix3,WeaponHostile_SingleShot_L2_MinibossHeli,周期推算,3,30.0,3.0,1.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 39,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 40,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 41,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 43,Enemy Tank Orange,WeaponHostile_SingleShot_L1,周期推算,1,25.0,0.0,0.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 45,Enemy Helicopter Orange,WeaponHostile_Missile_L1,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 46,Enemy Helicopter Orange,WeaponHostile_Missile_L1,周期推算,1,15.0,4.0,1.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 47,Boss_stage02_Hela,WeaponHostile_Laser_L2,周期推算,2,28.0,0.0,0.0,0.0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.0,-1.0,0.0,0.0,0.0,0.0
+编队 47,Boss_stage02_Hela,WeaponHostile_Sikacz_L3,周期推算,2,16.0,0.0,0.0,0.0,1.0,Sikacz,BulletSimple,1.5,1.0,22.0,0.05,0.0,2.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 47,Boss_stage02_Hela,WeaponHostile_Prysznic_x16_boss02_modTV,周期推算,1,120.0,0.0,0.0,0.0,1.0,Prysznic,BulletSimple,3.0,14.0,3.0,0.035,-3.5,0.0,0.0,12.0,0.0,3.0,0.0,0.0
+场景 2,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 4,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,周期推算,1,40.0,0.0,0.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 6,TowerLaserHorizontal,WeaponHostile_Laser_L1_Evolved,周期推算,1,40.0,0.0,0.0,0,1.0,Laser,,0.0,1.0,1,0.0,0.0,0.0,2.0,-1.0,0.0,0.0,0.0,0.0
+场景 8,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 10,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 12,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 13,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 15,Tower1_45,WeaponHostile_SingleShot_L3_seria x3,周期推算,1,18.0,0.0,0.0,0,1.0,Sikacz,BulletSimple,1.0,1.0,3.0,0.235,0.0,0.0,0.0,-1.0,0.0,1.0,0.0,0.0
+场景 21,TowerSingleShot_3x,WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 22,TowerSingleShot_3x,WeaponHostile_SingleShot_L1_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 29,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 30,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0

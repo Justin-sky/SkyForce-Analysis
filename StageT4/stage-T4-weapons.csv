@@ -1,0 +1,15 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+场景 3,TowerEXPE6_prysznicx16,WeaponHostileEXP_Prysznic_x16,周期推算,1,10.0,2.0,2.0,0,1.0,Prysznic,BulletSimple,0.4,12.0,3.0,0.35,0.0,0.0,0.0,15.0,0.0,0.4,0.0,0.0
+场景 4,TowerEXP6_prysznicx16 (1),WeaponHostileEXP_Prysznic_x16,周期推算,1,10.0,2.0,2.0,0,1.0,Prysznic,BulletSimple,0.4,12.0,3.0,0.35,0.0,0.0,0.0,15.0,0.0,0.4,0.0,0.0
+场景 5,TowerEXPE6_x3_static,WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 10,TowerEXP6_x3_static (2),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 11,TowerEXP6_x3_static (1),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 12,TowerEXPE6_prysznicx10 rOT,WeaponHostileEXP_Prysznic_x8 ROT,周期推算,1,10.0,3.0,2.0,0,1.0,Prysznic,BulletSimple,0.4,8.0,6.0,0.18,4.0,0.0,0.0,10.0,0.0,0.4,0.0,0.0
+场景 15,TowerEXPE6_prysznicx5 rOT,WeaponHostileEXP_Prysznic_x5 ROT,周期推算,1,25.0,3.0,3.0,0,1.0,Prysznic,BulletSimple,0.4,5.0,6.0,0.2,4.0,0.0,0.0,15.0,0.0,0.4,0.0,0.0
+场景 16,TowerEXPE6_prysznicx5 rOT,WeaponHostileEXP_Prysznic_x5 ROT,周期推算,1,25.0,3.0,3.0,0,1.0,Prysznic,BulletSimple,0.4,5.0,6.0,0.2,4.0,0.0,0.0,15.0,0.0,0.4,0.0,0.0
+场景 18,TowerEXPE6_x1_static,WeaponHostileEXP_SingleShot_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 19,TowerEXPE6_x1_static (1),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,25.0,3.0,1.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 22,TowerEXPE6_prysznicx5 rOT,WeaponHostileEXP_Prysznic_x5 ROT,周期推算,1,25.0,3.0,3.0,0,1.0,Prysznic,BulletSimple,0.4,5.0,6.0,0.2,4.0,0.0,0.0,15.0,0.0,0.4,0.0,0.0
+场景 23,TowerEXP6_x3_static (5),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 24,TowerEXP6_x3_static (4),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0
+场景 25,TowerEXP6_x3_static (3),WeaponHostileEXP_SingleShot_seria x3,周期推算,1,10.0,3.0,2.0,0,1.0,Sikacz,BulletSimple,0.7,1.0,20.0,0.1,0.0,0.0,0.0,-1.0,0.0,0.7,0.0,0.0

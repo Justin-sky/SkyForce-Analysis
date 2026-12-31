@@ -1,0 +1,46 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 1,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 2,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 7,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 8,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 9,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 10,MiniBoss_Spider_Killer Stage 15,WeaponHostile_CannonDouble_L2_tanks04,周期推算,1,90.0,3.0,3.0,0.0,1.3,Missile2,BulletMissile,12.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,12.0,4.0,4.0
+编队 11,MiniBoss_Spider_Laser Stage 15,WeaponHostile_Laser_L1_wyginajacy_Long_S13,周期推算,1,60.0,50.0,1.0,0.0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.5,-1.0,0.0,0.0,0.0,0.0
+编队 12,MiniBoss_Spider_Stage 13a,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,60.0,2.0,4.0,0.0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+编队 12,MiniBoss_Spider_Stage 13a,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 13,MiniBoss_Spider_Laser Stage 15,WeaponHostile_Laser_L1_wyginajacy_Long_S13,周期推算,1,60.0,50.0,1.0,0.0,1.3,Laser,,0.0,1.0,1,0.0,0.0,0.0,1.5,-1.0,0.0,0.0,0.0,0.0
+编队 14,MiniBoss_Spider_Stage 13b,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,60.0,2.0,4.0,0.0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+编队 14,MiniBoss_Spider_Stage 13b,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 18,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 19,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 20,MiniBoss_LUK_stage15_v4 tom,WeaponHostile_SingleShot_L2_Fastx5,周期推算,2,500.0,5.0,1.5,0.0,1.3,SingleShot,BulletSimple,4.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,4.0,0.0,0.0
+编队 21,MiniBoss_Xwing_Gatling,WeaponHostile_Sikacz_Xwing,周期推算,2,120.0,3.0,2.0,0.0,1.3,Sikacz,BulletMissile,6.0,1.0,12.0,0.03,0.0,5.0,0.0,1.1,0.0,16.0,4.0,4.0
+编队 21,MiniBoss_Xwing_Gatling,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 22,Enemy Plane Kopruch,WeaponHostile_Missile_L3,可选击毁示例,2,0.0,0.0,0.0,0.0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+编队 23,Enemy Plane Kopruch,WeaponHostile_Missile_L3,可选击毁示例,2,0.0,0.0,0.0,0.0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+编队 24,Enemy Plane Kopruch,WeaponHostile_Missile_L3,可选击毁示例,2,0.0,0.0,0.0,0.0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+编队 25,MiniBoss_Xwing_Rocket,WeaponHostile_Missile_L8_Crazy_s09,周期推算,2,30.0,0.0,0.0,0.0,1.3,Sikacz,BulletMissile,5.0,1.0,8.0,0.12,0.0,0.0,0.0,3.0,0.0,5.0,3.0,0.0
+编队 25,MiniBoss_Xwing_Rocket,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 30,MiniBoss_Xwing_Rocket_V2,WeaponHostile_Missile_L8_Dir_Stage15,周期推算,1,20.0,2.0,2.0,0.0,1.3,Sikacz,BulletMissile,10.0,1.0,10.0,0.001,0.0,0.0,0.0,5.0,5.0,12.0,0.0,0.0
+编队 30,MiniBoss_Xwing_Rocket_V2,WeaponHostile_Prysznic_x16_Fast2Slow_modTV,可选击毁示例,1,0.0,0.0,0.0,0.0,1.3,Prysznic,BulletAccelerated,9.0,14.0,5.0,0.035,-2.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0
+编队 31,Enemy Plane Kopruch,WeaponHostile_Missile_L3,可选击毁示例,2,0.0,0.0,0.0,0.0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+编队 32,Enemy Plane Kopruch,WeaponHostile_Missile_L3,可选击毁示例,2,0.0,0.0,0.0,0.0,1.3,Missile,BulletMissile,3.0,1.0,1,0.0,0.0,0.0,0.0,7.0,3.0,5.0,1.0,2.0
+场景 4,Enemy_Drone_stage15,激光无人机,场景激光对 38.7244 / 39.7244 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 5,Enemy_Drone_stage15,激光无人机,场景激光对 42.7244 / 43.7244 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 6,Enemy_Drone_stage15,激光无人机,场景激光对 47.7244 / 48.7244 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 19,Enemy_Drone_stage15,激光无人机,场景激光对 128.1778 / 129.1778 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 20,Enemy_Drone_stage15,激光无人机,场景激光对 129.1778 / 130.1778 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 21,Enemy_Drone_stage15,激光无人机,场景激光对 130.6778 / 131.6778 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 22,Enemy_Drone_stage15,激光无人机,场景激光对 132.6778 / 133.6778 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 25,Enemy_Drone_stage15,激光无人机,场景激光对 136.6778 / 137.6778 秒,2,,,,,1.3,,,,,,,,,,,,,,
+场景 29,Tower_Bicz,WeaponHostile_Laser_Bicz,周期推算,1,1200.0,50.0,1.0,0,1.3,Bicz,,5.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,5.0,0.0,0.0
+场景 30,Tower_Bicz (1),WeaponHostile_Laser_Bicz,周期推算,1,1200.0,50.0,1.0,0,1.3,Bicz,,5.0,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,5.0,0.0,0.0
+场景 31,TowerLaser_snowman,WeaponHostile_HighVelocityDummy,动画占位，不按普通弹发射,1,25.0,3.0,5.0,0,1.3,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 32,TowerLaser_snowman (1),WeaponHostile_HighVelocityDummy,动画占位，不按普通弹发射,1,25.0,3.0,5.0,0,1.3,SingleShot,BulletSimple,200.0,1.0,1,0.0,0.0,0.0,0.0,9.0,0.0,200.0,0.0,0.0
+场景 39,Tower4_spiral stage15 (2),WeaponHostile_Prysznic_x3_spiral STAGE15,周期推算,1,10.0,0.0,0.0,0,1.3,Prysznic,BulletSimple,0.8,3.0,13.0,0.11,8.0,0.0,0.0,12.0,0.0,0.8,0.0,0.0
+场景 40,Tower4_spiral stage15 (3),WeaponHostile_Prysznic_x3_spiral STAGE15,周期推算,1,10.0,0.0,0.0,0,1.3,Prysznic,BulletSimple,0.8,3.0,13.0,0.11,8.0,0.0,0.0,12.0,0.0,0.8,0.0,0.0
+场景 41,TowerDoubleShot3 (2),WeaponHostile_CannonDouble_L2,周期推算,1,90.0,3.0,3.0,0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+场景 42,TowerDoubleShot3 (4),WeaponHostile_CannonDouble_L2,周期推算,1,90.0,3.0,3.0,0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0
+场景 43,Tower4_spiral stage15 (4),WeaponHostile_Prysznic_x3_spiral STAGE15,周期推算,1,10.0,0.0,0.0,0,1.3,Prysznic,BulletSimple,0.8,3.0,13.0,0.11,8.0,0.0,0.0,12.0,0.0,0.8,0.0,0.0
+场景 44,Tower4_spiral stage15 (1),WeaponHostile_Prysznic_x3_spiral STAGE15,周期推算,1,10.0,0.0,0.0,0,1.3,Prysznic,BulletSimple,0.8,3.0,13.0,0.11,8.0,0.0,0.0,12.0,0.0,0.8,0.0,0.0
+场景 45,TowerDoubleShot3_ShieldBrake,WeaponHostile_CannonDouble_L3_ShieldBrake,周期推算,1,80.0,3.0,2.0,0,1.3,Missile2,BulletMissile,16.0,2,1,0.0,0.0,0.0,0.0,4.0,0.0,18.0,4.0,4.0

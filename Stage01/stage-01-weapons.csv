@@ -1,0 +1,15 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 3,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 6,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 8,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 11,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 15,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 17,Enemy Tank Orange_EXP_dust,WeaponHostile_SingleShot_L1,周期推算,1,25.0,5.0,2.0,0.0,1.0,SingleShot,BulletSimple,1.5,1.0,1,0.0,0.0,0.0,0.0,-1.0,0.0,1.5,0.0,0.0
+编队 19,Enemy Helicopter Orange_idle,WeaponHostile_Missile_L1,周期推算,1,15.0,0.0,0.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 20,Enemy Helicopter Orange_idle,WeaponHostile_Missile_L1,周期推算,1,15.0,0.0,0.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 21,Enemy Helicopter Orange_idle,WeaponHostile_Missile_L1,周期推算,1,15.0,0.0,0.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,2.5,2.5,0.7,10.0
+编队 26,Enemy Helicopter Orange_stage1,WeaponHostile_Missile_L1_stage1easy,周期推算,1,15.0,0.0,0.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,1.0,2.5,0.75,10.0
+编队 28,Enemy Helicopter Orange_stage1,WeaponHostile_Missile_L1_stage1easy,周期推算,1,15.0,0.0,0.0,0.0,1.0,Missile,BulletMissile,1.5,1.0,1,0.0,0.0,0.0,0.0,5.0,1.0,2.5,0.75,10.0
+编队 32,Boss_stage01_Hela,WeaponHostile_Sikacz_L1_BossHeli,周期推算,1,22.0,5.0,3.0,0.0,1.0,Sikacz,BulletSimple,2.0,1.0,12.0,0.064,0.0,2.5,0.0,-1.0,0.0,2.0,0.0,0.0
+编队 32,Boss_stage01_Hela,WeaponHostile_SingleShot_L1_seria x3,周期推算,4,30.0,3.0,1.0,0.0,1.0,Sikacz,BulletSimple,2.5,1.0,3.0,0.2,0.0,0.0,0.0,-1.0,0.0,2.5,0.0,0.0
+场景 8,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0

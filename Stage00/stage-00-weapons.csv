@@ -1,0 +1,7 @@
+﻿来源,场景节点或预制体,武器,模拟方式,同参数槽数,普通射速字段_次每分,弹匣,装填秒,延迟下界,初始敌弹系数,脚本,弹体,速度,每批方向或弹数,轮数,间隔秒,轮间角,散布角,光束秒,寿命秒,追踪秒,末速,转向增量,转向上限
+编队 17,Boss_stage00_IntrOmegaByte,WeaponHostile_Sikacz_LX_Omega,后续阶段或条件武器，不自动发射,1,110.0,0.0,0.0,0.0,1.0,Sikacz,BulletSimple,1.0,1.0,14.0,0.085,0.0,2.0,0.0,-1.0,0.0,1.0,0.0,0.0
+编队 17,Boss_stage00_IntrOmegaByte,WeaponHostile_Prysznic_x16_boss02_modTV,后续阶段或条件武器，不自动发射,2,20.0,0.0,0.0,0.0,1.0,Prysznic,BulletSimple,3.0,14.0,3.0,0.035,-3.5,0.0,0.0,12.0,0.0,3.0,0.0,0.0
+编队 17,Boss_stage00_IntrOmegaByte,WeaponHostile_SingleShot_Railgun,后续阶段或条件武器，不自动发射,1,0.0,0.0,0.0,0.0,1.0,SingleShot,BulletMissile,6.0,1.0,1,0.0,0.0,0.0,0.0,2.0,0.0,20.0,4.0,4.0
+编队 17,Boss_stage00_IntrOmegaByte,WeaponHostile_PrysznicOmega_x20,后续阶段或条件武器，不自动发射,1,0.0,0.0,0.0,0.0,1.0,Prysznic,BulletSimple,0.7,16.0,4.0,1.0,11.25,0.0,0.0,12.0,0.0,0.7,0.0,0.0
+场景 1,TowerDoubleShot (1),WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
+场景 2,TowerDoubleShot,WeaponHostile_CannonDouble,周期推算,1,20.0,4.0,2.0,0,1.0,Missile2,BulletAccelerated,4.0,2,1,0.0,0.0,0.0,0.0,6.0,1.0,4.0,0.0,0.0
