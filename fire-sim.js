@@ -1,6 +1,6 @@
 /* Shared deterministic timeline. Events keep their emitting unit and shot time,
    so switching a route or scrubbing backwards never integrates stale positions. */
-function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump}){
+function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump,selection}){
 
   const el=k=>document.getElementById(k),rad=Math.PI/180,tau=Math.PI*2
   const inside=p=>p&&p[0]>=0&&p[0]<=640&&p[1]>=0&&p[1]<=360
@@ -194,12 +194,13 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
     const visible={shot:el('shots').checked,beam:el('beams').checked,rocket:el('rockets').checked}
     const other=el(scene?'showOthers':stage==='01'?'others':'other').checked
     const groundOn=el(scene?'showGround':'ground').checked
-    const selected=scene?[sel]:emp?[current]:fleet?group():order().map(n=>waves[n-1])
+    const selected=selection?selection():scene?[sel]:emp?[current]:fleet?group():order().map(n=>waves[n-1])
     let h='',shots='',tail='',bullets=0,lasers=0,missiles=0
     for(const e of buckets.get(Math.floor(t))||[]){
       const w=e.w,age=t-e.t
       if(age<-(e.warn||0)||age>=e.life||!visible[w.type])continue
       if(e.m.mode==='death'&&!el('counter').checked)continue
+      if(selection&&e.g&&!groundOn)continue
       if(!(e.g&&!emp?groundOn:other)&&!selected.includes(e.q))continue
       if(e.poolAt){
         const pt=e.poolAt(age)

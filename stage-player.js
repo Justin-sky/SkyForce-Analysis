@@ -23,7 +23,7 @@ window.stagePlayer = (() => {
     <p>入镜、开火起点、射界、炮口偏移与转向为估算。只演示当前路线与首领初期火力，不计算碰撞、伤害、条件布雷及后续拆件。无武器的单位不发射。${stage.startsWith('T')?'锦标赛取首圈配置。':''}${hasDeath?'击毁示例在可见窗口中点模拟一次反击，不移除原目标。':''}</p>
     <p id="spNote"></p><a download href="./stage-${stage}-weapons.csv">下载本关武器参数 CSV ↓</a></details>`
   const slider=id(sliderId),full=id('full'),play=id('play')
-  let raf=0,last=0,elapsed=0,ready=false,fire=null
+  let raf=0,last=0,elapsed=0,ready=false,fire=null,selection=null
   function pause(){
     cancelAnimationFrame(raf);raf=last=0
     play.textContent='▶ 播放';play.setAttribute('aria-pressed','false')
@@ -57,7 +57,11 @@ window.stagePlayer = (() => {
     raf=requestAnimationFrame(tick)
   }
   function bounds(){
-    if(scene){
+    if(selection){
+      const group=selection()
+      slider.min=full.checked?0:Math.max(0,Math.floor(Math.min(...group.map(spawn))*100)/100)
+      slider.max=full.checked?P.maxTime:Math.min(P.maxTime,Math.ceil(Math.max(...group.map(exit))*100)/100)
+    }else if(scene){
       slider.min=full.checked?0:Math.max(0,spawn(sel)-.28).toFixed(2)
       slider.max=full.checked?P.maxTime:Math.min(P.maxTime,exit(sel)+.35).toFixed(2)
     }
@@ -93,7 +97,8 @@ window.stagePlayer = (() => {
     if(scene)id('clock').textContent=time.toFixed(2)
     fire.draw(time)
   }
-  function mount(){
+  function mount(getSelection){
+    selection=getSelection
     const input=full.onchange
     full.onchange=()=>{
       pause()
@@ -105,7 +110,8 @@ window.stagePlayer = (() => {
     slider.oninput=()=>{pause();seekTo(+slider.value)}
     id('startAll').onclick=()=>{
       pause();full.checked=true
-      if(scene){bounds();seekTo(0)}
+      if(selection)focus(waves()[0],0)
+      else if(scene){bounds();seekTo(0)}
       else if(fleet)choose(1,0)
       else{current=emp?source()[0]:1;refresh(0)}
       start()
@@ -125,7 +131,7 @@ window.stagePlayer = (() => {
       'T99':'雪人激光按场景序列估算锁定和点亮时刻，未把动画占位武器当作高速子弹。'
     }[stage]
     id('spNote').textContent=note||''
-    fire=makeStageFire({stage,cfg,waves:waves(),ground:grounds(),early,emp,fleet,scene,screen,jump})
+    fire=makeStageFire({stage,cfg,waves:waves(),ground:grounds(),early,emp,fleet,scene,screen,jump,selection})
     ready=true
     if(emp)draw(+slider.value)
     else render(scene?current:+slider.value)
