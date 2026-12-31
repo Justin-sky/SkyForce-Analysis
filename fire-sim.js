@@ -1,6 +1,6 @@
 /* Shared deterministic timeline. Events keep their emitting unit and shot time,
    so switching a route or scrubbing backwards never integrates stale positions. */
-function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump,selection}){
+function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump,selection,groundVisible}){
 
   const el=k=>document.getElementById(k),rad=Math.PI/180,tau=Math.PI*2
   const inside=p=>p&&p[0]>=0&&p[0]<=640&&p[1]>=0&&p[1]<=360
@@ -27,6 +27,7 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
     const f=Math.min(1,age/du)*(q.uv.length-1),j=Math.min(q.uv.length-2,Math.floor(f))
     return pixels(q.uv[j].map((v,k)=>v+(q.uv[j+1][k]-v)*(f-j)))
   }
+  const empSource=emp&&ground.find(q=>q.key==='emp')
   const buckets=new Map(),examples=new Map()
   function remember(label,e,at,priority=0){
     const old=examples.get(label)
@@ -193,15 +194,15 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
     layer.style.pointerEvents='none'
     const visible={shot:el('shots').checked,beam:el('beams').checked,rocket:el('rockets').checked}
     const other=el(scene?'showOthers':stage==='01'?'others':'other').checked
-    const groundOn=el(scene?'showGround':'ground').checked
+    const empOn=empSource&&groundVisible(empSource)
     const selected=selection?selection():scene?[sel]:emp?[current]:fleet?group():order().map(n=>waves[n-1])
     let h='',shots='',tail='',bullets=0,lasers=0,missiles=0
     for(const e of buckets.get(Math.floor(t))||[]){
       const w=e.w,age=t-e.t
       if(age<-(e.warn||0)||age>=e.life||!visible[w.type])continue
       if(e.m.mode==='death'&&!el('counter').checked)continue
-      if(selection&&e.g&&!groundOn)continue
-      if(!(e.g&&!emp?groundOn:other)&&!selected.includes(e.q))continue
+      if(e.g&&!groundVisible(e.q))continue
+      if((!e.g||emp)&&!other&&!selected.includes(e.q))continue
       if(e.poolAt){
         const pt=e.poolAt(age)
         if(inside(pt)){
@@ -241,8 +242,8 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
         }
       }
     }
-    if(emp&&visible.rocket&&el('card').checked&&t>=5.85&&Math.floor((t-5.85)*60)<empTrace.length)missiles++
-    if(scene&&visible.beam&&groundOn)lasers+=ground.filter(q=>q.cat==='L'&&hit(q.win,t)).length
+    if(empOn&&visible.rocket&&el('card').checked&&t>=5.85&&Math.floor((t-5.85)*60)<empTrace.length)missiles++
+    if(scene&&visible.beam)lasers+=ground.filter(q=>q.cat==='L'&&groundVisible(q)&&hit(q.win,t)).length
     if(shots)h+='<g stroke-linecap="round"><path d="'+shots+'" stroke="#5e1d28" stroke-width="10"/><path d="'+shots+'" stroke="#ff6a41" stroke-width="8"/><path d="'+shots+'" stroke="#fff3a2" stroke-width="4"/></g>'
     if(el('showTarget').checked)tail+='<g transform="translate('+player(t).join(' ')+')" fill="#092535" stroke="white" stroke-width="2"><circle r="9"/><path d="M0 -15V-6M0 6V15M-15 0H-6M6 0H15"/><circle r="2" fill="white"/></g>'
     layer.innerHTML=h+tail

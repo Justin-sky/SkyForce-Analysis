@@ -28,13 +28,13 @@ function groundMark(q,x,y){
  return `<g class="mark" data-mark="${q.id}" transform="translate(${x} ${y})"><title>${q.id} ${txt(q.short)} · ${range(q.win)}</title>${ring}${shapes[q.cat]}</g>`
 }
 function draw(){
- const scene=getScene(current),showIds=$('showIds').checked
+ const scene=getScene(current).filter(([q])=>q.n||stagePlayer.groundVisible(q)),showIds=$('showIds').checked
  let s='<rect width="800" height="450" fill="#0a202d"/>'
  for(let x=100;x<800;x+=100)s+=`<path d="M${x} 0V450" stroke="${x===400?'#315260':'#183947'}" stroke-width="1.25"/>`
  for(let y=75;y<450;y+=75)s+=`<path d="M0 ${y}H800" stroke="#183947" stroke-width="1.25"/>`
  let marks='',main='',labels='',count=0,others=0,ground=new Map()
  selected.forEach((q,k)=>{
-  if(!q.n&&!$('showGround').checked)return
+  if(!q.n&&!stagePlayer.groundVisible(q))return
   const color=routeColors[k],j=k?0:unit
   for(const points of arrPoint(q,j)){
    s+=line(points,color,4.6,['','11 7','4 6'][k])
@@ -50,7 +50,7 @@ function draw(){
  })
  for(const [q,vs] of scene){
   const k=selected.indexOf(q)
-  if(q.n?k<0&&!$('showOthers').checked:!$('showGround').checked)continue
+  if(q.n&&k<0&&!$('showOthers').checked)continue
   if(!q.n)ground.set(q.short,(ground.get(q.short)||0)+1)
   if(k<0&&q.n&&$('showPaths').checked)s+=route(q,0,false)
   for(const [pt,j] of vs){
@@ -68,12 +68,12 @@ function draw(){
  }
  set('screen',s+marks+main+labels)
  $('groundText').textContent=$('showGround').checked?'此刻的地面点位　'+([...ground].map(([name,n])=>name+' × '+n).join('　')||'无'):'地面点位已隐藏'
- $('seen').textContent='选中 '+(sel.n||!$('showGround').checked?count:positions(sel,current).length)+' 个'+($('showOthers').checked?' · 其他 '+others+' 个':'')
+ $('seen').textContent='选中 '+(sel.n||!stagePlayer.groundVisible(sel)?count:positions(sel,current).length)+' 个'+($('showOthers').checked?' · 其他 '+others+' 个':'')
  stagePlayer.render(current);$('seek').value=current
  const here=(sel.n?'wave=':'id=')+sel.id+'&t='+fmt(current,5)+(unit?'&unit='+(unit+1):'')+(branchMap[sel.id]?'&route='+(branchMap[sel.id]+1):'')
  $('permalink').href=(window.top===window?'?':'../index.html?stage='+P.code+'&')+here
  if($('cursor'))$('cursor').setAttribute('transform',`translate(${axis.x(current)} 0)`)
- const ww=absWins(sel,unit),status=hit(ww,current)?'在画内':current<spawn(sel)?'未触发':current<ww[0][0]?'未入画':current<ww.at(-1)[1]?'暂时离画':'可见段结束'
+ const ww=absWins(sel,unit),status=!sel.n&&!stagePlayer.groundVisible(sel)?'已隐藏':hit(ww,current)?'在画内':current<spawn(sel)?'未触发':current<ww[0][0]?'未入画':current<ww.at(-1)[1]?'暂时离画':'可见段结束'
  const key=scene.map(([q,vs])=>q.id+':'+vs.length).join(',')+'-'+status+'-'+sel.id
  if(lastSelection!==key){
   lastSelection=key
@@ -222,7 +222,6 @@ function focus(q,atTime=null,scroll=false,j=0){
  if(!q)return
  pause();pauseTwin()
  sel=q;unit=clamp(j,0,(q.num||1)-1)
- if(!q.n)$('showGround').checked=true
  const group=groupOf(q)
  if(tab!==group||!shown.includes(q))setGroup(group)
  updateMenu();readout();lastSelection=null

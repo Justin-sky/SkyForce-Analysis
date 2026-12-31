@@ -77,9 +77,10 @@ window.stagePlayer = (() => {
   }
   function jump(index,time,death=false){
     pause();full.checked=true
-    for(const key of ['shots','beams','rockets','ground','other','others','showOthers','showGround'])if(id(key))id(key).checked=true
+    for(const key of ['shots','beams','rockets','other','others','showOthers'])if(id(key))id(key).checked=true
     if(hasDeath)id('counter').checked=death
     const q=index<0?grounds()[-index-1]:waves()[index]
+    if(index<0)revealGround(q)
     if(scene){bounds();focus(q,time)}
     else if(fleet)choose(ref(q),time)
     else if(emp){if(q.key==='emp'){id('card').checked=true;calcEMP()}go(ref(q),time)}
@@ -91,6 +92,73 @@ window.stagePlayer = (() => {
   }
   function waves(){return emp?[]:W}
   function grounds(){return early||emp?P:G}
+  // Share the visibility decision between the map, live counts and weapon events.
+  const groundMaster=id(scene?'showGround':'ground')
+  const layers=new Map()
+  const earlyKinds={EnemyCannon:'G',Human:'H',EnemyBox:'B',Ruin:'ruin',Shield:'shield',PowerStation:'P',Enemy:'object'}
+  function groundType(q){
+    if(early)return earlyKinds[q.kind]
+    if(emp)return q.kind==='T'?'G':q.kind==='D'?'cargo':q.kind
+    if(fleet&&q.type==='train')return 'T'
+    return q.cat
+  }
+  function groundVisible(q){
+    return groundMaster.checked&&layers.get(groundType(q))?.checked!==false
+  }
+  function syncLayers(){
+    for(const input of layers.values())input.disabled=!groundMaster.checked
+  }
+  function revealGround(q){
+    groundMaster.checked=true
+    const input=layers.get(groundType(q))
+    if(input)input.checked=true
+    syncLayers()
+  }
+  function setupLayers(){
+    const kinds=new Set(grounds().map(groundType))
+    const legend=id('ground-layers')
+    const categories=[
+      ['G','◆',emp?'炮位':'炮塔','#ff988b'],
+      ['T','▣','车载炮','#ffca82'],
+      ['M','▣',stage==='07'?'发射池':'六口导弹台','#ffca82'],
+      ['H','✚','待救者','#83d6ff'],
+      ['B','□','箱子','#d7e5ed'],
+      ['shield','⬡','护盾站','#eeb9ff'],
+      ['ruin','⬡','遗迹塔','#eeb9ff'],
+      ['P','⬡','补给站','#eeb9ff'],
+      ['object','■','场景物件','#f9d081'],
+      ['cargo','⬡','货运站','#eeb9ff'],
+      ['F','□',fleet?'其他可破坏物':'油桶与燃料罐','#f9d081'],
+      ['A','✳','感应空雷','#ff8cd6'],
+      ['K','●',stage==='10'?'列车停放机':'场景蜘蛛','#eeb9ff'],
+      ['V','◇','围栏玻璃','#eeb9ff'],
+      ['D','◇','激光无人机','#eeb9ff'],
+      ['L','╱','静态激光','#ffc36c'],
+      ['S',emp?'★':'✳',emp?'星群':'横移锯','#ffd273'],
+      ['W','▣','门体','#eeb9ff'],
+      ['R','◇','升空火箭','#eeb9ff']
+    ]
+    for(const [key,symbol,title,color] of categories){
+      if(!kinds.has(key))continue
+      const label=document.createElement('label')
+      label.innerHTML=`<input type="checkbox" data-layer="${key}" checked><b aria-hidden="true" style="color:${color}">${symbol}</b>${title}`
+      layers.set(key,label.querySelector('input'))
+      legend.append(label)
+    }
+    function redraw(){
+      syncLayers()
+      if(early)updateMarkers()
+      else if(emp)draw(+slider.value)
+      else{
+        if(fleet)configure()
+        draw()
+      }
+    }
+    groundMaster.onchange=redraw
+    legend.onchange=redraw
+    syncLayers()
+  }
+
   function render(time){
     if(!ready)return
     bounds()
@@ -99,6 +167,7 @@ window.stagePlayer = (() => {
   }
   function mount(getSelection){
     selection=getSelection
+    setupLayers()
     const input=full.onchange
     full.onchange=()=>{
       pause()
@@ -131,11 +200,11 @@ window.stagePlayer = (() => {
       'T99':'雪人激光按场景序列估算锁定和点亮时刻，未把动画占位武器当作高速子弹。'
     }[stage]
     id('spNote').textContent=note||''
-    fire=makeStageFire({stage,cfg,waves:waves(),ground:grounds(),early,emp,fleet,scene,screen,jump,selection})
+    fire=makeStageFire({stage,cfg,waves:waves(),ground:grounds(),early,emp,fleet,scene,screen,jump,selection,groundVisible})
     ready=true
     if(emp)draw(+slider.value)
     else render(scene?current:+slider.value)
   }
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
-  return {mount,pause,start,render,groupStart,get playing(){return !!raf}}
+  return {mount,pause,start,render,groupStart,groundVisible,get playing(){return !!raf}}
 })()

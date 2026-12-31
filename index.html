@@ -208,7 +208,10 @@
       byId('bossStudy').href='Boss/index.html'+(+n>=1&&+n<=15?'?stage='+Number(n)+(bossWave?'&wave='+encodeURIComponent(bossWave):''):'')
       viewer.title=item.title
       document.title=item.title+' · Sky Force Reloaded'
-      standalone.href=item.path+query
+      const url=new URL(item.path,location.href)
+      url.search=query
+      if(url.protocol!=='file:')url.searchParams.set('v','ground-1')
+      standalone.href=url.href
       byId('tabs').querySelector('[aria-current]')?.removeAttribute('aria-current')
       item.link.setAttribute('aria-current','page')
     }
