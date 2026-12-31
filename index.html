@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d37">
+  <title>Sky Force Reloaded · 关卡拆解</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column;
+      background: #f4f7f6; color: white; font: 15px/1.5 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+    }
+    header { background: #102d37 }
+    nav {
+      max-width: 1200px; margin: auto; padding: 8px 36px; display: flex;
+      align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand, #tabs, #standalone { display: flex; align-items: center; gap: 9px }
+    .brand { font-size: 17px; letter-spacing: .01em; font-weight: 650; white-space: nowrap }
+    .brand svg { color: #6aead0 }
+    #tabs { gap: 4px; font-variant-numeric: tabular-nums }
+    #tabs span { margin-right: 8px; color: #b1cdcf; font-size: 13px }
+    a { color: #dbedee; text-decoration: none; border-radius: 6px }
+    #tabs a { width: 39px; text-align: center; line-height: 36px; font-weight: 600 }
+    a:hover { background: #274852; color: white }
+    #tabs [aria-current] { background: #6aead0; color: #0c3237 }
+    #standalone { font-size: 14px; min-height: 36px; padding: 0 8px; gap: 6px; white-space: nowrap }
+    select { display: none; font: inherit; color: #fff; background: #183e48; border: 1px solid #658990; border-radius: 6px; height: 38px; padding: 0 6px }
+    :focus-visible { outline: 2px solid #ffce81; outline-offset: 2px }
+    iframe { border: 0; width: 100%; flex: 1; min-height: 0; display: block }
+    @media(max-width: 930px) {
+      nav { padding: 7px 18px }
+      #tabs { display: none }
+      select { display: block; width: min(40vw, 315px); margin-left: auto }
+    }
+    @media(max-width: 640px) {
+      .brand { font-size: 15px; gap: 6px }
+      .brand svg { width: 22px }
+      nav { gap: 6px; padding: 6px 10px }
+      #standalone span { display: none }
+      #standalone { width: 38px; justify-content: center }
+      select { width: 105px; font-size: 16px }
+    }
+    @media(max-width: 359px) { .brand svg { display: none } .brand { font-size: 13px } }
+    @media print { header { display: none } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="切换关卡">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M16 1c-1.4 0-2.6 4-2.8 10L2 19v3l11.5-4-.2 6L9 28v2l7-1.6 7 1.6v-2l-4.3-4-.2-6L30 22v-3l-11.2-8C18.6 5 17.4 1 16 1Z"/>
+        </svg>
+        Sky Force Reloaded
+      </div>
+      <div id="tabs"><span>关卡</span></div>
+      <select id="picker" aria-label="选择关卡">
+        <option value="01">第 01 关　出场节奏与上下包夹</option>
+        <option value="02">第 02 关　追击、躲弹与救援</option>
+        <option value="03">第 03 关　追机与拆炮的取舍</option>
+        <option value="04">第 04 关　蜘蛛车与橙机群</option>
+        <option value="05">第 05 关　失去武器后的航线</option>
+        <option value="06">第 06 关　三列交叉与双向列车</option>
+        <option value="07">第 07 关　九机压阵与最后四列</option>
+        <option value="08">第 08 关　三过中线与双翼攻防</option>
+        <option value="09">第 09 关　三列迎击与海上交火</option>
+      </select>
+      <a id="standalone" href="Stage01/stage-01.html" target="_blank" rel="noopener" aria-label="在新标签页单独打开当前关卡" title="在新标签页单独打开当前关卡">
+        <span>单独打开</span>
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 4H3v13h13v-5M9 11l8-8m-6 0h6v6"/>
+        </svg>
+      </a>
+    </nav>
+  </header>
+  <noscript><p style="color:#102d37">请启用 JavaScript 来查看编队路线和交互时间轴。</p></noscript>
+  <iframe id="viewer" title="关卡拆解"></iframe>
+  <script>
+    const picker = document.getElementById('picker');
+    const viewer = document.getElementById('viewer');
+    const standalone = document.getElementById('standalone');
+    const tabs = document.getElementById('tabs');
+    const stages = new Map();
+
+    for (const option of picker.options) {
+      const n = option.value;
+      const link = document.createElement('a');
+      link.href = '?stage=' + n;
+      link.textContent = n;
+      link.title = option.text;
+      link.setAttribute('aria-label', option.text);
+      tabs.append(link);
+      stages.set(n, { link, title: option.text, path: 'Stage' + n + '/stage-' + n + '.html' });
+    }
+
+    function showStage(n) {
+      const stage = stages.get(n);
+      picker.value = n;
+      viewer.title = stage.title;
+      document.title = stage.title + ' · Sky Force Reloaded';
+      standalone.href = stage.path;
+      tabs.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      stage.link.setAttribute('aria-current', 'page');
+    }
+
+    picker.addEventListener('change', () => location.assign(stages.get(picker.value).link.href));
+    // 关内的跨关链接也会切换页面，保持顶部导航和可分享的网址一致。
+    viewer.addEventListener('load', () => {
+      if (location.protocol === 'file:') return;
+      const current = viewer.contentWindow.location.pathname;
+      for (const [n, stage] of stages) {
+        if (current.endsWith('/' + stage.path) && !stage.link.hasAttribute('aria-current')) {
+          showStage(n);
+          history.replaceState(null, '', stage.link.href);
+          break;
+        }
+      }
+    });
+
+    const requested = new URLSearchParams(location.search).get('stage');
+    showStage(stages.has(requested) ? requested : '01');
+    viewer.src = standalone.href;
+  </script>
+</body>
+</html>
