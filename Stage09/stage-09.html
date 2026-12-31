@@ -1447,4 +1447,13 @@ $('facts').addEventListener('click',e=>{let a=e.target.closest('[data-rowlink]')
 
 if('ResizeObserver' in window){const sizing=new ResizeObserver(entries=>{for(const {target:q,contentRect:{width:w,height:h}} of entries)if(w&&h){if(q.id==='chart'){chart();draw()}else drawHeat()}});sizing.observe($('chart'));sizing.observe($('curve7'))}
 
+// 主线研究页和分享链接可定位到指定编队与开卷秒数。
+;(()=>{
+ const params=new URLSearchParams(location.search)
+ if(!params.has('wave')&&!params.has('id')&&!params.has('t'))return
+ const at=params.has('t')?Number(params.get('t')):null
+ if(at!==null&&(!Number.isFinite(at)||at<0||at>1000))return
+ const id=params.has('wave')?Number(params.get('wave')):(params.get('id')||'1').toUpperCase()
+ if(pick(id))choose(id,at,true)
+})()
 </script></body></html>

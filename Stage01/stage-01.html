@@ -200,4 +200,25 @@ $("enter").onclick=()=>{sortBy="entry";renderTable()}
 $("shortcuts").onclick=e=>{if(e.target.dataset.go){current=+e.target.dataset.go;refresh()}}
 renderTable();refresh()
 new ResizeObserver(drawTime).observe($("chart"))
+
+// 主线研究页和分享链接可定位到指定编队与开卷秒数。
+;(()=>{
+ const params=new URLSearchParams(location.search)
+ if(!params.has('wave')&&!params.has('id')&&!params.has('t'))return
+ const at=params.has('t')?Number(params.get('t')):null
+ if(at!==null&&(!Number.isFinite(at)||at<0||at>1000))return
+
+ const wave=Number(params.get('wave')||current)
+ if(!Number.isInteger(wave)||wave<1||wave>W.length)return
+ current=wave
+ refresh()
+ if(at!==null){
+  const scrub=$('scrub')
+  scrub.min=Math.min(+scrub.min,at)
+  scrub.max=Math.max(+scrub.max,at)
+  scrub.value=at
+  updateMarkers()
+ }
+ $('explorer').scrollIntoView({block:'start'})
+})()
 </script></body></html>

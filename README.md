@@ -1,10 +1,19 @@
 # Sky Force Reloaded 关卡拆解
 
-**[打开交互网页](https://justin-sky.github.io/SkyForce-Analysis/)　·　[全关对照](https://justin-sky.github.io/SkyForce-Analysis/?overview=1)　·　[下载 22 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/stage-summary.csv)**
+**[主线 15 关研究](https://justin-sky.github.io/SkyForce-Analysis/Campaign/)　·　[打开交互网页](https://justin-sky.github.io/SkyForce-Analysis/)　·　[全关对照](https://justin-sky.github.io/SkyForce-Analysis/?overview=1)　·　[下载 22 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/stage-summary.csv)**
 
 收录本次 PC 工程中启用的 22 个可玩场景，含序章、主线第 1–15 关、锦标赛 T1–T5 和圣诞锦标赛 T99。合计 772 组启用编队、3,663 个编队单位。每张循环地图只统计一套配置。
 
 先看[第 10 关的双列车](https://justin-sky.github.io/SkyForce-Analysis/?stage=10&wave=16&t=98)，再切到[第 13 关的方阵](https://justin-sky.github.io/SkyForce-Analysis/?stage=13&wave=33&t=98)。同样是第 98 秒，前者要从车载炮与地面炮之间选目标，后者要在 49 枚飞碟中找出两个击毁后反击的位置。
+
+## 主线 15 关怎样逐步加压
+
+[打开交互研究页](https://justin-sky.github.io/SkyForce-Analysis/Campaign/)　·　[阅读版](Campaign/campaign-notes.md)　·　[15 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/Campaign/campaign-15.csv)　·　[47 个片段 CSV](https://justin-sky.github.io/SkyForce-Analysis/Campaign/moments.csv)　·　[策划试排模板](https://justin-sky.github.io/SkyForce-Analysis/Campaign/design-sheet.csv)
+
+- [比较第 07、08 关](https://justin-sky.github.io/SkyForce-Analysis/Campaign/?a=7&b=8#compare)。两关各有 42 组、178 个编队单位，10 秒生成峰值从 32 降到 21，扣除主首领后的计数目标标称耐久却从 2,475.5 点升到 5,109 点。
+- [定位第 12 关的玻璃支援](https://justin-sky.github.io/SkyForce-Analysis/Campaign/?stage=12&t=132.7&track=x#pace)。同一张图可按进度或开卷秒数对齐各关，并切换生成、同屏、场景炮位、救援与特殊事件。点击片段可直接回看逐波路线。
+- [核对解锁门槛](https://justin-sky.github.io/SkyForce-Analysis/Campaign/#gates)，再[试排第 06 关的三列交会](https://justin-sky.github.io/SkyForce-Analysis/Campaign/#lab)。勋章门槛按未启用自由选关的原始主线规则计算。试排只平移原有可见时段，未重算碰撞、伤害或滚屏投影。
+- 主线研究单独统计 01–15，含 586 组、2,646 个编队单位。关卡阶段划分和设计动机为配置解读，非实测通关率。研究页数据内嵌，可离线打开 `Campaign/index.html`。
 
 ## 怎样读图
 
@@ -20,15 +29,15 @@
 | 关卡 | 编队 | 单位 | 10 秒峰值 | 观察重点 | 关键片段 |
 | :-- | --: | --: | --: | :-- | --: |
 | [序章](https://justin-sky.github.io/SkyForce-Analysis/?stage=00) | 17 | 117 | 53 | 镜头交给玩家后，三条折返线怎样在同一屏交会？ | [8.31 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=00&wave=2&t=8.31) |
-| [第 01 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) | 32 | 115 | 16 | 上下包夹的两队几乎同时出发，哪一队先入画？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) |
-| [第 02 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) | 47 | 159 | 24 | 追击、躲弹和救援如何穿插？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) |
-| [第 03 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) | 64 | 256 | 27 | 坦克和固定炮同时出现时，先追机还是先拆炮？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) |
-| [第 04 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) | 38 | 123 | 27 | 追击横移的蜘蛛车，还是拦下 47 架橙机？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) |
-| [第 05 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) | 0 | 0 | 0 | 失去武器后，如何穿过炮阵、救人和收星？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) |
-| [第 06 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) | 44 | 174 | 30 | 从三列交叉到双向列车，什么时候换边？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) |
-| [第 07 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) | 42 | 178 | 32 | 九架直升机压阵后，为什么最后四列容易漏掉？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) |
-| [第 08 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) | 42 | 178 | 21 | 三过中线的机群如何与地面火力交错？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) |
-| [第 09 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) | 33 | 156 | 23 | 三列迎击与海上交火，敌机最多时火力也最强吗？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) |
+| [第 01 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) | 32 | 115 | 16 | 上下包夹的两队几乎同时出发，哪一队先入画？ | [124.2 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=01&wave=26&t=124.2) |
+| [第 02 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) | 47 | 159 | 24 | 追击、躲弹和救援如何穿插？ | [25.5 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=02&wave=6&t=25.5) |
+| [第 03 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) | 64 | 256 | 27 | 坦克和固定炮同时出现时，先追机还是先拆炮？ | [220 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=03&wave=60&t=220) |
+| [第 04 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) | 38 | 123 | 27 | 追击横移的蜘蛛车，还是拦下 47 架橙机？ | [124.5 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=04&wave=27&t=124.5) |
+| [第 05 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) | 0 | 0 | 0 | 失去武器后，如何穿过炮阵、救人和收星？ | [108 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=05&id=T22&t=108) |
+| [第 06 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) | 44 | 174 | 30 | 从三列交叉到双向列车，什么时候换边？ | [205 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=06&id=T2-06&t=205) |
+| [第 07 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) | 42 | 178 | 32 | 九架直升机压阵后，为什么最后四列容易漏掉？ | [203.76 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=07&wave=40&t=203.76) |
+| [第 08 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) | 42 | 178 | 21 | 三过中线的机群如何与地面火力交错？ | [185.5 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=08&wave=32&t=185.5) |
+| [第 09 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) | 33 | 156 | 23 | 三列迎击与海上交火，敌机最多时火力也最强吗？ | [157.22 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=09&wave=30&t=157.22) |
 | [第 10 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=10) | 27 | 117 | 23 | 空中留白时，两列车上的炮位怎样接管压力？ | [98 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=10&wave=16&t=98) |
 | [第 11 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=11) | 23 | 98 | 24 | 六车接力之后，巨型履带车怎样从背景驶入战场？ | [73.5 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=11&wave=12&t=73.5) |
 | [第 12 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=12) | 28 | 138 | 26 | 约 79.55 秒没有新编队，为什么还要抢时间打碎玻璃？ | [132.7 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=12&id=V09&t=132.7) |

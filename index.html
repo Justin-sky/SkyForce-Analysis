@@ -77,6 +77,17 @@
     @media(max-width:690px){.brand{font-size:0;gap:0}.brand svg{width:26px}nav{gap:8px;padding:6px 12px}select{flex:1;width:0;min-width:0}#standalone{width:32px}.filters{gap:5px}.ctrl{justify-content:flex-start}.ctrl select{flex:none;min-width:100px}#indexSheet{width:96vw;max-height:96dvh;border-radius:10px}.topline,.ctrl,.tablefoot,.crow{padding-inline:12px}.topline small{display:none}.ctrl{gap:7px}#indexSheet button,#indexSheet select,#indexSheet .dl{font-size:13px;padding:6px 8px}.tablefoot{display:block}.dl{display:inline-block;margin-top:6px!important}}
     @media(max-width:560px){.crow{grid-template-columns:64px minmax(95px,1fr) 80px;grid-template-rows:auto auto;gap:0 5px;padding-block:5px}.crow .stageAnchor{grid-row:2;grid-column:1/4;color:#4c6669;font-size:13px}.crow a{min-height:26px;padding:3px 0}.crow .spot{grid-column:3;grid-row:1}.chead{line-height:26px;grid-template-rows:auto;font-size:12px}.chead .topic{display:none}.chead span:last-child{text-align:right}.barcell{grid-row:1;grid-column:2}.ctrl .filters{width:100%}.ctrl .filters button{flex:1}#indexSheet .ctrl select{padding:5px 7px}.tablefoot{padding-block:8px}.tablefoot p{font-size:12px!important}#overview svg{display:none}}
     @media(max-width:370px){.brand{display:none}nav{padding-inline:7px}.ctrl{gap:6px}.ctrl label{font-size:12px}.tablefoot .dl{font-size:12px!important}}
+    #campaign{display:flex;align-items:center;justify-content:center;background:#71e5c8;color:#10323a;white-space:nowrap;font-size:14px;font-weight:650;height:36px;padding:0 11px;border-radius:7px}
+    #campaign:hover{background:#a2f2dc}
+    .sheetActions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    #indexSheet .research{color:#006458;background:#e2f6ef;border:1px solid #abd3c7;border-radius:7px;padding:6px 10px;font-size:14px;font-weight:650}
+    #indexSheet .research:hover{background:#c6eee2}
+    @media(max-width:1500px){nav{gap:9px;padding-inline:14px}#tabs a{width:clamp(29px,2.34vw,35px)}#standalone span{display:none}}
+    @media(max-width:1260px){#tabs{display:none}#picker{display:block;margin-left:auto;width:min(38vw,365px);font-size:16px}}
+    @media(max-width:850px){#picker{min-width:0;width:0;flex:1}.brand{font-size:14px}nav{gap:7px;padding-inline:10px}#campaign{padding:0 9px}}
+    @media(max-width:690px){.brand{font-size:0}#picker{max-width:none}#indexSheet .research{font-size:13px;padding:6px 8px}}
+    @media(max-width:460px){.brand{display:none}nav{padding-inline:7px;gap:5px}#campaign,#overview{font-size:13px;padding:0 7px}#picker{font-size:14px;padding:0 3px}#standalone{width:23px;padding:0 2px}.topline{padding-inline:10px;gap:5px}.topline h1{font-size:18px}.sheetActions{gap:5px}}
+    @media(max-width:350px){#indexSheet .research{font-size:12px;padding:6px}#standalone{width:20px}#overview,#campaign{padding:0 5px}}
     @media print { header { display: none } }
   </style>
 </head>
@@ -118,6 +129,7 @@
           <option value="T99">T99 圣诞　节日专机与集中救援</option>
         </optgroup>
       </select>
+      <a id="campaign" href="Campaign/index.html" title="15 关难度曲线、玩法演进与排关试验">主线研究</a>
       <button id="overview" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M3 14V9 M8 14V2 M13 14V6"/></svg>全关对照</button>
       <a id="standalone" href="Stage01/stage-01.html" target="_blank" rel="noopener" aria-label="在新标签页单独打开当前关卡" title="在新标签页单独打开当前关卡">
         <span>单独打开</span>
@@ -130,7 +142,10 @@
   <dialog id="indexSheet" aria-labelledby="sheetTitle">
     <div class="topline">
       <div><h1 id="sheetTitle">全关对照</h1><small id="amount"></small></div>
-      <button id="dismiss" autofocus>关闭 ×</button>
+      <div class="sheetActions">
+        <a class="research" href="Campaign/index.html">主线 15 关研究 ↗</a>
+        <button id="dismiss" autofocus>关闭 ×</button>
+      </div>
     </div>
     <div class="ctrl">
       <div class="filters" role="group" aria-label="只看一类地图">
@@ -161,7 +176,7 @@
   <iframe id="viewer" title="关卡拆解"></iframe>
   <script>
     const byId=id=>document.getElementById(id)
-    const catalog=[{"id":"00","label":"序章","topic":"序章演出与巨舰追击","data":[17,17,10,117,0,16,28,53,80],"t":"8.31","tip":"三组全部可见","spot":"wave=2&t=8.31"},{"id":"01","label":"第 01 关","topic":"上下包夹与入画顺序","data":[32,30,20,115,10,8,10,16,36],"spot":""},{"id":"02","label":"第 02 关","topic":"追击、躲弹与救援","data":[47,41,18,159,18,8,13,24,41],"spot":""},{"id":"03","label":"第 03 关","topic":"追机与拆炮的取舍","data":[64,58,20,256,17,12,16,27,66],"spot":""},{"id":"04","label":"第 04 关","topic":"蜘蛛车与橙机群","data":[38,34,6,123,11,9,19,27,48],"spot":""},{"id":"05","label":"第 05 关","topic":"失去武器后的航线","data":[0,0,0,0,18,0,0,0,0],"spot":""},{"id":"06","label":"第 06 关","topic":"三列交叉与双向列车","data":[44,37,15,174,15,19,22,30,41],"spot":""},{"id":"07","label":"第 07 关","topic":"九机压阵与最后四列","data":[42,35,9,178,15,16,31,32,54],"spot":""},{"id":"08","label":"第 08 关","topic":"三过中线与双翼攻防","data":[42,42,15,178,15,9,17,21,39],"spot":""},{"id":"09","label":"第 09 关","topic":"三列迎击与海上交火","data":[33,29,9,156,9,9,18,23,45],"spot":""},{"id":"10","label":"第 10 关","topic":"双列车与外围炮座","data":[27,26,11,117,12,10,14,23,44],"t":"98","tip":"十二处火力来源","spot":"wave=16&t=98"},{"id":"11","label":"第 11 关","topic":"六车接力与巨车破墙","data":[23,18,9,98,14,10,12,24,48],"t":"73.5","tip":"六辆车一次看全","spot":"wave=12&t=73.5"},{"id":"12","label":"第 12 关","topic":"玻璃开关与迅猛龙支援","data":[28,23,8,138,19,15,20,26,52],"t":"132.7","tip":"八处位置，十六片玻璃","spot":"id=V09&t=132.7"},{"id":"13","label":"第 13 关","topic":"七乘七方阵与击毁反击","data":[82,33,10,247,14,49,51,55,111],"t":"98","tip":"找出方阵里两枚反击碟","spot":"wave=33&t=98"},{"id":"14","label":"第 14 关","topic":"横移锯与不计数的高速队","data":[52,43,17,514,22,50,72,104,201],"t":"132.18","tip":"63 个中有 48 个不计数","spot":"wave=16&t=132.18"},{"id":"15","label":"第 15 关","topic":"限时火箭与激光无人机","data":[32,31,8,193,16,28,45,57,62],"t":"118.24","tip":"火箭窗口只剩片刻","spot":"id=R04&t=118.24"},{"id":"T1","label":"T1","topic":"侦察车与跨圈直冲","data":[36,36,17,128,12,12,17,27,52],"t":"60.05","tip":"炮位峰值与追击峰值错开","spot":"id=G08&t=60.05"},{"id":"T2","label":"T2","topic":"五列密度与激光压阵","data":[37,33,11,228,14,27,46,58,131],"t":"32.2","tip":"十组同时占据画面","spot":"wave=8&t=32.2"},{"id":"T3","label":"T3","topic":"炮阵接力与左右直冲","data":[6,3,1,36,11,12,24,36,36],"t":"66.59","tip":"地面密度峰值只维持约十分之一秒","spot":"id=G50&t=66.59"},{"id":"T4","label":"T4","topic":"四列斜穿与下沿突入","data":[28,22,2,265,11,34,51,85,133],"t":"61.07","tip":"四列合计四十四架","spot":"wave=21&t=61.07"},{"id":"T5","label":"T5","topic":"慢车与双向导弹机","data":[27,23,10,90,9,18,18,20,32],"t":"108.6","tip":"十二架导弹机加两辆坦克","spot":"wave=23&t=108.6"},{"id":"T99","label":"T99 圣诞","topic":"节日专机与集中救援","data":[35,35,14,153,16,14,19,29,56],"t":"99.3","tip":"五个救援点挤在六架导弹机之间","spot":"wave=29&t=99.3"}]
+    const catalog=[{"id":"00","label":"序章","topic":"序章演出与巨舰追击","data":[17,17,10,117,0,16,28,53,80],"t":"8.31","tip":"三组全部可见","spot":"wave=2&t=8.31"},{"id":"01","label":"第 01 关","topic":"上下包夹与入画顺序","data":[32,30,20,115,10,8,10,16,36],"t":"124.2","tip":"迟来的上方威胁","spot":"wave=26&t=124.2"},{"id":"02","label":"第 02 关","topic":"追击、躲弹与救援","data":[47,41,18,159,18,8,13,24,41],"t":"25.5","tip":"把两列拉近","spot":"wave=6&t=25.5"},{"id":"03","label":"第 03 关","topic":"追机与拆炮的取舍","data":[64,58,20,256,17,12,16,27,66],"t":"220","tip":"生成停了，火力还在","spot":"wave=60&t=220"},{"id":"04","label":"第 04 关","topic":"蜘蛛车与橙机群","data":[38,34,6,123,11,9,19,27,48],"t":"124.5","tip":"横追还是直拦","spot":"wave=27&t=124.5"},{"id":"05","label":"第 05 关","topic":"失去武器后的航线","data":[0,0,0,0,18,0,0,0,0],"t":"108","tip":"等待炮火扫过","spot":"id=T22&t=108"},{"id":"06","label":"第 06 关","topic":"三列交叉与双向列车","data":[44,37,15,174,15,19,22,30,41],"t":"205","tip":"双列车交会","spot":"id=T2-06&t=205"},{"id":"07","label":"第 07 关","topic":"九机压阵与最后四列","data":[42,35,9,178,15,16,31,32,54],"t":"203.76","tip":"四列冲线","spot":"wave=40&t=203.76"},{"id":"08","label":"第 08 关","topic":"三过中线与双翼攻防","data":[42,42,15,178,15,9,17,21,39],"t":"185.5","tip":"26 架上方交叉","spot":"wave=32&t=185.5"},{"id":"09","label":"第 09 关","topic":"三列迎击与海上交火","data":[33,29,9,156,9,9,18,23,45],"t":"157.22","tip":"九架就有 27 个发射位","spot":"wave=30&t=157.22"},{"id":"10","label":"第 10 关","topic":"双列车与外围炮座","data":[27,26,11,117,12,10,14,23,44],"t":"98","tip":"十二处火力来源","spot":"wave=16&t=98"},{"id":"11","label":"第 11 关","topic":"六车接力与巨车破墙","data":[23,18,9,98,14,10,12,24,48],"t":"73.5","tip":"六辆车一次看全","spot":"wave=12&t=73.5"},{"id":"12","label":"第 12 关","topic":"玻璃开关与迅猛龙支援","data":[28,23,8,138,19,15,20,26,52],"t":"132.7","tip":"八处位置，十六片玻璃","spot":"id=V09&t=132.7"},{"id":"13","label":"第 13 关","topic":"七乘七方阵与击毁反击","data":[82,33,10,247,14,49,51,55,111],"t":"98","tip":"找出方阵里两枚反击碟","spot":"wave=33&t=98"},{"id":"14","label":"第 14 关","topic":"横移锯与不计数的高速队","data":[52,43,17,514,22,50,72,104,201],"t":"132.18","tip":"63 个中有 48 个不计数","spot":"wave=16&t=132.18"},{"id":"15","label":"第 15 关","topic":"限时火箭与激光无人机","data":[32,31,8,193,16,28,45,57,62],"t":"118.24","tip":"火箭窗口只剩片刻","spot":"id=R04&t=118.24"},{"id":"T1","label":"T1","topic":"侦察车与跨圈直冲","data":[36,36,17,128,12,12,17,27,52],"t":"60.05","tip":"炮位峰值与追击峰值错开","spot":"id=G08&t=60.05"},{"id":"T2","label":"T2","topic":"五列密度与激光压阵","data":[37,33,11,228,14,27,46,58,131],"t":"32.2","tip":"十组同时占据画面","spot":"wave=8&t=32.2"},{"id":"T3","label":"T3","topic":"炮阵接力与左右直冲","data":[6,3,1,36,11,12,24,36,36],"t":"66.59","tip":"地面密度峰值只维持约十分之一秒","spot":"id=G50&t=66.59"},{"id":"T4","label":"T4","topic":"四列斜穿与下沿突入","data":[28,22,2,265,11,34,51,85,133],"t":"61.07","tip":"四列合计四十四架","spot":"wave=21&t=61.07"},{"id":"T5","label":"T5","topic":"慢车与双向导弹机","data":[27,23,10,90,9,18,18,20,32],"t":"108.6","tip":"十二架导弹机加两辆坦克","spot":"wave=23&t=108.6"},{"id":"T99","label":"T99 圣诞","topic":"节日专机与集中救援","data":[35,35,14,153,16,14,19,29,56],"t":"99.3","tip":"五个救援点挤在六架导弹机之间","spot":"wave=29&t=99.3"}]
     const picker=byId('picker'),viewer=byId('viewer'),standalone=byId('standalone')
     const stages=new Map(),sheet=byId('indexSheet'),measure=byId('measure'),order=byId('order')
     let mode='all',active='01',lastURL=''
@@ -189,7 +204,7 @@
       const qs=new URLSearchParams()
       for(const k of ['wave','id','t','unit','route']){
         const v=src.get(k)
-        if(v&&(/^[a-zA-Z]\d{1,4}$/.test(v)||/^\d{1,5}(?:\.\d{1,6})?$/.test(v)))qs.set(k,v)
+        if(v&&(/^[a-zA-Z]\d{1,4}(?:-\d{1,3})?$/.test(v)||/^\d{1,5}(?:\.\d{1,6})?$/.test(v)))qs.set(k,v)
       }
       setupStage(stages.has(key)?key:'01',qs.toString()?'?'+qs:'')
       if(standalone.href!==lastURL){

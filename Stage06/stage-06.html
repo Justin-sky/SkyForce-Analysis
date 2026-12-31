@@ -878,4 +878,14 @@ function pressureBind(){
 }
 
 bind();bindLists();choose(10);bindExtras();bindBoss();pressureBind();
+
+// 主线研究页和分享链接可定位到指定编队与开卷秒数。
+;(()=>{
+ const params=new URLSearchParams(location.search)
+ if(!params.has('wave')&&!params.has('id')&&!params.has('t'))return
+ const at=params.has('t')?Number(params.get('t')):null
+ if(at!==null&&(!Number.isFinite(at)||at<0||at>1000))return
+ const id=params.has('wave')?Number(params.get('wave')):(params.get('id')||'1').toUpperCase()
+ if(pick(id))choose(id,at,true)
+})()
 </script></body></html>

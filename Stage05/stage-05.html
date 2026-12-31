@@ -437,4 +437,14 @@ for(const id of ['keep','tail','diff','extra','collect','bonus'])$(id).oninput=m
 $('tryemp').onclick=()=>{$('card').checked=true;$('path').checked=true;go('T1',9.3,true)}
 calcEMP();table();peak();demo();medal();refresh()
 new ResizeObserver(chart).observe($('chart'))
+
+// 主线研究页和分享链接可定位到指定编队与开卷秒数。
+;(()=>{
+ const params=new URLSearchParams(location.search)
+ if(!params.has('wave')&&!params.has('id')&&!params.has('t'))return
+ const at=params.has('t')?Number(params.get('t')):null
+ if(at!==null&&(!Number.isFinite(at)||at<0||at>1000))return
+ const id=(params.get('id')||'T1').toUpperCase().replace(/^([A-Z])0+(?=\d)/,'$1')
+ if(find(id))go(id,at,true)
+})()
 </script></body></html>
