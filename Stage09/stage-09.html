@@ -156,10 +156,14 @@ button:focus-visible,select:focus-visible,#zoneMap:focus-visible{outline:3px sol
 @media print{#mat .matrix{min-width:0!important}#mat .matrix td,#mat .matrix th{font-size:8px!important;padding:4px}#mat .matrix td:first-child{min-width:80px}.compare9,.boss9{break-inside:avoid}}
 #bossParts .part8:has(button:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
 .redWeight{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;margin-top:9px;border-top:1px solid var(--line);padding:9px 0 2px;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}.redWeight b{color:#08695d;font-size:17px}
+#repeat9{scroll-margin-top:65px}#twinPanels{margin:15px 0 9px;gap:18px}#twinPanels article{padding:0;min-width:0}#twinPanels article b{color:#0c655e}#twinPanels .viz8{margin:6px 0 8px}#twinPanels .line{gap:4px}#twinPanels .small{font-size:13px}
+#supply9{scroll-margin-top:65px}.powerLab{margin:16px 0 8px;gap:22px}.powerLab .line{gap:5px}.powerLab .keys{margin-top:4px;flex-wrap:wrap}.powerLab #powerMore{margin-top:7px}.powerLab .compare{margin-top:10px}#powerRail svg{display:block;width:100%}
+@media(max-width:960px){.powerLab{grid-template-columns:1fr;gap:10px}}
+#new9 article{display:flex;flex-direction:column;align-items:flex-start;gap:6px}#new9 article h3{margin:0;font-size:16px}#new9 article p{margin:0 0 7px;font-size:14px;line-height:1.75;color:#415b64}#new9 a{font-size:14px;margin-top:auto;font-weight:650}
 </style></head><body><main>
 <header><div class="line"><span class="tag">SKY FORCE RELOADED　 /　 STAGE 09</span><nav class="jump small"><a href="#compare">九关对照</a><a href="#phases">十段节奏</a><a href="#shift">跨关同步</a><a href="#red">三轮大红机</a><a href="#boats">海空叠加</a><a href="#mines">空雷与救援</a><a href="#boss">船坞首领</a><a href="#list">逐波记录</a><a href="../Stage08/stage-08.html">第八关 ↗</a></nav></div>
 <h1>第九关，三列迎击与海上交火</h1>
-<p>普通难度 · PC 横屏。先看 <strong>24.55 秒</strong>，22 架橙机挤在一起，其中带武器的目标只有 3 座场景炮。再跳到 <button class="jump9" data-go="31" data-at="157.22">157.22 秒 ↗</button>，画面里只有 9 架大红机，却每架都有 3 个发射位。两处都按敌人未被击毁估算。</p></header>
+<p>普通难度 · PC 横屏。先看 <strong>24.55 秒</strong>，22 架橙机交错而过，主动火力来自 3 座场景炮。再跳到 <button class="jump9" data-go="31" data-at="157.22">157.22 秒 ↗</button>，画面里只有 9 架大红机，却每架都有 3 个发射位。两处都按敌人未被击毁估算。</p></header>
 <section class="panel explore" id="explorer">
 <div class="line"><h2>逐波路线与出场顺序</h2><div id="mode" class="rail"><button id="waves">编队 · 33</button><button id="guns">炮位 · 17</button><button id="items">救援与物件 · 27</button></div><div class="controls"><button id="prev" title="上一个，快捷键 ←">上一组</button><select id="sel" aria-label="选择编队或点位"></select><button id="next" title="下一个，快捷键 →">下一组</button></div></div>
 <div class="timeline"><div class="line"><div class="keys"><span><i class="sw" style="--sw:#eda642"></i>当前选择</span><span>点色带看入画时段，淡蓝底为雨量调高区间</span></div><div class="rail small"><label for="order">编队排序</label><select id="order" style="font-size:12px;padding:3px 7px;min-height:26px"><option value="time">脚本生成</option><option value="entry">首次入画</option></select></div></div><svg id="chart" role="img" aria-label="按橙机、大红机、直升机、导弹艇、首领及场景点位分列的全关时间轴"></svg></div>
@@ -181,8 +185,13 @@ button:focus-visible,select:focus-visible,#zoneMap:focus-visible{outline:3px sol
 <div><small>编队以外</small><b><span>17</span> 座炮 ＋ <span>6</span> 枚空雷</b><p>5 座岸炮、12 座舰载炮。其中 2 座导弹台不计入击毁。另有 9 人待救、1 座激光站和 11 个可破坏物件。</p></div>
 <div><small>约 203.63 秒生成主首领</small><b><span>22</span> 座炮与舰体</b><p>先拆 6 座，再清 15 座，最后开中央炮和本体。约 229.00 秒到达终点线，实际通关仍取决于击毁进度。</p></div>
 </div>
-<nav id="waypoints" aria-label="第九关速查"><a href="#explorer">↑ 回主图</a><select id="quickWave" aria-label="直接跳转到指定编队的路线"><option value="">跳到编队…</option></select><span class="wf"></span><a class="wide7" href="#compare">九关对照</a><a class="wide7" href="#phases">十段节奏</a><a class="wide7" href="#red">三轮大红机</a><a class="wide7" href="#mines">空雷与救援</a><a class="wide7" href="#boss">船坞首领</a><select id="quickPart" aria-label="在分析章节间跳转"><option value="">章节…</option><option value="compare">九关对照</option><option value="pressure">同屏构成</option><option value="phases">十段节奏</option><option value="shift">跨关同步对照</option><option value="loop">回环路线</option><option value="red">三轮大红机</option><option value="boats">海空叠加</option><option value="lasers">舰载火力</option><option value="mines">空雷与救援</option><option value="boss">船坞首领</option><option value="weapons">弹型对照</option><option value="goals">勋章试算</option><option value="groundview">场景点位</option><option value="list">逐波记录</option><option value="methods">计算依据</option></select><a href="#list">逐波表</a></nav>
+<nav id="waypoints" aria-label="第九关速查"><a href="#explorer">↑ 回主图</a><select id="quickWave" aria-label="直接跳转到指定编队的路线"><option value="">跳到编队…</option></select><span class="wf"></span><a class="wide7" href="#compare">九关对照</a><a class="wide7" href="#phases">十段节奏</a><a class="wide7" href="#red">三轮大红机</a><a class="wide7" href="#mines">空雷与救援</a><a class="wide7" href="#boss">船坞首领</a><select id="quickPart" aria-label="在分析章节间跳转"><option value="">章节…</option><option value="compare">九关对照</option><option value="pressure">同屏构成</option><option value="phases">十段节奏</option><option value="shift">跨关同步对照</option><option value="loop">回环路线</option><option value="repeat9">同路线换火力</option><option value="red">三轮大红机</option><option value="boats">海空叠加</option><option value="lasers">舰载火力</option><option value="supply9">激光补给时机</option><option value="mines">空雷与救援</option><option value="boss">船坞首领</option><option value="weapons">弹型对照</option><option value="goals">勋章试算</option><option value="groundview">场景点位</option><option value="list">逐波记录</option><option value="methods">计算依据</option></select><a href="#list">逐波表</a></nav>
 <section id="compare"><div class="line"><h2>九关对照，难度增加在哪里？</h2><span class="small">普通难度 · 点关名回看前八关</span></div>
+<p class="lead">和第八关相比，普通耐久倍率仍是 3，敌弹关卡系数仍是 1.2。前九关里首次出现的三类目标，分别改变了玩家追击、躲避和停留的方式。</p>
+<div class="triplet" id="new9">
+<article class="panel"><div class="tag">29.64 秒　/　追击</div><h3>39 架会开火的常规固定翼</h3><p>过去追着队尾补漏，主要防碰撞和外围炮火。现在队尾自己也带三向武器。优先清掉一列，可以减少下一次横移要面对的炮口。</p><a href="#red">对齐三轮大红机 ↓</a></article>
+<article class="panel"><div class="tag">96.45 秒　/　躲避</div><h3>3 艘沿独立路线移动的导弹艇</h3><p>每艘停留约 16.52 秒。导弹艇追瞄玩家，激光跟着机身摆动，橙机从两侧短冲。面对三种不同的移动方式，要持续改换观察方向。</p><a href="#boats">把海面和空中分层看 ↓</a></article>
+<article class="panel"><div class="tag">最后一轮之后　/　停留</div><h3>6 枚预置感应空雷</h3><p>靠近时会引来空雷，救人却要在附近停留 2 秒。先让雷区下移再停下，有时比一看到人就过去更有利。</p><a href="#mines">拖动站位试救援 ↓</a></article></div>
 <div class="panel md" id="budget7">
 <div class="line"><h3>首领更早登场，火力需求更集中</h3><div class="rail"><label><input type="checkbox" id="addBoss"> 加入两关主首领</label><label><input type="checkbox" id="addPools"> 加入额外目标</label></div></div>
 <p>主首领提前约 <strong>42.15 秒</strong>生成。此前需要清掉的标称耐久从 <strong>5,109 降至 4,221 点</strong>，但其中固定翼的占比从 30.4% 升到 48.6%。把总量除以首领生成时间，两关约为每秒 20.8 和 20.7 点。难处主要在于能否把火力及时移到正在开火、又会很快离开的飞机上。</p>
@@ -241,7 +250,14 @@ button:focus-visible,select:focus-visible,#zoneMap:focus-visible{outline:3px sol
 <p class="small">每组的移动速度和入画时长各自保留，间隔从首架入画起算。激光机固定用各关默认动作示例。点关卡链接可打开相应分析页。</p></div></section>
 <section id="loop"><div class="line"><h2>第一圈从上面来，第二圈为什么从下面冒出来？</h2><span class="tag">#01–04　/　#11–12　/　#16–17</span></div>
 <p class="lead">#01 与 #02 引用同一条回环，后者旋转 180°，生成距离从 6 改到 0。两队都过三次中线，第二次过线的高度却从距顶约 58% 换到约 12%。再选 #03，比较只过一次中线的斜切路线。</p><div class="panel lab8"><div><div class="rail" id="foldPick"></div><div id="foldMap" class="viz8"></div><div class="line"><div class="rail"><button id="foldPlay">▶ 走一遍</button><b id="foldTime"></b></div><span class="small" id="foldIn"></span></div><input type="range" class="fullrange" id="foldRange" min="0" max="14" value="6" step=".001" aria-label="查看回环和斜切编队到达中线的顺序"></div><div><h3 id="foldTitle"></h3><p id="foldDesc"></p><div class="steps8" id="foldCross"></div><div id="foldGo"></div></div></div>
-<p class="caption">白圈是队首，数字是它穿过屏宽 50% 的顺序。选择交点时会定位到队首到达这一处的时刻。每架只计一个敌人，三次经过中线也只会贡献一次击毁。交点由投影曲线插值得到，未模拟子弹飞行时间和碰撞宽度。</p></section>
+<p class="caption">白圈是队首，数字是它穿过屏宽 50% 的顺序。选择交点时会定位到队首到达这一处的时刻。每架只计一个敌人，三次经过中线也只会贡献一次击毁。交点由投影曲线插值得到，未模拟子弹飞行时间和碰撞宽度。</p><div class="panel md compare9" id="repeat9">
+<div class="line"><h3>把同一对斜线重放一次，压力从哪里来？</h3><span class="tag">#03、04　/　#11、12</span></div>
+<p>两组都从右上斜切，每队 6 架，单机间隔 0.3552 秒，两队相隔 1.6 秒。第二次把整段往后挪了 36.16 秒。取消勾选“同时出现的敌人”，两幅图里的斜切队会完全重合。</p>
+<div class="line"><div class="rail"><button id="twinPlay">▶ 对齐播放</button><b id="twinStamp"></b></div><label><input type="checkbox" checked id="twinOther"> 同时出现的敌人</label></div>
+<input type="range" class="fullrange" id="twinTime" min="0" max="7.55" step=".01" value="3.35" aria-label="两次斜切从首架入画起的时间">
+<div class="rail" id="twinPresets"><button data-twin=".8">第二列到达前</button><button data-twin="3.35">两列全部入画</button><button data-twin="6.25">激光塔接手</button><button data-twin="7.45">斜切队尾</button></div>
+<div class="duo" id="twinPanels"></div><div class="compare" id="twinRead"></div>
+<p class="small">青色和金色圆点代表两列斜切队，灰点是回环橙机，粉色圆点为悬停导弹机，菱形为炮位。金色虚线示意激光塔朝向。计数按全部单位均未击毁推算，撤离机截止到撤离指令。</p></div></section>
 <section id="red"><div class="line"><h2>同样三列大红机，第三次怎么更难了？</h2><span class="tag">#05–07　/　#13–15　/　#30–32</span></div>
 <p class="lead">三轮用同一条直线、同样三个横坐标，单架耐久和速度没变。把三轮的首架入画对齐，向右拖，观察有几条线同时补进新机。金色短线表示机头与左右各 15° 的三个发射方向。</p>
 <div class="panel md compare9"><div class="line"><div class="rail"><button id="redPlay">▶ 同时播放</button><b id="redTime"></b></div><label><input type="checkbox" id="redFans" checked> 显示炮口方向</label></div>
@@ -273,7 +289,22 @@ button:focus-visible,select:focus-visible,#zoneMap:focus-visible{outline:3px sol
 <div class="panel md compare9"><div class="line"><h3>同样每秒旋转 50°，哪座炮封住的角度更大？</h3><div class="rail"><button id="sweepPlay">▶ 慢放</button><b id="sweepT"></b></div></div>
 <div class="duo" id="sweepMaps"></div><input type="range" class="fullrange" id="sweepRange" min="0" max="2.2" step=".01" value="1.9" aria-label="两座激光塔的理论扫角对比">
 <p class="small">此处把两座炮对齐到同一开火方向，淡色扇形是本轮已经扫过的角度。关内射线还会受启用时刻、视锥检查、装填和舰体位置影响，不能据此判定某帧一定安全。</p></div>
-<p class="caption">大船是场景载体，与 #18–20 三艘独立导弹艇分开计算。图中线条跟踪各炮模型中心，忽略船身轻微摇晃。04 号船的横移触发物未启用。金色虚线用滚屏起点作为旋转相位示例。</p></section>
+<p class="caption">大船是场景载体，与 #18–20 三艘独立导弹艇分开计算。图中线条跟踪各炮模型中心，忽略船身轻微摇晃。04 号船的横移触发物未启用。金色虚线用滚屏起点作为旋转相位示例。</p><div class="panel md compare9" id="supply9">
+<div class="line"><h3>右侧补给要 3 秒，空档 2.81 秒，来得及吗？</h3><span class="tag">P01　/　#27–32</span></div>
+<p>先等 #27 最后一架离画，在 140.58 秒开始领取。#28 首架约 143.38 秒入画，机身中心投影约 143.86 秒才进入补给圈。把领取起点推迟半秒，看看读条末尾会遇到什么。</p>
+<div class="rail" id="powerPick"><button data-get="140.58">尾机刚离开</button><button data-get="141.08">晚半秒</button><button data-get="143.5">迎着第二列</button><button data-get="147.43">等第三列</button><button data-get="154.3">等到大红机</button></div>
+<div class="lab8 powerLab">
+<div><div class="viz8" id="powerMap"></div><div class="line"><div class="rail"><button id="powerPlay">▶ 看这 3 秒</button><b id="powerClock"></b></div><div id="powerGo"></div></div>
+<input type="range" class="fullrange" id="powerScrub" min="0" max="3" step=".01" value="3" aria-label="在领取的三秒中查看双方位置"></div>
+<div>
+<div class="line"><label for="powerStart"><b>开始领取</b></label><b id="powerDates"></b></div>
+<input type="range" class="fullrange" min="136.87" max="155.06" step=".01" value="140.58" aria-label="选择连续三秒的补给开始时间" id="powerStart">
+<div id="powerRail"></div>
+<div class="keys small"><span><i class="sw" style="--sw:#c7dbde"></i>编队在画内</span><span><i class="sw" style="--sw:#bc563d"></i>机身中心进圈</span><span><i class="sw" style="--sw:#0b8674"></i>领取时段</span></div>
+<div id="powerFacts" class="compare"></div><div id="powerMore" class="small"></div>
+</div></div>
+<p class="small">紫圈是 P01 投到飞行平面后的领取范围，半径 1。按玩家跟随圆心连续 3 秒计算。进圈指敌机中心落在这片范围内，不能据此判定碰撞或安全。图中未模拟火力清场、碰撞体或实际弹幕。需解锁激光站并装备激光，按普通领取逻辑计算，离圈约 0.5 秒才重置进度。技师将道具换为得分时另算。</p>
+</div></section>
 <section id="mines"><div class="line"><h2>看似空白的 35 秒，飞到哪里才适合停下？</h2><span class="tag">最后一排离画　/　主首领生成前</span></div>
 <p class="lead">约 168.41 秒到 203.63 秒没有新编队生成。6 枚空雷、2 名待救者和两岸环射炮先后占据画面。把白色站位点拖到蓝圈内，再移动时间，看能否连续停留 2 秒。切到关底还可以观察 5 人的范围交叠。</p>
 <div class="panel lab8"><div><div class="line"><div class="rail"><button data-zone="0">雷区两人</button><button data-zone="1">舰前五人</button></div><b id="zoneClock"></b></div>
@@ -341,12 +372,12 @@ button:focus-visible,select:focus-visible,#zoneMap:focus-visible{outline:3px sol
 <p><b>统计口径</b>　本机 PC 版 Unity 工程，普通战役、普通难度、16∶9 横屏。启用的每个 Wave 算一组，同时触发时按 X 排序。按敌人未击毁、待救者未带走、补给未领取推算。场景装置与编队分开，首领部件不单独计入击毁。根据空间和时间重叠推断策划意图，非开发团队原话。</p>
 <p><b>镜头计时</b>　滚屏开始为 0 秒，Z 从 −32 开始。前 4 秒按 <code>Z(t) = −32 + 2t − 0.3125t² + 1.25t³/48</code>，以后用 <code>Z(t) = −82/3 + 0.75(t − 4)</code>。约 228.95 秒抵达 Z = 141.38，触发向 1.75 的 20 秒变速。约 229.00 秒到达终点，主图在附近截断。首领若未被击毁，战斗仍可继续。</p>
 <p><b>先生成，再入画</b>　生成门槛按场景 Z 减 SpawnDistance。非跟屏组加 0.5，负高度再加 Y × sin(37.5°)。固定翼有速度 × 0.85、生成间隔 × 1.11 的修正。#30 的 2 秒变为 2.22 秒，一列六架前后差 11.10 秒。30、60、120 帧/秒固定步长重算分别约为 11.17、11.17、11.13 秒，2、5、10、30 秒窗口的最高生成数仍为 9、18、23、45。小于一帧的时差和短暂同屏不保证能在实机复现。</p>
-<p><b>路径和投影</b>　先旋转路径点，对 Hermite 样条做五轮平滑与 30 点重建，按代码两次应用横屏采样。跟屏组缩放 X 为 1.15，Z 为 0.9，考虑起点修正、跟屏延迟和高度曲线。相机以中轴固定、俯角 70°、垂直视场 35° 估算。飞机与船只以模型中心入画作为参考，首领另指定观察点。红艇模型相对根节点低 9 个单位，投影与受击框的进场时间并不等同。</p>
+<p><b>路径和投影</b>　先旋转路径点，对 Hermite 样条做五轮平滑与 30 点重建，按代码两次应用横屏采样。跟屏组缩放 X 为 1.15，Z 为 0.9，考虑起点修正、跟屏延迟和高度曲线。相机以中轴固定、俯角 70°、垂直视场 35° 估算。主图与统计图共用入画含起点、离画不含终点的时间段，边缘采样误差按画框裁切。飞机与船只以模型中心入画作为参考，首领另指定观察点。红艇模型相对根节点低 9 个单位，投影与受击框的进场时间并不等同。</p>
 <p><b>动作例外</b>　#08–10 和 #21–22 算到生成后 20 秒撤离指令，虚线为撤离示例。激光机给出三种初始摆飞动作，后续采用可行转场次序和近似混合，CSV 与首屏默认用动作 1。#33 的根节点没有绑定 Model，敌人更新在推进路径参数前返回，未把 _Up_ship 的全长当成实际航程。图中取舰首正中前炮安装点，随卷轴接近 11 秒后叠加 10 秒入场片段。首领动画局部图未混合相邻状态。</p>
 <p><b>场景动态</b>　01 至 03 号大船按各自触发时间与 BigShip 动画 0.035 速率计算甲板平移，忽略轻微摇晃。04 号船关闭触发物，保留编辑位置。主图舰炮朝向以滚屏起点为旋转相位参考。雨量目标在约 20.72、146.66 秒调至 120，在约 73.36、186.40 秒调至 0，平滑参数 2 秒。天气只作演出标识。雷区图按未触发几何位置比较，没有求解实际弹幕安全路线。</p>
 <p><b>适用边界</b>　所有时间和路径为本地配置与脚本推算，未用实机录像逐帧校准。难度与耐久以标称值比较，不推断每发实伤、过量伤害、卡片、机体、双人输入或玩家击毁导致的提前清场。时间轴末端的空白不意味着战斗结束。</p>
 <div class="refs"><h3>关键证据</h3><ul>
-<li><code>Assets/_Game/Scenes/Campaign/Stage_9.unity</code> 第 87302 行相机，第 856441、856470–472 行全局与横屏参数，第 884823 行任务，第 885423 行关卡，第 891505、891555 行滚屏和起点，第 893032 行主首领引用。三份 CSV 附每组与点位行号。</li>
+<li><code>Assets/_Game/Scenes/Campaign/Stage_9.unity</code> 第 87302 行相机，第 856441、856470–472 行全局与横屏参数，第 884823 行任务，第 885423 行关卡，第 891505、891555 行滚屏和起点，第 893032 行主首领引用，激光站在第 853241 行。补给圈示例把机身中心投到同一平面，按 0.002 秒采样。三份 CSV 附每组与点位行号。</li>
 <li>大船四个触发物在第 895013、886191、888385、891098 行。转动脚本第 887736、882112 行。动态序列见第 854314、892646、885717、893608 行。另见 <code>Art/Animations/Controllers/BigShip.controller</code> 第 58–93 行及同名动作。</li>
 <li><code>Assets/Resources/singletons/StageParams.prefab</code> 第 125–144 行。关间比较来自前八关场景、同一份关卡配置及已有逐波记录。路线源于 <code>Assets/_Game/Data/Trajectories</code> 中引用的 9 份 JSON。</li>
 <li><code>Gameplay/Stage/Wave.cs</code> 第 119–145、172–191、295–370、388–399、435–479 行。<code>Stage.cs</code> 第 536–547、679–684、705–740、858–888、1192–1310 行。<code>MissionDestroyObjectsPercent.cs</code> 第 44 行。</li>
@@ -393,11 +424,16 @@ const val=(arr,u)=>{let a=cap(u,0,1)*(arr.length-1),i=Math.min(arr.length-2,Math
 const ln=(line,color,sw=3,extras='')=>'<path d="'+path(line)+'" stroke="'+color+'" stroke-width="'+sw+'" stroke-linejoin="round" stroke-linecap="round" fill="none" '+extras+'/>'
 const txt=(x,y,v,col='#c5dee3',size=13,align='middle',bold=500)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" font-size="'+size+'" font-weight="'+bold+'" fill="'+col+'">'+v+'</text>'
 const act=(id,label,at,cls='tiny')=>'<button class="'+cls+'" data-go="'+id+'"'+(at!=null?' data-at="'+at+'"':'')+'>'+label+'</button>'
-const sameW=(d,s)=>s>=d.time&&s<=d.exit,showG=(g,s)=>s>=g.enter&&s<=g.leave
+const sameW=(d,s)=>s>=d.entry&&s<d.exit,showG=(g,s)=>s>=g.enter&&s<g.leave
 const branch=d=>d.branches?.[seq[d.n]||0]||d
 const groundPath=d=>Array.from({length:83},(_,i)=>groundAt(d,d.enter+.001+(d.leave-d.enter-.002)*i/82)).filter(Boolean)
 const offW=d=>['hold','laser'].includes(d.kind),routeFor=d=>d.n?branch(d).uv:groundPath(d)
-const atW=(d,i,s)=>{let dt=s-d.time-d.interval*i;if(dt<0||dt>d.du||!d.win.some(([u,v])=>dt>=u-.009&&dt<=v+.009))return null;return val(branch(d).uv,dt/d.du)}
+const arrival=(d,i)=>d.entry+i*d.interval,departure=(d,i)=>d.exit-(d.num-i-1)*d.interval
+const atW=(d,i,s)=>{
+ if(s<arrival(d,i)||s>=departure(d,i))return null
+ let dt=s-d.time-d.interval*i
+ return val(branch(d).uv,dt/d.du).map(a=>cap(a,0,1))
+}
 const group=()=>{let d=D();if(!$('pair').checked)return [d];if(d.n)return [d,...rel(d.n).filter(k=>k!==d.n).map(byN)]
 return [d,...relatedG(d)]}
 const relatedG=d=>{
@@ -474,7 +510,7 @@ function tinyMap(d){
  return svg(grid(false)+route(d,colors[0],true,true)+(p?icon(pt(p),12,'#fff0ad'):'')+(d.kind==='hold'?icon(pt(l.at(-1)),14,colors[0],'#0b2634',5):''),fullName(d)+' · '+d.route)
 }
 function groundMark(g,s,hi=false,labels=false){
- let xy=groundAt(g,s);if(!on(xy))return ''
+ let xy=groundAt(g,s);if(!xy)return '';if(!on(xy)){if(!showG(g,s))return '';xy=xy.map(a=>cap(a,0,1))}
  const [x,y]=pt(xy),label=g.id,cc={human:'#8bddff',laser:'#eeb9ff',megabomb:'#eeb9ff',shield:'#eeb9ff',light:'#fbc268',mine:'#ff8cd6',six:'#d0a5ff',bend:'#ffd980',bendlong:'#ffd980',fuel:'#eeb66e',box:'#91a8b2',horiz:'#ffca82',cross:'#ffca82',oil:'#efc695',pipe:'#94b4c4',vent:'#ceb193'}[g.type]||'#ff9c86'
  let shape=g.type==='human'?'<path d="M0 -7 V7 M-7 0 H7" stroke="'+cc+'" stroke-width="4"/>':g.cat==='P'?'<path d="m0 -10 9 5v10l-9 5-9-5v-10z" fill="#0d3341" stroke="'+cc+'" stroke-width="2.5"/>':gun(g)?'<path d="M-10 0L0 -10 10 0 0 10Z" fill="'+cc+'" stroke="#0c2a38" stroke-width="1.5"/>':'<rect x="-6" y="-6" width="12" height="12" rx="1" stroke="'+cc+'" fill="#102c39" stroke-width="2"/>'
  if(gun(g))shape+=icon([0,0],3,'#3d3840','#3d3840')
@@ -517,7 +553,7 @@ function describe(d){
  let chain=W.filter(q=>q.tr===d.tr&&q!==d)
  let gap=chain.length?'与 '+chain.map(tag).join('、')+' 同时生成':d.n>1?'距上个触发 '+fmt(d.gap)+' 秒':'开场第一个触发'
  let holdNote=offW(d)?'跟屏延迟 '+d.delay+' 秒。生成后约 '+d.du+' 秒发出撤离指令。':d.kind==='boss'?'只示范舰首入场，后续时间随击破进度变化。':d.kind==='ship'?'艇身在世界坐标移动，可见约 '+fmt(d.win[0][1]-d.win[0][0])+' 秒。':'单架可见约 '+fmt(d.win[0][1]-d.win[0][0])+' 秒。'
- let deep=d.kind==='boss'?'<a href="#boss">舰体拆解 ↘</a>':d.kind==='big'?'<a href="#red">三轮对照 ↘</a>':d.n>=18&&d.n<=26?'<a href="#boats">海空叠加 ↘</a>':d.n>=27?'<a href="#lasers">舰炮与补给 ↘</a>':d.n<=4||d.n===16||d.n===17?'<a href="#loop">回环对照 ↘</a>':'<a href="#lasers">看大船移动 ↘</a>'
+ let deep=d.kind==='boss'?'<a href="#boss">舰体拆解 ↘</a>':d.kind==='big'?'<a href="#red">三轮对照 ↘</a>':d.n>=18&&d.n<=26?'<a href="#boats">海空叠加 ↘</a>':d.n>=27?'<a href="#supply9">试补给时机 ↘</a>':[3,4,11,12].includes(d.n)?'<a href="#repeat9">对照两次斜切 ↘</a>':d.n<=4||d.n===16||d.n===17?'<a href="#loop">回环对照 ↘</a>':'<a href="#lasers">看大船移动 ↘</a>'
  html='<div class="tag">第 '+pad(d.section)+' 段　 /　'+waveTitle[d.section-1]+'</div><h3>'+fullName(d)+'</h3><p class="route">'+d.route+'</p>'
  html+='<div class="times"><div><small>首个生成</small><b>'+fmt(d.time)+' 秒</b></div><div><small>首次入画</small><b>'+fmt(d.entry)+' 秒</b></div><div><small>'+fin+'</small><b>'+fmt(last)+' 秒</b></div></div>'
  html+='<p class="info"><b>出场　</b>'+gap+'。'+(d.num>1?'每隔 '+Number(d.interval.toFixed(4))+' 秒生成 1 个，末个在 '+fmt(d.last)+' 秒生成。':'本组只有 1 个单位。')+holdNote+'</p>'
@@ -530,7 +566,7 @@ function describe(d){
  let idea=HINT[d.id]||'绕路取决于当前缺少的资源。主炮转向可破坏物时，敌人仍在移动。'
  html='<div class="tag">场景点位　 /　'+top+'</div><h3>'+fullName(d)+'</h3><p class="route">'+mov+'，从屏宽约 '+Math.round(rx*100)+'% 移到 '+Math.round(tx*100)+'%</p><div class="times"><div><small>中心入画</small><b>'+fmt(d.enter)+' 秒</b></div><div><small>中心离画</small><b>'+fmt(d.leave)+' 秒</b></div><div><small>可见时长</small><b>'+fmt(d.leave-d.enter)+' 秒</b></div></div>'
  html+='<p class="info"><b>配置　</b>'+GT[d.type][1]+(gun(d)?' 标称耐久 '+d.hp+' 点，射速参数 '+d.fire+' 轮/分。':d.hp?' 标称耐久 '+d.hp+' 点。':'')+'</p><p class="info"><b>期间相遇　</b>'+(chain.length?chain.map(q=>act(q.n,tag(q))).join(''):'没有编队中心入画')+'</p>'
- html+='<p class="info"><b>先后重叠　</b>'+(mates.length?mates.length+' 座其他炮位':'没有其他场景炮位')+(others.length?'，另有 '+others.map(tag).join('、'):'')+'。各自只需与本点有一段时间重叠。</p><div class="compare"><b>策划解读　</b>'+idea+'</div><div class="small">'+(d.cat==='G'?'计入击毁勋章':d.cat==='H'?'计入全员救援':'不计入击毁勋章')+' · 场景第 '+d.hl+' 行'+(d.cat==='A'||d.cat==='H'?'　<a href="#mines">看雷区与救援 ↘</a>':rayGun(d)||d.ship?'　<a href="#lasers">舰炮路线 ↘</a>':gun(d)?'　<a href="#weapons">弹道对照 ↘</a>':'')+'</div>'
+ html+='<p class="info"><b>先后重叠　</b>'+(mates.length?mates.length+' 座其他炮位':'没有其他场景炮位')+(others.length?'，另有 '+others.map(tag).join('、'):'')+'。各自只需与本点有一段时间重叠。</p><div class="compare"><b>策划解读　</b>'+idea+'</div><div class="small">'+(d.cat==='G'?'计入击毁勋章':d.cat==='H'?'计入全员救援':'不计入击毁勋章')+' · 场景第 '+d.hl+' 行'+(d.cat==='A'||d.cat==='H'?'　<a href="#mines">看雷区与救援 ↘</a>':d.id==='P01'?'　<a href="#supply9">试补给时机 ↘</a>':rayGun(d)||d.ship?'　<a href="#lasers">舰炮路线 ↘</a>':gun(d)?'　<a href="#weapons">弹道对照 ↘</a>':'')+'</div>'
  }
  $('facts').innerHTML=html
 }
@@ -571,7 +607,7 @@ function memberInfo(d,wet){
 }
 function draw(){
  let d=D(),gs=group(),live=currentW(t),gr=G.filter(g=>showG(g,t)),hi=gs.map(ref),wet=live.filter(x=>x.d===d),all=$('other').checked
- let raw=gr.filter(g=>$('ground').checked||hi.includes(g.id)),ink=$('rays').checked&&($('ground').checked||rayGun(d))?laserRays(t):''
+ let raw=gr.filter(g=>$('ground').checked||hi.includes(g.id)),ink=$('rays').checked?laserRays(t,[...Gun.filter(q=>rayGun(q)&&!raw.includes(q)).map(q=>q.id),...[21,22].filter(n=>!all&&!hi.includes(n))]):''
  for(let g of raw)ink+=groundMark(g,t,g===d,g.cat==='H'||g.cat==='P'||g.cat==='A'||rayGun(g))
  let back='',front=''
  for(let x of live){
@@ -658,7 +694,7 @@ function pause(){
 }
 function autoPick(){
  if(!$('full').checked)return
- let cand=W.filter(d=>d.entry<=t&&d.exit>=t).sort((a,b)=>b.entry-a.entry||a.n-b.n)[0]
+ let cand=W.filter(d=>sameW(d,t)).sort((a,b)=>b.entry-a.entry||a.n-b.n)[0]
  if(t>=W[32].time)cand=byN(33)
  if(!cand&&t>168&&t<191)cand=G.filter(d=>showG(d,t)&&['A','H','B'].includes(d.cat)).at(-1)
  if(!cand)cand=Gun.filter(d=>showG(d,t)).at(-1)||H.filter(d=>showG(d,t)).at(-1)||W.filter(d=>d.entry<=t).sort((a,b)=>b.entry-a.entry||a.n-b.n)[0]||W[0]
@@ -690,7 +726,7 @@ function bind(){
  }
  $('sel').onchange=e=>choose(e.target.value)
  $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
- $('waves').onclick=()=>choose(W.find(d=>t>=d.entry&&t<=d.exit)?.n||W.reduce((a,b)=>Math.abs(a.entry-t)<Math.abs(b.entry-t)?a:b).n)
+ $('waves').onclick=()=>choose(W.find(d=>sameW(d,t))?.n||W.reduce((a,b)=>Math.abs(a.entry-t)<Math.abs(b.entry-t)?a:b).n)
  ;['guns','items'].forEach((id,i)=>$(id).onclick=()=>{let a=i?Item:Gun;let q=a.find(d=>showG(d,t))||a.reduce((a,b)=>Math.abs(a.enter-t)<Math.abs(b.enter-t)?a:b);choose(q.id,showG(q,t)?t:null)})
  $('order').onchange=e=>{sort=e.target.value;menu();$('taborder').value=sort;records()}
  $('chart').onclick=e=>{
@@ -851,7 +887,7 @@ function drawShift(){
    }
   }
   let sec='第'+'〇一二三四五六七八九'[k]+'关',nam=tag(a[0])+(a.length>1?'–'+pad(a.at(-1).n):'')
-  return '<article><div class="line"><h3>'+sec+' · '+nam+'</h3><span class="n9">'+v+' / '+total+' 架</span></div><p class="small">'+title+'　·　'+hp+' 点</p><div class="viz8">'+svg(h+dots,sec+' '+title)+'</div><div class="line"><span class="small">原关卡约 '+fmt(s)+' 秒</span>'+(k===9?(s>Math.max(...a.map(leave))?'<span class="small">已离画</span>':act(shiftIndex===3?31:(a.find(d=>s>=d.entry&&s<=d.exit)||a[0]).n,'在主图看 ↗',s)):'<a class="small" href="../Stage'+pad(k)+'/stage-'+pad(k)+'.html">回看'+sec+' ↗</a>')+'</div></article>'
+  return '<article><div class="line"><h3>'+sec+' · '+nam+'</h3><span class="n9">'+v+' / '+total+' 架</span></div><p class="small">'+title+'　·　'+hp+' 点</p><div class="viz8">'+svg(h+dots,sec+' '+title)+'</div><div class="line"><span class="small">原关卡约 '+fmt(s)+' 秒</span>'+(k===9?(s>=Math.max(...a.map(leave))?'<span class="small">已离画</span>':act(shiftIndex===3?31:(a.find(d=>sameW(d,s))||a[0]).n,'在主图看 ↗',s)):'<a class="small" href="../Stage'+pad(k)+'/stage-'+pad(k)+'.html">回看'+sec+' ↗</a>')+'</div></article>'
  }).join('')
  $('shiftRead').textContent=note
 }
@@ -911,6 +947,33 @@ function foldBind(){
  $('foldRange').oninput=()=>{stopDemo('foldPlay');$('foldPlay').dataset.started='1';drawFold()}
  $('foldCross').onclick=e=>{let b=e.target.closest('[data-xing]');if(!b)return;pointDemo('foldPlay','foldRange',crosses[+b.dataset.xing].u,drawFold)}
  setFold(1)
+}
+function twinDraw(){
+ const dt=+$('twinTime').value,extra=$('twinOther').checked,counts=[]
+ $('twinStamp').textContent='首架入画后 '+fmt(dt)+' 秒'
+ $('twinPanels').innerHTML=[3,11].map(n=>{
+  const rows=[byN(n),byN(n+1)],s=rows[0].entry+dt,ss=currentW(s),jets=ss.filter(u=>rows.includes(u.d)),gs=Gun.filter(g=>showG(g,s)),h=ss.filter(u=>u.d.kind==='hold'),loop=ss.filter(u=>u.d.n===2),guns=gs.length+h.length
+  counts.push({guns,jets:jets.length,gs:gs.map(g=>g.id),h:h.length,loop:loop.length})
+  let shape=grid(false)
+  if(extra&&loop.length)shape+=ln(byN(2).uv,'#8aaebc',2.4,'opacity=".54"')
+  for(let [i,d] of rows.entries())shape+=ln(d.uv,colors[i],3,'opacity=".76"')+arrows(d.uv,colors[i])
+  if(extra){
+   shape+=laserRays(s)+gs.map(g=>groundMark(g,s,false,true)).join('')
+   for(let u of loop)shape+=icon(pt(u.p),6,'#0a202d','#aac1ce',1.7)
+   for(let {p,d} of h){let [x,y]=pt(p);shape+=icon([x,y],10,'#0a202d','#ff98b3',1.5)+markLabel(x-18,cap(y+5,17,342),tag(d),'#ffb4ca',15,'end')}
+  }
+  for(let {d,p} of jets)shape+=icon(pt(p),7.7,'#0a202d',colors[rows.indexOf(d)],1.7)
+  let name=rows.map(tag).join('、'),id=jets[0]?.d.n||n
+  return '<article><div class="line"><b>'+name+'　'+fmt(s)+' 秒</b>'+act(id,'看主图 ↗',s)+'</div><div class="viz8">'+svg(shape,name+' 与同时出场的敌人')+'</div><div class="line small"><span>斜切 '+jets.length+' 架'+(extra?(n===3?'　回环 '+loop.length+' 架':'　悬停 '+h.length+' 架'):'')+'</span><b>'+(extra?'带武器 '+guns+' 个':'只看斜切队')+'</b></div></article>'
+ }).join('')
+ let [a,b]=counts
+ $('twinRead').textContent=extra?(b.gs.includes('G05')?'第一次配着回环队入场，第二次带着三架悬停机和两座炮。G05 退场前，G06 已进入画面。':!b.gs.includes('G07')?'第一次多出 '+a.loop+' 架回环橙机，带武器的目标有 '+a.guns+' 个。第二次换成三架能追瞄的悬停机和一座舰炮。两条斜线的位置、间隔完全相同，带武器的目标增至 '+b.guns+' 个。':b.h?'第二次的 G07 激光塔已入画，三架悬停机尚未收到撤离指令。两者只交接约 0.15 秒。':'第二次的悬停机已收到撤离指令。G06 和 G07 还在，下一轮大红机即将从右边出现。'):'两边剩下的 '+a.jets+' 架斜切机逐一对齐。路线采样、旋转角度、速度和间隔都相同。勾选同时出现的敌人，比较哪些目标会开火。'
+ document.querySelectorAll('[data-twin]').forEach(b=>b.setAttribute('aria-pressed',Math.abs(+b.dataset.twin-dt)<.005))
+}
+function twinBind(){
+ setupDemo('twinPlay','twinTime',twinDraw,.75)
+ $('twinOther').onchange=twinDraw
+ $('twinPresets').onclick=e=>{if(e.target.dataset.twin)pointDemo('twinPlay','twinTime',e.target.dataset.twin,twinDraw)}
 }
 const redSets=[[5,6,7],[15,14,13],[30,31,32]]
 function redDraw(){
@@ -1038,6 +1101,65 @@ function laserBind(){
  $('deckOther').onchange=deckDraw
  $('deckRows').onclick=e=>{let b=e.target.closest('[data-deckid]');if(!b)return;let g=pick(b.dataset.deckid);pointDemo('deckPlay','deckRange',(g.enter+g.leave)/2,deckDraw)}
  deckSet(2);setupDemo('sweepPlay','sweepRange',sweepDraw,.42)
+}
+const laserStation=pick('P01'),rush=W.slice(26,32),passTimes=[]
+function supplyBind(){
+ let g=laserStation
+ for(let d of rush)for(let j=0;j<d.num;j++){
+  let a=Math.max(g.enter,arrival(d,j)),b=Math.min(g.leave,departure(d,j)),hit=null
+  for(let v=a;v<b;v+=.002){
+   let u=atW(d,j,v)
+   if(!u||dist9(uvMain(u,v),toMain(g,v))>=1)continue
+   if(!hit){hit={n:d.n,i:j,first:v,last:v};passTimes.push(hit)}
+   hit.last=v+.002
+  }
+ }
+ function movePower(start){
+  stopDemo('powerPlay');$('powerStart').value=start
+  $('powerPlay').dataset.started='0';$('powerScrub').value=3
+  powerDraw()
+ }
+ setupDemo('powerPlay','powerScrub',powerDraw,.65)
+ $('powerStart').oninput=e=>movePower(e.target.value)
+ $('powerPick').onclick=e=>{if(e.target.dataset.get)movePower(e.target.dataset.get)}
+}
+function powerDraw(){
+ let g=laserStation,a=+$('powerStart').value,b=a+3,progress=+$('powerScrub').value,s=a+progress
+ let v=currentW(s).filter(o=>o.d.n>=27&&o.d.n<33),guns=Gun.filter(d=>showG(d,s)),inside=passTimes.filter(q=>q.first<b&&q.last>a),outside=passTimes.find(q=>q.first>=b)
+ let h=grid(false),dots='',rail='',cx=z=>63+398*(z-136)/23
+ let q=groundAt(g,s),[x,y]=pt(q),target=toMain(g,s)
+ for(let d of rush){
+  let live=v.some(o=>o.d===d)
+  if(!live&&(d.exit<a||d.entry>b))continue
+  let co=d.n===28?'#67eacf':d.n<=29?'#ffc56d':'#ff8a94'
+  h+=ln(d.uv,co,2.5,'opacity="'+(live?.78:.28)+'"')+(live?arrows(d.uv,co):'')
+  for(let o of v.filter(o=>o.d===d)){
+   let hot=dist9(uvMain(o.p,s),target)<1
+   dots+=waveMark(d,o.i,o.p,hot?'#ff845c':co,true,hot)
+  }
+ }
+ h+=laserRays(s)+guns.map(u=>groundMark(u,s,false,true)).join('')+ring9(g,s,1,'#e8b3ff','#dfa6ff27')
+ h+=icon([x,y],5,'#f7dfff','#f7dfff',1)+markLabel(x-57,cap(y+5,19,334),'P01','#e7b1ff',17,'end')+dots
+ h+='<path d="M18 334H149" stroke="#35505f" stroke-width="7"/><path d="M18 334H'+(18+131*progress/3)+'" stroke="#6bead4" stroke-width="7"/>'+markLabel(18,317,'领取 '+fmt(progress)+' / 3 秒','#8ef0d4',16,'start')
+ $('powerMap').innerHTML=svg(h,'右侧橙机和大红机经过激光站，投影落入紫圈时用白环标出')
+ $('powerClock').textContent=fmt(s)+' 秒'
+ $('powerGo').innerHTML=act('P01','查看站点 ↗',s)
+ $('powerDates').textContent=fmt(a)+' → '+fmt(b)+' 秒'
+ for(let z of [137,142,147,152,157]){
+  let tx=cx(z);rail+='<path d="M'+tx+' 20V146" stroke="#d8e2e2"/>'+txt(tx,14,z+'s','#536c71',14)
+ }
+ for(let [k,n] of [27,28,29,32].entries()){
+  let d=byN(n),yy=35+k*26,z=cx(d.entry)
+  rail+=txt(53,yy+5,n===32?'#32':tag(d),'#49616b',15,'end',700)+'<rect x="'+z+'" y="'+(yy-6)+'" width="'+(cx(Math.min(159,d.exit))-z)+'" height="12" rx="3" fill="#c7dbde"/>'
+  for(let p of passTimes.filter(r=>r.n===n))rail+='<rect x="'+cx(p.first)+'" y="'+(yy-6)+'" width="'+(cx(p.last)-cx(p.first))+'" height="12" fill="#bc563d"/>'
+ }
+ rail+='<rect x="'+cx(a)+'" y="21" width="'+(cx(b)-cx(a))+'" height="105" rx="3" fill="#00816a" fill-opacity=".09" stroke="#087762" stroke-width="1.6"/>'+txt(53,144,'领取','#087762',15,'end',760)+'<path d="M'+cx(a)+' 139H'+cx(b)+'" stroke="#098575" stroke-width="10"/><path d="M'+cx(s)+' 19V147" stroke="#102f3d" stroke-width="2.3"/>'
+ $('powerRail').innerHTML=svg(rail,'三队橙机和最右列大红机的投影与领取时段重叠','463 151')
+ let visible=rush.filter(d=>d.entry<b&&d.exit>a),ids=[...new Set(inside.map(r=>r.n))].map(n=>tag(byN(n)))
+ let msg=inside.length?'这 3 秒内，'+ids.join('、')+' 有 '+inside.length+' 架飞机的中心投影经过补给圈。最早重叠在 '+fmt(Math.max(a,inside[0].first))+' 秒。':'这 3 秒没有敌机中心进入补给圈。'+(outside?'完成后约 '+fmt(outside.first-b)+' 秒，'+tag(byN(outside.n))+' 首架才进圈。':'')
+ $('powerFacts').textContent=msg
+ $('powerMore').textContent=(visible.length?'领取期间可见 '+visible.map(tag).join('、')+'。':'领取期间没有编队入画。')+'时间条只列右侧四队。#28 的 8 架都穿过紫圈，#27 和 #29 的中心从外侧经过。'
+ document.querySelectorAll('[data-get]').forEach(btn=>btn.setAttribute('aria-pressed',Math.abs(+btn.dataset.get-a)<.005))
 }
 let zone=0,zTarget='H03',zPos=[.5,.5],dragZone=false
 const dist9=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1])
@@ -1218,7 +1340,7 @@ function weaponsBind(){
 function score(){
  let [w,g,h]=['missW','missG','saved'].map(id=>+$(id).value),ok=$('bossDown').checked,k=170-w-g+Number(ok),percent=Math.floor(k/171*100),medals=[percent>=70,k===171,h===9,$('safe').checked]
  ;['vW','vG','vH'].forEach((id,i)=>$(id).textContent=[w,g,h][i])
- $('scoreout').innerHTML='<b>击毁 '+k+' / 171 · '+percent+'%　'+(ok?'满足 '+medals.filter(Boolean).length+' / 4 项':'首领未击毁，尚未过关')+'</b><br>'+['击毁 70%','击毁 100%','救齐 9 人','无伤'].map((s,i)=>'<span class="token" style="color:'+(medals[i]?'#075d54':'#8c4923')+'">'+(medals[i]?'✓ ':'× ')+s+'</span>').join('　')+'<br>'+(ok?(k>=120?'要保住 70% 勋章，还可以少击毁 '+(k-120)+' 个。':'离 70% 还差 '+(120-k)+' 个。'):'当前只显示条件进度。即使击毁比例足够，仍需先击毁 船坞主首领。')
+ $('scoreout').innerHTML='<b>击毁 '+k+' / 171 · '+percent+'%　'+(ok?'满足 '+medals.filter(Boolean).length+' / 4 项':'首领未击毁，尚未过关')+'</b><br>'+['击毁 70%','击毁 100%','救齐 9 人','无伤'].map((s,i)=>'<span class="token" style="color:'+(medals[i]?'#075d54':'#8c4923')+'">'+(medals[i]?'✓ ':'× ')+s+'</span>').join('　')+'<br>'+(ok?(k>=120?'要保住 70% 勋章，还可以少击毁 '+(k-120)+' 个。':'离 70% 还差 '+(120-k)+' 个。'):'当前只显示条件进度。即使击毁比例足够，仍需先击毁船坞主首领。')
 }
 function groundList(filter='res'){
  const data=G.filter(g=>filter==='all'||(gun(g)?'gun':g.cat==='A'?'mines':['H','P'].includes(g.cat)?'res':'obj')===filter)
@@ -1259,7 +1381,7 @@ function bindLists(){
 }
 
 
-const blocks=W.flatMap(d=>Array.from({length:d.num},(_,i)=>d.win.map(([s,e])=>({a:d.time+i*d.interval+s,b:d.time+i*d.interval+e,ref:d.n,c:lane(d)===0?'p':'g'})))).flat().concat(G.filter(g=>gun(g)||['P','H','A'].includes(g.cat)).map(g=>({a:g.enter,b:g.leave,ref:g.id,c:gun(g)?'g':g.cat==='A'?'a':'h'})))
+const blocks=W.flatMap(d=>Array.from({length:d.num},(_,i)=>({a:arrival(d,i),b:departure(d,i),ref:d.n,c:lane(d)===0?'p':'g'}))).concat(G.filter(g=>gun(g)||['P','H','A'].includes(g.cat)).map(g=>({a:g.enter,b:g.leave,ref:g.id,c:gun(g)?'g':g.cat==='A'?'a':'h'})))
 function pieces(s){
  let a=blocks.filter(d=>d.a<=s&&d.b>s)
  return {s,a:a.filter(d=>d.c==='a').length,p:a.filter(d=>d.c==='p').length,g:a.filter(d=>d.c==='g').length,h:a.filter(d=>d.c==='h').length,ids:[...new Set(a.map(d=>d.ref))]}
@@ -1313,11 +1435,11 @@ function pressureBind(){
   h+=ln(d.uv,co,1.8,'opacity=".56"')
  }
  for(let q of rows)h+=icon(pt(q.p),7.4,'#0a2130',lane(q.d)===0?'#ffb474':'#6af2dc',1.8)
- return '<article class="panel"><div class="line"><h3>'+fmt(s)+' 秒 · '+(i?'三排大红机同时入画':'回环与斜切叠在一起')+'</h3><span class="chip">'+(i?'9 个带武器目标':'3 个带武器目标')+'</span></div>'+svg(h,'主动火力与截击目标的同屏构成')+'<p>'+(i?'3 列同时补入下一排，每列约有 4.60 秒可见。第三排进来时，第一排还有约 0.16 秒才出画。9 架都有武器，共 27 个发射位，无法由此断定它们一定齐射。':'10 架回环加两列各 6 架的斜切，合计 22 架都没有主动武器。若一直追着橙机尾巴，会给两座三连射炮和一座十四连射炮继续开火的时间。')+'</p>'+act(i?31:2,'回主图看前后几秒 ↗',s)+'</article>'
+ return '<article class="panel"><div class="line"><h3>'+fmt(s)+' 秒 · '+(i?'三排大红机同时入画':'回环与斜切叠在一起')+'</h3><span class="chip">'+(i?'9 个带武器目标':'3 个带武器目标')+'</span></div>'+svg(h,'主动火力与截击目标的同屏构成')+'<p>'+(i?'3 列同时补入下一排，每架约有 4.60 秒可见。第三排进来时，第一排还有约 0.16 秒才出画。9 架都有武器，共 27 个发射位，无法由此断定它们一定齐射。':'10 架回环加两列各 6 架的斜切，合计 22 架都没有主动武器。若一直追着橙机尾巴，会给两座三连射炮和一座十四连射炮继续开火的时间。')+'</p>'+act(i?31:2,'回主图看前后几秒 ↗',s)+'</article>'
  }).join('')
 }
 
-bind();bindLists();choose(2);bindDensity();pressureBind();bindHp();foldBind();shiftBind();redBind();seaBind();laserBind();zoneBind();bossBind();weaponsBind();
+bind();bindLists();choose(2);bindDensity();pressureBind();bindHp();foldBind();twinBind();shiftBind();redBind();seaBind();laserBind();supplyBind();zoneBind();bossBind();weaponsBind();
 $('quickWave').innerHTML+=W.map(d=>'<option value="'+d.n+'">'+fullName(d)+' · '+fmt(d.time,1)+'s</option>').join('')
 $('quickWave').onchange=e=>{let v=e.target.value;if(v){$('full').checked=false;Object.keys(demos).forEach(stopDemo);choose(+v,null,true);e.target.value=''}}
 $('quickPart').onchange=e=>{let v=e.target.value;if(v){if(v==='methods')$('methods').querySelector('details').open=true;$(v).scrollIntoView({block:'start'});e.target.value=''}}

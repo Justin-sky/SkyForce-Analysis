@@ -29,20 +29,54 @@
     select { display: none; font: inherit; color: #fff; background: #183e48; border: 1px solid #658990; border-radius: 6px; height: 38px; padding: 0 6px }
     :focus-visible { outline: 2px solid #ffce81; outline-offset: 2px }
     iframe { border: 0; width: 100%; flex: 1; min-height: 0; display: block }
-    @media(max-width: 930px) {
-      nav { padding: 7px 18px }
-      #tabs { display: none }
-      select { display: block; width: min(40vw, 315px); margin-left: auto }
-    }
-    @media(max-width: 640px) {
-      .brand { font-size: 15px; gap: 6px }
-      .brand svg { width: 22px }
-      nav { gap: 6px; padding: 6px 10px }
-      #standalone span { display: none }
-      #standalone { width: 38px; justify-content: center }
-      select { width: 105px; font-size: 16px }
-    }
-    @media(max-width: 359px) { .brand svg { display: none } .brand { font-size: 13px } }
+    button,select{font:inherit;cursor:pointer}
+    nav{max-width:1460px;padding:8px 24px;gap:14px}
+    #tabs{display:flex;gap:3px;flex:1;justify-content:center}
+    #tabs a{width:clamp(29px,2.58vw,39px);font-size:14px}
+    #tabs a:first-child,#tabs a:last-child{width:45px}
+    #tabs a:nth-child(17){position:relative;margin-left:20px}
+    #tabs a:nth-child(17)::before{content:"";border-left:1px solid #54737a;position:absolute;left:-12px;top:7px;height:22px}
+    #standalone{padding:0 4px}
+    #overview{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #64858a;background:#173e49;color:#eefaf7;border-radius:7px;height:36px;padding:0 12px;font-size:14px;white-space:nowrap}
+    #overview:hover{background:#295865}
+    #indexSheet{width:min(1000px,95vw);max-width:none;max-height:92dvh;padding:0;border:0;border-radius:15px;color:#11343b;background:#f6f9f8;box-shadow:0 20px 85px #102d3755;overflow:hidden}
+    #indexSheet[open]{display:flex;flex-direction:column}
+    #indexSheet::backdrop{background:#06222bc7}
+    .topline,.ctrl,.filters,.barcell,.tablefoot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .topline,.ctrl,.tablefoot{justify-content:space-between}
+    .topline{padding:15px 23px 10px}
+    .topline h1{font-size:23px;letter-spacing:.01em;margin:0}
+    #indexSheet small,#indexSheet p{color:#526d70;font-size:13px}
+    #indexSheet p{margin:0;line-height:1.65}
+    #indexSheet button,#indexSheet select,#indexSheet .dl{border-radius:7px;padding:6px 10px;color:#174950;background:white;border:1px solid #bed3d1;font-size:14px;height:auto;margin:0;width:auto}
+    #indexSheet button:hover,#indexSheet .dl:hover,#indexSheet button[aria-pressed=true]{color:#fff;background:#026a60;border-color:#026a60}
+    .ctrl{padding:5px 23px 13px}
+    .ctrl select{display:inline}
+    .ctrl label{font-size:14px;white-space:nowrap}
+    #gridlist{min-height:0;overflow:auto;border-block:1px solid #d0e0dc;scrollbar-color:#9fbfba #eff6f4}
+    .crow{display:grid;align-items:center;grid-template-columns:90px minmax(200px,1fr) 84px 84px minmax(155px,1fr) 105px;padding:0 23px;gap:10px;background:#fff;border-bottom:1px solid #e1ebe9;font-variant-numeric:tabular-nums}
+    .crow:last-child{border-bottom:0}
+    .chead{position:sticky;top:0;background:#e6f0ee;color:#355a5d;font-size:13px;line-height:36px;font-weight:600;z-index:1}
+    .crow:is(:hover,:focus-within):not(.chead){background:#eef7f4}
+    .crow.here{background:#e2f6ef;box-shadow:inset 4px 0 #10836e}
+    .crow a{color:#056b62;border-radius:4px;padding:8px 0;min-height:42px;font-weight:600;display:flex;align-items:center}
+    .crow .stageAnchor{color:#183a41;font-weight:500}
+    .crow a:hover{background:none;color:#095c58;text-decoration:underline;text-underline-offset:3px}
+    .crow .spot{font-size:13px;justify-content:flex-end;white-space:nowrap}
+    .crow .sum{text-align:center}
+    .barcell{display:grid;grid-template-columns:1fr 34px;text-align:right;font-weight:650;color:#124a47}
+    .barcell i{background:#e6f0ee;border-radius:3px}
+    .barcell i b{display:block;height:9px;border-radius:3px;background:#16907e}
+    .barcell.high i b{background:#be6916}
+    .barcell.high{color:#a35509}
+    .tablefoot{padding:12px 23px}
+    .tablefoot p{flex:1}
+    @media(max-width:1400px){.brand{font-size:15px}.brand svg{width:23px}nav{gap:10px;padding-inline:16px}#tabs a{width:30px}#standalone span{display:none}#overview{padding:0 8px}}
+    @media(max-width:1160px){#tabs{display:none}select{display:block;width:min(38vw,365px);margin-left:auto;font-size:16px}#standalone span{display:block}}
+    @media(max-width:850px){.crow{grid-template-columns:76px minmax(155px,1fr) minmax(113px,.9fr) 88px;font-size:14px;gap:7px}.sum{display:none}#standalone span{display:none}.ctrl,.topline,.tablefoot,.crow{padding-inline:16px}.topline h1{font-size:20px}}
+    @media(max-width:690px){.brand{font-size:0;gap:0}.brand svg{width:26px}nav{gap:8px;padding:6px 12px}select{flex:1;width:0;min-width:0}#standalone{width:32px}.filters{gap:5px}.ctrl{justify-content:flex-start}.ctrl select{flex:none;min-width:100px}#indexSheet{width:96vw;max-height:96dvh;border-radius:10px}.topline,.ctrl,.tablefoot,.crow{padding-inline:12px}.topline small{display:none}.ctrl{gap:7px}#indexSheet button,#indexSheet select,#indexSheet .dl{font-size:13px;padding:6px 8px}.tablefoot{display:block}.dl{display:inline-block;margin-top:6px!important}}
+    @media(max-width:560px){.crow{grid-template-columns:64px minmax(95px,1fr) 80px;grid-template-rows:auto auto;gap:0 5px;padding-block:5px}.crow .stageAnchor{grid-row:2;grid-column:1/4;color:#4c6669;font-size:13px}.crow a{min-height:26px;padding:3px 0}.crow .spot{grid-column:3;grid-row:1}.chead{line-height:26px;grid-template-rows:auto;font-size:12px}.chead .topic{display:none}.chead span:last-child{text-align:right}.barcell{grid-row:1;grid-column:2}.ctrl .filters{width:100%}.ctrl .filters button{flex:1}#indexSheet .ctrl select{padding:5px 7px}.tablefoot{padding-block:8px}.tablefoot p{font-size:12px!important}#overview svg{display:none}}
+    @media(max-width:370px){.brand{display:none}nav{padding-inline:7px}.ctrl{gap:6px}.ctrl label{font-size:12px}.tablefoot .dl{font-size:12px!important}}
     @media print { header { display: none } }
   </style>
 </head>
@@ -55,18 +89,36 @@
         </svg>
         Sky Force Reloaded
       </div>
-      <div id="tabs"><span>关卡</span></div>
+      <div id="tabs"></div>
       <select id="picker" aria-label="选择关卡">
-        <option value="01">第 01 关　出场节奏与上下包夹</option>
-        <option value="02">第 02 关　追击、躲弹与救援</option>
-        <option value="03">第 03 关　追机与拆炮的取舍</option>
-        <option value="04">第 04 关　蜘蛛车与橙机群</option>
-        <option value="05">第 05 关　失去武器后的航线</option>
-        <option value="06">第 06 关　三列交叉与双向列车</option>
-        <option value="07">第 07 关　九机压阵与最后四列</option>
-        <option value="08">第 08 关　三过中线与双翼攻防</option>
-        <option value="09">第 09 关　三列迎击与海上交火</option>
+        <optgroup label="序章与主线">
+          <option value="00">序章　序章演出与巨舰追击</option>
+          <option value="01">第 01 关　上下包夹与入画顺序</option>
+          <option value="02">第 02 关　追击、躲弹与救援</option>
+          <option value="03">第 03 关　追机与拆炮的取舍</option>
+          <option value="04">第 04 关　蜘蛛车与橙机群</option>
+          <option value="05">第 05 关　失去武器后的航线</option>
+          <option value="06">第 06 关　三列交叉与双向列车</option>
+          <option value="07">第 07 关　九机压阵与最后四列</option>
+          <option value="08">第 08 关　三过中线与双翼攻防</option>
+          <option value="09">第 09 关　三列迎击与海上交火</option>
+          <option value="10">第 10 关　双列车与外围炮座</option>
+          <option value="11">第 11 关　六车接力与巨车破墙</option>
+          <option value="12">第 12 关　玻璃开关与迅猛龙支援</option>
+          <option value="13">第 13 关　七乘七方阵与击毁反击</option>
+          <option value="14">第 14 关　横移锯与不计数的高速队</option>
+          <option value="15">第 15 关　限时火箭与激光无人机</option>
+        </optgroup>
+        <optgroup label="锦标赛">
+          <option value="T1">T1　侦察车与跨圈直冲</option>
+          <option value="T2">T2　五列密度与激光压阵</option>
+          <option value="T3">T3　炮阵接力与左右直冲</option>
+          <option value="T4">T4　四列斜穿与下沿突入</option>
+          <option value="T5">T5　慢车与双向导弹机</option>
+          <option value="T99">T99 圣诞　节日专机与集中救援</option>
+        </optgroup>
       </select>
+      <button id="overview" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M3 14V9 M8 14V2 M13 14V6"/></svg>全关对照</button>
       <a id="standalone" href="Stage01/stage-01.html" target="_blank" rel="noopener" aria-label="在新标签页单独打开当前关卡" title="在新标签页单独打开当前关卡">
         <span>单独打开</span>
         <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -75,53 +127,135 @@
       </a>
     </nav>
   </header>
+  <dialog id="indexSheet" aria-labelledby="sheetTitle">
+    <div class="topline">
+      <div><h1 id="sheetTitle">全关对照</h1><small id="amount"></small></div>
+      <button id="dismiss" autofocus>关闭 ×</button>
+    </div>
+    <div class="ctrl">
+      <div class="filters" role="group" aria-label="只看一类地图">
+        <button data-mode="all" aria-pressed="true">全部</button>
+        <button data-mode="campaign" aria-pressed="false">主线</button>
+        <button data-mode="tour" aria-pressed="false">锦标赛</button>
+      </div>
+      <label>对比 <select id="measure" aria-label="对比指标">
+        <option value="7">10 秒生成峰值</option>
+        <option value="5">2 秒生成峰值</option>
+        <option value="6">5 秒生成峰值</option>
+        <option value="8">30 秒生成峰值</option>
+        <option value="1">独立触发时刻</option>
+        <option value="2">轨迹文件数</option>
+        <option value="4">救援点</option>
+        <option value="0">编队总数</option>
+        <option value="3">编队单位总数</option>
+      </select></label>
+      <label>排序 <select id="order"><option value="id">关卡顺序</option><option value="value">从高到低</option></select></label>
+    </div>
+    <div id="gridlist" tabindex="0" aria-label="关卡统计和直达链接"></div>
+    <div class="tablefoot">
+      <p>点关卡进入分析，点秒数直接回看关键片段。峰值按生成时刻统计，排除关底首领。第五关靠场景炮位和 EMP 控制节奏。锦标赛每张只计一套编队。</p>
+      <a class="dl" href="stage-summary.csv" download>↓ 全关数据 CSV</a>
+    </div>
+  </dialog>
   <noscript><p style="color:#102d37">请启用 JavaScript 来查看编队路线和交互时间轴。</p></noscript>
   <iframe id="viewer" title="关卡拆解"></iframe>
   <script>
-    const picker = document.getElementById('picker');
-    const viewer = document.getElementById('viewer');
-    const standalone = document.getElementById('standalone');
-    const tabs = document.getElementById('tabs');
-    const stages = new Map();
-
-    for (const option of picker.options) {
-      const n = option.value;
-      const link = document.createElement('a');
-      link.href = '?stage=' + n;
-      link.textContent = n;
-      link.title = option.text;
-      link.setAttribute('aria-label', option.text);
-      tabs.append(link);
-      stages.set(n, { link, title: option.text, path: 'Stage' + n + '/stage-' + n + '.html' });
+    const byId=id=>document.getElementById(id)
+    const catalog=[{"id":"00","label":"序章","topic":"序章演出与巨舰追击","data":[17,17,10,117,0,16,28,53,80],"t":"8.31","tip":"三组全部可见","spot":"wave=2&t=8.31"},{"id":"01","label":"第 01 关","topic":"上下包夹与入画顺序","data":[32,30,20,115,10,8,10,16,36],"spot":""},{"id":"02","label":"第 02 关","topic":"追击、躲弹与救援","data":[47,41,18,159,18,8,13,24,41],"spot":""},{"id":"03","label":"第 03 关","topic":"追机与拆炮的取舍","data":[64,58,20,256,17,12,16,27,66],"spot":""},{"id":"04","label":"第 04 关","topic":"蜘蛛车与橙机群","data":[38,34,6,123,11,9,19,27,48],"spot":""},{"id":"05","label":"第 05 关","topic":"失去武器后的航线","data":[0,0,0,0,18,0,0,0,0],"spot":""},{"id":"06","label":"第 06 关","topic":"三列交叉与双向列车","data":[44,37,15,174,15,19,22,30,41],"spot":""},{"id":"07","label":"第 07 关","topic":"九机压阵与最后四列","data":[42,35,9,178,15,16,31,32,54],"spot":""},{"id":"08","label":"第 08 关","topic":"三过中线与双翼攻防","data":[42,42,15,178,15,9,17,21,39],"spot":""},{"id":"09","label":"第 09 关","topic":"三列迎击与海上交火","data":[33,29,9,156,9,9,18,23,45],"spot":""},{"id":"10","label":"第 10 关","topic":"双列车与外围炮座","data":[27,26,11,117,12,10,14,23,44],"t":"98","tip":"十二处火力来源","spot":"wave=16&t=98"},{"id":"11","label":"第 11 关","topic":"六车接力与巨车破墙","data":[23,18,9,98,14,10,12,24,48],"t":"73.5","tip":"六辆车一次看全","spot":"wave=12&t=73.5"},{"id":"12","label":"第 12 关","topic":"玻璃开关与迅猛龙支援","data":[28,23,8,138,19,15,20,26,52],"t":"132.7","tip":"八处位置，十六片玻璃","spot":"id=V09&t=132.7"},{"id":"13","label":"第 13 关","topic":"七乘七方阵与击毁反击","data":[82,33,10,247,14,49,51,55,111],"t":"98","tip":"找出方阵里两枚反击碟","spot":"wave=33&t=98"},{"id":"14","label":"第 14 关","topic":"横移锯与不计数的高速队","data":[52,43,17,514,22,50,72,104,201],"t":"132.18","tip":"63 个中有 48 个不计数","spot":"wave=16&t=132.18"},{"id":"15","label":"第 15 关","topic":"限时火箭与激光无人机","data":[32,31,8,193,16,28,45,57,62],"t":"118.24","tip":"火箭窗口只剩片刻","spot":"id=R04&t=118.24"},{"id":"T1","label":"T1","topic":"侦察车与跨圈直冲","data":[36,36,17,128,12,12,17,27,52],"t":"60.05","tip":"炮位峰值与追击峰值错开","spot":"id=G08&t=60.05"},{"id":"T2","label":"T2","topic":"五列密度与激光压阵","data":[37,33,11,228,14,27,46,58,131],"t":"32.2","tip":"十组同时占据画面","spot":"wave=8&t=32.2"},{"id":"T3","label":"T3","topic":"炮阵接力与左右直冲","data":[6,3,1,36,11,12,24,36,36],"t":"66.59","tip":"地面密度峰值只维持约十分之一秒","spot":"id=G50&t=66.59"},{"id":"T4","label":"T4","topic":"四列斜穿与下沿突入","data":[28,22,2,265,11,34,51,85,133],"t":"61.07","tip":"四列合计四十四架","spot":"wave=21&t=61.07"},{"id":"T5","label":"T5","topic":"慢车与双向导弹机","data":[27,23,10,90,9,18,18,20,32],"t":"108.6","tip":"十二架导弹机加两辆坦克","spot":"wave=23&t=108.6"},{"id":"T99","label":"T99 圣诞","topic":"节日专机与集中救援","data":[35,35,14,153,16,14,19,29,56],"t":"99.3","tip":"五个救援点挤在六架导弹机之间","spot":"wave=29&t=99.3"}]
+    const picker=byId('picker'),viewer=byId('viewer'),standalone=byId('standalone')
+    const stages=new Map(),sheet=byId('indexSheet'),measure=byId('measure'),order=byId('order')
+    let mode='all',active='01',lastURL=''
+    for(const item of catalog){
+      const n=item.id,link=document.createElement('a')
+      link.href='?stage='+n
+      link.textContent=n==='00'?'序章':n
+      link.title=item.label+' · '+item.topic
+      link.setAttribute('aria-label',link.title)
+      byId('tabs').append(link)
+      stages.set(n,{link,title:link.title,path:'Stage'+n+'/stage-'+n+'.html'})
     }
-
-    function showStage(n) {
-      const stage = stages.get(n);
-      picker.value = n;
-      viewer.title = stage.title;
-      document.title = stage.title + ' · Sky Force Reloaded';
-      standalone.href = stage.path;
-      tabs.querySelector('[aria-current]')?.removeAttribute('aria-current');
-      stage.link.setAttribute('aria-current', 'page');
+    function setupStage(n,query=''){
+      active=n
+      const item=stages.get(n)
+      picker.value=n
+      viewer.title=item.title
+      document.title=item.title+' · Sky Force Reloaded'
+      standalone.href=item.path+query
+      byId('tabs').querySelector('[aria-current]')?.removeAttribute('aria-current')
+      item.link.setAttribute('aria-current','page')
     }
-
-    picker.addEventListener('change', () => location.assign(stages.get(picker.value).link.href));
-    // 关内的跨关链接也会切换页面，保持顶部导航和可分享的网址一致。
-    viewer.addEventListener('load', () => {
-      if (location.protocol === 'file:') return;
-      const current = viewer.contentWindow.location.pathname;
-      for (const [n, stage] of stages) {
-        if (current.endsWith('/' + stage.path) && !stage.link.hasAttribute('aria-current')) {
-          showStage(n);
-          history.replaceState(null, '', stage.link.href);
-          break;
-        }
+    function readParams(){
+      const src=new URLSearchParams(location.search),key=(src.get('stage')||'01').toUpperCase().padStart(2,'0')
+      const qs=new URLSearchParams()
+      for(const k of ['wave','id','t','unit','route']){
+        const v=src.get(k)
+        if(v&&(/^[a-zA-Z]\d{1,4}$/.test(v)||/^\d{1,5}(?:\.\d{1,6})?$/.test(v)))qs.set(k,v)
       }
-    });
-
-    const requested = new URLSearchParams(location.search).get('stage');
-    showStage(stages.has(requested) ? requested : '01');
-    viewer.src = standalone.href;
+      setupStage(stages.has(key)?key:'01',qs.toString()?'?'+qs:'')
+      if(standalone.href!==lastURL){
+        lastURL=standalone.href
+        viewer.src=lastURL
+      }
+      if(src.get('overview')==='1')openSheet()
+    }
+    picker.addEventListener('change',()=>location.assign(stages.get(picker.value).link.href))
+    viewer.addEventListener('load',()=>{
+      if(location.protocol==='file:')return
+      try{
+        const loc=viewer.contentWindow.location
+        for(const [n,item] of stages){
+          if(loc.pathname.endsWith('/'+item.path)&&n!==active){
+            setupStage(n,loc.search)
+            lastURL=standalone.href
+            history.replaceState(null,'','?stage='+n+(loc.search?'&'+loc.search.slice(1):''))
+            break
+          }
+        }
+      }catch{}
+    })
+    function updateList(){
+      const j=+measure.value
+      const rows=catalog.filter(d=>mode==='all'||(mode==='tour'?d.id.startsWith('T'):d.id!=='00'&&!d.id.startsWith('T')))
+      if(order.value==='value')rows.sort((a,b)=>b.data[j]-a.data[j])
+      const max=Math.max(...rows.map(d=>d.data[j]))
+      const sum=k=>rows.reduce((a,b)=>a+b.data[k],0).toLocaleString('zh-CN')
+      byId('amount').textContent=rows.length+' 张地图　/　'+sum(0)+' 组编队　/　'+sum(3)+' 个编队单位'
+      const head='<div class="crow chead"><span>关卡</span><span class="topic">观察重点</span><span class="sum">编队</span><span class="sum">单位</span><span>'+measure.selectedOptions[0].text+'</span><span style="text-align:right">关键片段</span></div>'
+      byId('gridlist').innerHTML=head+rows.map(d=>{
+        const v=d.data[j],path='?stage='+d.id
+        const link=d.spot?'<a class="spot" title="'+d.tip+'" aria-label="'+d.label+' '+d.tip+'" href="'+path+'&amp;'+d.spot.replace('&','&amp;')+'">'+d.t+' 秒 ↗</a>':'<a class="spot" href="'+path+'" aria-label="查看'+d.label+'">查看 ↗</a>'
+        return '<div class="crow'+(d.id===active?' here':'')+'"><a href="'+path+'">'+d.label+'</a><a class="stageAnchor" href="'+path+'">'+d.topic+'</a><span class="sum">'+d.data[0]+'</span><span class="sum">'+d.data[3]+'</span><span class="barcell'+(v===max?' high':'')+'"><i><b style="width:'+v*100/max+'%"></b></i>'+v+'</span>'+link+'</div>'
+      }).join('')
+      byId('gridlist').scrollTop=0
+    }
+    function openSheet(){
+      updateList()
+      if(!sheet.open)sheet.showModal()
+    }
+    byId('overview').onclick=openSheet
+    byId('dismiss').onclick=()=>sheet.close()
+    sheet.addEventListener('close',()=>{
+      if(location.protocol!=='file:'&&new URLSearchParams(location.search).has('overview')){
+        const url=new URL(location.href)
+        url.searchParams.delete('overview')
+        history.replaceState(null,'',url)
+      }
+    })
+    sheet.addEventListener('click',e=>{
+      if(e.target===sheet){let r=sheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)sheet.close()}
+      if(!e.target.dataset.mode)return
+      mode=e.target.dataset.mode
+      for(const el of sheet.querySelectorAll('[data-mode]'))el.setAttribute('aria-pressed',el.dataset.mode===mode)
+      updateList()
+    })
+    measure.onchange=order.onchange=updateList
+    // 离线与在线均由主页切换跨关链接。
+    window.addEventListener('message',e=>{
+      if(e.source!==viewer.contentWindow||!e.data||e.data.action!=='navigate-stage')return
+      if(stages.has(e.data.code))location.assign(stages.get(e.data.code).link.href)
+    })
+    window.addEventListener('pageshow',e=>{if(e.persisted)picker.value=active})
+    readParams()
   </script>
 </body>
 </html>

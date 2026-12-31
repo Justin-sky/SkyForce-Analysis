@@ -1,19 +1,58 @@
 # Sky Force Reloaded 关卡拆解
 
-**[打开交互网页 →](https://justin-sky.github.io/SkyForce-Analysis/)**
+**[打开交互网页](https://justin-sky.github.io/SkyForce-Analysis/)　·　[全关对照](https://justin-sky.github.io/SkyForce-Analysis/?overview=1)　·　[下载 22 关汇总 CSV](https://justin-sky.github.io/SkyForce-Analysis/stage-summary.csv)**
 
-在页顶切换关卡，选择编队或炮位，拖动时间轴查看路线与同屏目标。向下滚动可以查看分段解读和逐组记录。
+收录本次 PC 工程中启用的 22 个可玩场景，含序章、主线第 1–15 关、锦标赛 T1–T5 和圣诞锦标赛 T99。合计 772 组启用编队、3,663 个编队单位。每张循环地图只统计一套配置。
 
-| 关卡 | 观察重点 |
-| :--- | :--- |
-| [第 01 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) | 上下包夹的两队几乎同时出发，哪一队先入画？ |
-| [第 02 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) | 追击、躲弹和救援如何穿插？ |
-| [第 03 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) | 坦克和固定炮同时出现时，先追机还是先拆炮？ |
-| [第 04 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) | 追击横移的蜘蛛车，还是拦下 47 架橙机？ |
-| [第 05 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) | 失去武器后，如何穿过炮阵、救人和收星？ |
-| [第 06 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) | 从三列交叉到双向列车，什么时候换边？ |
-| [第 07 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) | 九架直升机压阵后，为什么最后四列容易漏掉？ |
-| [第 08 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) | 三过中线的机群如何与地面火力交错？ |
-| [第 09 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) | 三列迎击与海上交火，敌机最多时火力也最强吗？ |
+先看[第 10 关的双列车](https://justin-sky.github.io/SkyForce-Analysis/?stage=10&wave=16&t=98)，再切到[第 13 关的方阵](https://justin-sky.github.io/SkyForce-Analysis/?stage=13&wave=33&t=98)。同样是第 98 秒，前者要从车载炮与地面炮之间选目标，后者要在 49 枚飞碟中找出两个击毁后反击的位置。
 
-GitHub 文件列表中的 `.html` 链接显示源码。在线浏览请点上方链接。离线浏览可[下载 ZIP](https://github.com/Justin-sky/SkyForce-Analysis/archive/refs/heads/main.zip)，解压后用浏览器打开 `index.html`。
+## 怎样读图
+
+- 顶栏切换地图。“全关对照”可筛选模式、切换统计指标并排序。点表中秒数可跳到该关的关键片段。
+- 在主图选择编队、炮位或场景目标，拖时间轴看同屏关系。点逐波表里的路线缩略图可以回看对应编队。生成与入画是两个时刻，慢目标可能先触发、后露头。
+- 序章、第 10–15 关和锦标赛支持选队内单位、同步比较两条路线、筛选同轨迹编队。用“此刻链接”保留当前选择与时间。带随机巡航的目标可切换示例分支。对照图还可以选择其他关卡挂接同名轨迹的编队，观察朝向和投放间隔的变化。
+- 切换 2、5、10、30 秒窗口，可看峰值区间内每一组的生成刻度和可见时段。对照新进场目标和上一波留下的目标，就能看出前一波给后一波留了多少空档。
+- 每关下方有节奏分段、机制分析和数据口径。新增 13 页各提供逐波、逐单位、场景目标三张 UTF-8 BOM 表。第 1–9 关保留各自已有的明细表。
+- 离线查看可[下载整个项目](https://github.com/Justin-sky/SkyForce-Analysis/archive/refs/heads/main.zip)，解压后用浏览器打开 `index.html`。也可以直接打开相应目录里的 HTML。GitHub 文件页显示源码，交互查看请使用上面的网页链接。
+
+## 序章与主线
+
+| 关卡 | 编队 | 单位 | 10 秒峰值 | 观察重点 | 关键片段 |
+| :-- | --: | --: | --: | :-- | --: |
+| [序章](https://justin-sky.github.io/SkyForce-Analysis/?stage=00) | 17 | 117 | 53 | 镜头交给玩家后，三条折返线怎样在同一屏交会？ | [8.31 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=00&wave=2&t=8.31) |
+| [第 01 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) | 32 | 115 | 16 | 上下包夹的两队几乎同时出发，哪一队先入画？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=01) |
+| [第 02 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) | 47 | 159 | 24 | 追击、躲弹和救援如何穿插？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=02) |
+| [第 03 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) | 64 | 256 | 27 | 坦克和固定炮同时出现时，先追机还是先拆炮？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=03) |
+| [第 04 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) | 38 | 123 | 27 | 追击横移的蜘蛛车，还是拦下 47 架橙机？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=04) |
+| [第 05 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) | 0 | 0 | 0 | 失去武器后，如何穿过炮阵、救人和收星？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=05) |
+| [第 06 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) | 44 | 174 | 30 | 从三列交叉到双向列车，什么时候换边？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=06) |
+| [第 07 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) | 42 | 178 | 32 | 九架直升机压阵后，为什么最后四列容易漏掉？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=07) |
+| [第 08 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) | 42 | 178 | 21 | 三过中线的机群如何与地面火力交错？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=08) |
+| [第 09 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) | 33 | 156 | 23 | 三列迎击与海上交火，敌机最多时火力也最强吗？ | [打开](https://justin-sky.github.io/SkyForce-Analysis/?stage=09) |
+| [第 10 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=10) | 27 | 117 | 23 | 空中留白时，两列车上的炮位怎样接管压力？ | [98 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=10&wave=16&t=98) |
+| [第 11 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=11) | 23 | 98 | 24 | 六车接力之后，巨型履带车怎样从背景驶入战场？ | [73.5 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=11&wave=12&t=73.5) |
+| [第 12 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=12) | 28 | 138 | 26 | 约 79.55 秒没有新编队，为什么还要抢时间打碎玻璃？ | [132.7 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=12&id=V09&t=132.7) |
+| [第 13 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=13) | 82 | 247 | 55 | 49 个独立编队怎样拼成 7×7 方阵，哪些目标会在击毁时反击？ | [98 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=13&wave=33&t=98) |
+| [第 14 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=14) | 52 | 514 | 104 | 同屏 63 个编队单位，为什么只有 15 个计入击毁？ | [132.18 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=14&wave=16&t=132.18) |
+| [第 15 关](https://justin-sky.github.io/SkyForce-Analysis/?stage=15) | 32 | 193 | 57 | 火箭起飞前后，追无人机和抢打火箭的时机怎样冲突？ | [118.24 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=15&id=R04&t=118.24) |
+
+## 循环锦标赛
+
+页面中的循环计算器可以改变累计加难次数，比较耐久、敌弹系数、滚屏速度和射速插值。主图保留模板的第一次经过。首次加难、末队生成、下一轮首组触发可能相互交错。
+
+| 关卡 | 编队 | 单位 | 10 秒峰值 | 观察重点 | 关键片段 |
+| :-- | --: | --: | --: | :-- | --: |
+| [T1](https://justin-sky.github.io/SkyForce-Analysis/?stage=T1) | 36 | 128 | 27 | 炮阵如何接替车队，下一轮为何会提前开始？ | [60.05 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T1&id=G08&t=60.05) |
+| [T2](https://justin-sky.github.io/SkyForce-Analysis/?stage=T2) | 37 | 228 | 58 | 十架一列减到五架，补位速度为何反而变成四倍？ | [32.2 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T2&wave=8&t=32.2) |
+| [T3](https://justin-sky.github.io/SkyForce-Analysis/?stage=T3) | 6 | 36 | 36 | 第一架蓝机出现前，炮阵怎样独立支撑近 80 秒？ | [66.59 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T3&id=G50&t=66.59) |
+| [T4](https://justin-sky.github.io/SkyForce-Analysis/?stage=T4) | 28 | 265 | 85 | 两份轨迹如何变出摆动、四列交叉和下沿突入？ | [61.07 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T4&wave=21&t=61.07) |
+| [T5](https://justin-sky.github.io/SkyForce-Analysis/?stage=T5) | 27 | 90 | 20 | 滚屏慢了，为什么会有十二架导弹机和两辆坦克同时在场？ | [108.6 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T5&wave=23&t=108.6) |
+| [T99 圣诞](https://justin-sky.github.io/SkyForce-Analysis/?stage=T99) | 35 | 153 | 29 | 专机没有僚机时，如何安排换圈后集中的五次救援？ | [99.3 秒 ↗](https://justin-sky.github.io/SkyForce-Analysis/?stage=T99&wave=29&t=99.3) |
+
+## 统计口径和局限
+
+- 编队按启用的 Wave 对象计数，包括由编队生成的车辆、小头目与首领。共用生成时刻的各组分别计数。场景预放的炮位、救援点、补给和机关另列。第五关没有常规编队，比例任务为收星。
+- 时间窗峰值按单个单位的生成时刻滚动统计，含起点、不含终点，排除关底首领。第 14 关包含 122 个不计入击毁的高速单位。生成总数、同屏峰值、实际火力和勋章分母各有不同用途。
+- 时间与几何路线由本地场景配置、相机、运动轨迹和事件脚本静态推算。按普通配置、PC 横屏、未提前击毁估算。图中以中心投影判断可见，没有复现弹道、碰撞、玩家操作和完整首领战。序章以镜头交接为零点。解读中的设计意图属于分析推断。
+- 收录范围依据 `ProjectSettings/EditorBuildSettings.asset` 中启用的战役和锦标赛场景。参数表虽有 `Stage_16` 条目，当前工程没有对应的可玩场景，因此没有推测第 16 关的敌人或路线。
+- 各关数据由独立 HTML 内嵌，CSV 供复核。仓库仅包含研究页面和统计表，不包含游戏程序、美术资源或 Unity 工程。
