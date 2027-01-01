@@ -210,7 +210,7 @@
       document.title=item.title+' · Sky Force Reloaded'
       const url=new URL(item.path,location.href)
       url.search=query
-      if(url.protocol!=='file:')url.searchParams.set('v','ground-1')
+      if(url.protocol!=='file:')url.searchParams.set('v','replay-2')
       standalone.href=url.href
       byId('tabs').querySelector('[aria-current]')?.removeAttribute('aria-current')
       item.link.setAttribute('aria-current','page')

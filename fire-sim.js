@@ -8,8 +8,27 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
   const scale=360/(2*11.568911*Math.tan(17.5*rad))*cfg.mult*.75
   const clamp=(x,a,b)=>Math.min(b,Math.max(a,x))
   const point=(p,a,r)=>[p[0]+Math.cos(a)*r,p[1]+Math.sin(a)*r]
-  let target=null,time=0,drag=false
-  const player=t=>target||(emp?aim(t):[320,297])
+  let target=null,time=0,drag=false,onFrame=null
+  // Weapons query the player's position at launch, or at each 60 Hz
+  // guidance step. Rewinding uses the very same track as forward playback.
+  const origin=[320,297]
+  let flight=[],stepSeconds=.08
+  function startFlight(dt){
+    stepSeconds=dt
+    flight=[origin]
+  }
+  function player(t){
+    if(target)return target
+    if(emp)return aim(t)
+    const u=Math.max(0,t/stepSeconds),i=Math.floor(u)
+    const a=flight[i],b=flight[i+1]
+    if(!b)return flight.at(-1)||origin
+    return [a[0]+(b[0]-a[0])*(u-i),a[1]+(b[1]-a[1])*(u-i)]
+  }
+  function setAutomatic(on){
+    target=on?null:player(time)
+    stagePlayer.render(time)
+  }
   const angle=(p,t)=>{const q=player(t);return Math.atan2(q[1]-p[1],q[0]-p[0])}
   function pos(q,i,t,g){
     if(g){
@@ -161,12 +180,15 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
     const [a,v]=w.curve[k-1],[b,u]=w.curve[k]
     return v+(u-v)*(t-a)/(b-a)
   }
-  function rocket(e,p,a,age){
+  function rocket(e,p,a,age,probe,cache,ammo){
     const w=e.w,dt=1/60
     let v=w.v,turn=0,tail=[]
     const n=Math.floor(age*60)
-    for(let j=0;j<=n;j++){
-      if(j>=n-14&&j%2===0)tail.push(p.join(','))
+    // Analysis visits frames in order. Continue the same 60 Hz integrator.
+    const prev=cache?.get(e)
+    if(prev)({p,a,v,turn}=prev)
+    for(let j=prev?.n||0;j<=n;j++){
+      if(!probe&&j>=n-14&&j%2===0)tail.push(p.join(','))
       if(j===n)break
       if(w.crazy)a+=w.turn*rad*Math.sin(124*e.t+e.round*6.1)
       else if(j*dt<w.track&&w.limit){
@@ -178,35 +200,31 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
       else if(w.acc<1&&v>w.end)v=Math.max(w.end,v*(1-w.acc**30*dt))
       p=point(p,a,v*dt*scale)
     }
+    cache?.set(e,{n,p,a,v,turn})
     if(!inside(p))return ''
+    if(probe){probe('rocket',p,null,Math.cos(a)*v*scale,Math.sin(a)*v*scale);return ''}
+    ammo.push(['rocket',p,a])
     return '<polyline points="'+tail.join(' ')+'" stroke="#ff9a4b" stroke-width="3" opacity=".78" fill="none"/><g transform="translate('+p.join(' ')+') rotate('+a/rad+')"><path d="M-5 -3L-15 0L-5 3" fill="#ffe68c"/><path d="M10 0L2 -4H-4L-9 -7V7L-4 4H2Z" fill="#ff7957" stroke="#47182b"/><path d="M9 0L1 -3V3Z" fill="white"/></g>'
   }
-  function draw(t){
-    time=t
-    const svg=screen()
-    if(!svg)return
-    let layer=svg.querySelector('#ammo')
-    if(!layer){
-      layer=document.createElementNS('http://www.w3.org/2000/svg','g')
-      layer.id='ammo';svg.append(layer)
-    }
-    if(scene)layer.setAttribute('transform','scale(1.25)')
-    layer.style.pointerEvents='none'
-    const visible={shot:el('shots').checked,beam:el('beams').checked,rocket:el('rockets').checked}
-    const other=el(scene?'showOthers':stage==='01'?'others':'other').checked
-    const empOn=empSource&&groundVisible(empSource)
-    const selected=selection?selection():scene?[sel]:emp?[current]:fleet?group():order().map(n=>waves[n-1])
+  // A probe receives the same geometry as the SVG, before visual filters.
+  function trace(t,probe,cache){
+    const visible=!probe&&{shot:el('shots').checked,beam:el('beams').checked,rocket:el('rockets').checked}
+    const other=probe||el(scene?'showOthers':stage==='01'?'others':'other').checked
+    const selected=probe?null:selection?selection():scene?[sel]:emp?[current]:fleet?group():order().map(n=>waves[n-1])
+    const ammo=probe?null:[]
     let h='',shots='',tail='',bullets=0,lasers=0,missiles=0
     for(const e of buckets.get(Math.floor(t))||[]){
       const w=e.w,age=t-e.t
-      if(age<-(e.warn||0)||age>=e.life||!visible[w.type])continue
-      if(e.m.mode==='death'&&!el('counter').checked)continue
-      if(e.g&&!groundVisible(e.q))continue
+      if(age<-(e.warn||0)||age>=e.life||(!probe&&!visible[w.type]))continue
+      if(e.m.mode==='death'&&(probe||!el('counter').checked))continue
+      if(!probe&&e.g&&!groundVisible(e.q))continue
       if((!e.g||emp)&&!other&&!selected.includes(e.q))continue
       if(e.poolAt){
         const pt=e.poolAt(age)
         if(inside(pt)){
           const prev=e.poolAt(Math.max(0,age-.055))||pt
+          if(probe){probe('rocket',pt,null,(pt[0]-prev[0])/.055,(pt[1]-prev[1])/.055);continue}
+          ammo.push(['rocket',pt,Math.PI/2])
           tail+='<path d="M'+prev.join(' ')+'L'+pt.join(' ')+'" stroke="#ffad55" stroke-width="4"/><path transform="translate('+pt.join(' ')+')" d="M0 10L-5 -6H5Z" fill="#ff8159" stroke="#fff4ce" stroke-width="1.5"/>'
           missiles++
         }
@@ -219,6 +237,8 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
       if(w.type==='beam'){
         if(e.g&&t>=(e.q.leave??e.q.exit))continue
         const flame=w.script==='Flamer',end=point(p,a,flame?160:800)
+        if(probe){probe(age<0?'warning':'beam',p,end);continue}
+        ammo.push([age<0?'warning':'beam',p,end])
         const d='M'+p.join(' ')+'L'+end.join(' ')
         if(age<0)h+='<path d="'+d+'" stroke="#ff95a5" stroke-width="2.5" stroke-dasharray="6 6"/>'
         else{
@@ -226,7 +246,7 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
           h+='<g stroke-linecap="round"><path d="'+d+'" stroke="'+(flame?'#54baff':'#ff2470')+'" opacity=".35" stroke-width="'+(flame?25:16)+'"/><path d="'+d+'" stroke="'+(flame?'#76e5ff':'#ff5579')+'" stroke-width="8"/><path d="'+d+'" stroke="#fff6ee" stroke-width="2.6"/></g>'
         }
       }else if(w.type==='rocket'){
-        const mark=rocket(e,p,a,age)
+        const mark=rocket(e,p,a,age,probe,cache,ammo)
         if(mark){missiles++;tail+=mark}
       }else{
         const ramp=w.ramp>0?Math.min(age,w.ramp):0
@@ -235,35 +255,68 @@ function makeStageFire({stage,cfg,waves,ground,early,emp,fleet,scene,screen,jump
         const origin=ring?((e.q.ang||0)-90+e.round*w.spin+(w.sweep?90+w.sweep*curve(w,e.round):0))*rad:a+w.spread*.5*rad*Math.sin(e.t*157+e.round*46)
         for(let j=0;j<w.count;j++){
           const from=ring?p:point(p,a+Math.PI/2,(j-(w.count-1)/2)*2*w.offset*scale)
-          const dest=point(from,origin+(ring?tau*j/w.count:0),distance)
+          const theta=origin+(ring?tau*j/w.count:0),dest=point(from,theta,distance)
           if(!inside(dest))continue
+          if(probe){
+            const speed=scale*(w.v+(ramp?(w.end-w.v)*ramp/w.ramp:0))
+            probe('shot',dest,null,speed*Math.cos(theta),speed*Math.sin(theta))
+            continue
+          }
+          ammo.push(['shot',dest])
           bullets++
           shots+='M'+dest[0].toFixed(1)+' '+dest[1].toFixed(1)+'h.01'
         }
       }
     }
-    if(empOn&&visible.rocket&&el('card').checked&&t>=5.85&&Math.floor((t-5.85)*60)<empTrace.length)missiles++
+    if(probe)return
+    if(empSource&&groundVisible(empSource)&&visible.rocket&&el('card').checked&&t>=5.85&&Math.floor((t-5.85)*60)<empTrace.length){
+      missiles++
+      ammo.push(['rocket',proj(empTrace[Math.floor((t-5.85)*60)],t),Math.PI/2])
+    }
     if(scene&&visible.beam)lasers+=ground.filter(q=>q.cat==='L'&&groundVisible(q)&&hit(q.win,t)).length
     if(shots)h+='<g stroke-linecap="round"><path d="'+shots+'" stroke="#5e1d28" stroke-width="10"/><path d="'+shots+'" stroke="#ff6a41" stroke-width="8"/><path d="'+shots+'" stroke="#fff3a2" stroke-width="4"/></g>'
     if(el('showTarget').checked)tail+='<g transform="translate('+player(t).join(' ')+')" fill="#092535" stroke="white" stroke-width="2"><circle r="9"/><path d="M0 -15V-6M0 6V15M-15 0H-6M6 0H15"/><circle r="2" fill="white"/></g>'
-    layer.innerHTML=h+tail
+    onFrame?.(t,ammo,selected,other)
+    return {markup:h+tail,bullets,lasers,missiles}
+  }
+  function draw(t){
+    time=t
+    const svg=screen()
+    if(!svg)return
+    let layer=svg.querySelector('#ammo')
+    if(!layer){
+      layer=document.createElementNS('http://www.w3.org/2000/svg','g')
+      layer.id='ammo';svg.append(layer)
+    }
+    if(scene)layer.setAttribute('transform','scale(1.25)')
+    layer.style.pointerEvents='none'
+    const {markup,bullets,lasers,missiles}=trace(t)
+    layer.innerHTML=markup
     el('ammoCount').textContent='子弹 '+bullets+'　光束 '+lasers+'　导弹 '+missiles
   }
-  const surface=scene?screen():el('map')
-  function move(ev){
-    const b=screen().getBoundingClientRect()
-    target=[clamp((ev.clientX-b.left)*640/b.width,14,626),clamp((ev.clientY-b.top)*360/b.height,14,346)]
-    draw(time)
+  function bindTarget(surface){
+    function move(ev){
+      const b=(surface.tagName==='CANVAS'?surface:screen()).getBoundingClientRect()
+      target=[clamp((ev.clientX-b.left)*640/b.width,14,626),clamp((ev.clientY-b.top)*360/b.height,14,346)]
+      draw(time)
+    }
+    surface.addEventListener('pointerdown',ev=>{
+      if(!el('showTarget').checked||ev.button!==0||ev.target.closest('[data-mark],[data-ref]'))return
+      surface.setPointerCapture(ev.pointerId);drag=true;move(ev)
+    })
+    surface.addEventListener('pointermove',ev=>{if(drag&&surface.hasPointerCapture(ev.pointerId))move(ev)})
+    surface.addEventListener('lostpointercapture',()=>{drag=false;stagePlayer.render(time)})
   }
-  surface.addEventListener('pointerdown',ev=>{
-    if(!el('showTarget').checked||ev.button!==0||ev.target.closest('[data-mark],[data-ref]'))return
-    surface.setPointerCapture(ev.pointerId);drag=true;move(ev)
-  })
-  surface.addEventListener('pointermove',ev=>{if(drag&&surface.hasPointerCapture(ev.pointerId))move(ev)})
-  surface.addEventListener('lostpointercapture',()=>{drag=false})
-  el('resetAim').onclick=()=>{target=null;draw(time)}
+  bindTarget(scene?screen():el('map'))
+  el('resetAim').onclick=()=>setAutomatic(true)
   for(const key of ['shots','rockets','beams','showTarget','counter']){
     if(el(key))el(key).onchange=()=>{if(scene)seek(time);else if(emp)step();else draw(time)}
   }
-  return {draw}
+  return {
+    draw,pos,inside,player,trace,bindTarget,startFlight,setAutomatic,
+    nextPosition(p){flight.push(p)},
+    set onFrame(callback){onFrame=callback},
+    get automatic(){return !target},
+    get aimKey(){return String(target)}
+  }
 }

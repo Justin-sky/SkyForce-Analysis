@@ -14,18 +14,22 @@ window.stagePlayer = (() => {
     <div class="sp-line"><span id="smin"></span><span class="sp-keys"><button id="play">▶ 播放</button>
     <select id="rate" aria-label="播放速度">${[.25,.5,1,2,4,8].map(v=>'<option value="'+v+'" '+(v===1?'selected':'')+'>'+v+'×</option>').join('')}</select>
     <label><input type="checkbox" id="full" ${scene?'checked':''}>全关</label></span><span id="smax"></span></div>
-    <div class="sp-keys"><button id="replay">重播本组</button><button id="startAll">全关重播</button><button id="resetAim">重置准星</button></div>
+    <div class="sp-keys"><button id="replay">重播本组</button><button id="startAll">全关重播</button><button id="resetAim">恢复自动</button></div>
     <div class="sp-keys sp-tools"><strong>火力模拟</strong>${[['shots','子弹'],['beams','激光'],['rockets','导弹'],['showTarget','准星'],...(hasDeath?[['counter','击毁示例']]:[])].map(([k,v])=>'<label><input type="checkbox" id="'+k+'" '+(k==='counter'?'':'checked')+'>'+v+'</label>').join('')}</div>
-    <div class="sp-line"><span id="ammoCount"></span><span>拖动准星改变瞄准位置</span></div>
+    <div class="sp-line"><span id="ammoCount"></span><span>拖动准星可手动定位</span></div>
     <div class="sp-keys" id="fireDemos"></div>
+    <button id="flow-link"><strong>动态回放与心流 ↑</strong><span id="flow-now">计算模拟压力…</span></button>
     <details><summary>武器参数与模拟范围</summary>
-    <p>初始敌弹倍率 ${cfg.mult}。按 Unity 武器槽、弹速和连发参数推算。准星为假设玩家站位，隐藏后仍参与瞄准。粉色虚线为预警示意，亮线为发射，橙色尾迹为导弹。</p>
+    <p>初始敌弹倍率 ${cfg.mult}。按 Unity 武器槽、弹速和连发参数推算。准星跟随模拟玩家移动，拖动它可改为固定站位，隐藏后仍参与瞄准。粉色虚线为预警示意，亮线为发射，橙色尾迹为导弹。</p>
     <p>入镜、开火起点、射界、炮口偏移与转向为估算。只演示当前路线与首领初期火力，不计算碰撞、伤害、条件布雷及后续拆件。无武器的单位不发射。${stage.startsWith('T')?'锦标赛取首圈配置。':''}${hasDeath?'击毁示例在可见窗口中点模拟一次反击，不移除原目标。':''}</p>
     <p id="spNote"></p><a download href="./stage-${stage}-weapons.csv">下载本关武器参数 CSV ↓</a></details>`
   const slider=id(sliderId),full=id('full'),play=id('play')
   let raf=0,last=0,elapsed=0,ready=false,fire=null,selection=null
+  let flow=null,range=null
   function pause(){
     cancelAnimationFrame(raf);raf=last=0
+    range=null
+    flow?.setPlaying(false)
     play.textContent='▶ 播放';play.setAttribute('aria-pressed','false')
   }
   function seekTo(v){
@@ -41,7 +45,8 @@ window.stagePlayer = (() => {
     if(now-last>=30){
       elapsed+=Math.min(.15,(now-last)/1000)*Number(id('rate').value)
       last=now
-      const end=+slider.max
+      const end=range?.end??+slider.max
+      if(elapsed>=end&&range&&flow.loop())elapsed=range.start
       seekTo(Math.min(elapsed,end))
       if(elapsed>=end||!raf){pause();return}
     }
@@ -54,6 +59,7 @@ window.stagePlayer = (() => {
     if(+slider.value>=+slider.max-.005)seekTo(+slider.min)
     elapsed=+slider.value;last=0
     play.textContent='Ⅱ 暂停';play.setAttribute('aria-pressed','true')
+    flow?.setPlaying(true)
     raf=requestAnimationFrame(tick)
   }
   function bounds(){
@@ -114,6 +120,7 @@ window.stagePlayer = (() => {
     if(input)input.checked=true
     syncLayers()
   }
+  const layerNames=new Map()
   function setupLayers(){
     const kinds=new Set(grounds().map(groundType))
     const legend=id('ground-layers')
@@ -142,6 +149,7 @@ window.stagePlayer = (() => {
       if(!kinds.has(key))continue
       const label=document.createElement('label')
       label.innerHTML=`<input type="checkbox" data-layer="${key}" checked><b aria-hidden="true" style="color:${color}">${symbol}</b>${title}`
+      layerNames.set(key,title)
       layers.set(key,label.querySelector('input'))
       legend.append(label)
     }
@@ -164,6 +172,7 @@ window.stagePlayer = (() => {
     bounds()
     if(scene)id('clock').textContent=time.toFixed(2)
     fire.draw(time)
+    flow?.render(time)
   }
   function mount(getSelection){
     selection=getSelection
@@ -191,7 +200,7 @@ window.stagePlayer = (() => {
       '00':'巨舰采用前部激光参考点，约在生成后 24 秒示意剧情光束。',
       '01':'斜穿机追踪 1 秒，悬停机 2.5 秒。入场结束后按末位悬停。',
       '02':'横向激光 2 秒，机载激光 1 秒。首领环炮按存活至序列触发演示。',
-      '05':'默认按所选路线瞄准。拖动改为固定瞄准，重置恢复路线。勾选 11 号卡可查看原有 EMP 追踪轨迹。',
+      '05':'默认按所选路线瞄准。拖动改为固定瞄准，恢复自动后继续按路线飞行。勾选 11 号卡可查看原有 EMP 追踪轨迹。',
       '07':'三座发射池按场景开盖时刻、九个发射位和 0.03 秒间隔演示。',
       '09':'随舰移动的炮位按舰船路线定位，旋转激光与方向示意分层显示。',
       '13':'无人机按两次激光事件演示，束宽、方向及持续时间为示意。',
@@ -201,6 +210,22 @@ window.stagePlayer = (() => {
     }[stage]
     id('spNote').textContent=note||''
     fire=makeStageFire({stage,cfg,waves:waves(),ground:grounds(),early,emp,fleet,scene,screen,jump,selection,groundVisible})
+    const duration=scene?P.maxTime:stage==='01'?166.45:extent
+    function seekFlow(time,windowToPlay){
+      pause()
+      full.checked=true
+      if(fleet)setScope()
+      slider.min=0;slider.max=duration
+      seekTo(time)
+      if(windowToPlay){range=windowToPlay;start()}
+    }
+    flow=makeStageFlow({
+      layers,layerNames,groundMaster,groundVisible,
+      stage,fire,cfg,duration,waves:waves(),ground:grounds(),groundType,emp,scene,seekFlow,pause,
+      phases:scene?E.ph.map(q=>[q.t,q.h]):JSON.parse(host.dataset.phases),
+      routeKey:()=>fire.aimKey+'|'+(emp?id('plan').value+id('card').checked:
+        scene?JSON.stringify(branchMap):fleet?JSON.stringify(seq):'')
+    })
     ready=true
     if(emp)draw(+slider.value)
     else render(scene?current:+slider.value)
